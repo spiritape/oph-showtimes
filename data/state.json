@@ -1,8 +1,8 @@
 {
- "lastReadCount": 32,
+ "lastReadCount": 33,
  "lastPublish": {
-  "scheduleHash": "7737b559f38aa2286acff014242339b66172fae104e74bd166920bcaef917135",
-  "publishedAt": "2026-11-29T17:19:18.771Z"
+  "scheduleHash": "99d16039dd0355f9010f5f782ef4c02379875ab0f55a7876885d5ef569f96ee4",
+  "publishedAt": "2026-11-29T17:25:21.960Z"
  },
  "seen": {
   "titles": {
@@ -4000,7 +4000,7 @@
     }
    },
    "i play rocky": {
-    "lastShowtime": "2026-11-29T21:30:00.000Z",
+    "lastShowtime": "2026-12-03T00:15:00.000Z",
     "title": {
      "key": "i play rocky",
      "slug": "i-play-rocky",
@@ -4092,6 +4092,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfnfkxrmn07lprb56oyjj",
        "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min</p><p>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky4"
+      },
+      {
+       "id": "cmx23yfjbis1e07myr5kujy4t",
+       "title": "I Play Rocky",
+       "subtitle": null,
+       "startsAt": "2026-12-03T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1294?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12.00 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfn64xc6s07llbh3ygemn",
+       "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min</p><p>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky"
       }
      ]
     }
