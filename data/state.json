@@ -1,8 +1,8 @@
 {
  "lastReadCount": 32,
  "lastPublish": {
-  "scheduleHash": "28d7e9fb1788885039211446f0d326935fcd1fa2e75155a35b0b22f14ac6b94d",
-  "publishedAt": "2026-11-29T17:17:22.486Z"
+  "scheduleHash": "7737b559f38aa2286acff014242339b66172fae104e74bd166920bcaef917135",
+  "publishedAt": "2026-11-29T17:19:18.771Z"
  },
  "seen": {
   "titles": {
@@ -4691,7 +4691,7 @@
     }
    },
    "elsinore": {
-    "lastShowtime": "2026-12-06T22:30:00.000Z",
+    "lastShowtime": "2026-12-07T02:45:00.000Z",
     "title": {
      "key": "elsinore",
      "slug": "elsinore",
@@ -4760,7 +4760,7 @@
        "id": "cmwpfw8lq0k8f07n3s6j328m4",
        "title": "Elsinore",
        "subtitle": null,
-       "startsAt": "2026-12-06T22:30:00.000Z",
+       "startsAt": "2026-12-07T02:45:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1277?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
