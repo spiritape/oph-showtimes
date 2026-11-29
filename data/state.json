@@ -2,7 +2,7 @@
  "lastReadCount": 34,
  "lastPublish": {
   "scheduleHash": "b4367e9f6c4388589f5daeb6cbcd9a332a05d1b4304b6d61cc449fd43107d309",
-  "publishedAt": "2026-11-29T01:21:15.786Z"
+  "publishedAt": "2026-11-29T08:37:30.467Z"
  },
  "seen": {
   "titles": {
@@ -67,47 +67,6 @@
      "about": [
       {
        "text": "A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "highlander": {
-    "lastShowtime": "2026-09-30T02:00:00.000Z",
-    "title": {
-     "key": "highlander",
-     "slug": "highlander",
-     "name": "Highlander",
-     "subtitle": null,
-     "category": null,
-     "isFilm": true,
-     "year": "1986",
-     "director": "Russell Mulcahy",
-     "runtime": "1hr 50min",
-     "rating": "R",
-     "synopsis": "A 500 year old Scottish swordsman, currently residing in New York City, must confront the last of his immortal opponents, a murderously brutal barbarian who lusts for the fabled \"Prize\".",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsxhptobm60v07lof00azqqy",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmsxi8u8fmq7407mxb4qs00g4",
-       "title": "Highlander",
-       "subtitle": null,
-       "startsAt": "2026-09-30T02:00:00.000Z",
-       "category": null,
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/1998251635433?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsxhptobm60v07lof00azqqy",
-       "infoHtml": "<p>Year: 1986<br>Director: Russell Mulcahy<br>Starring: Christopher Lambert, Sean Connery, Clancy Brown<br>Running Time: 1hr 50min</p><p>Rated: R</p><p><strong>Peter Bellwood tribute screening.</strong></p><p>A 500 year old Scottish swordsman, currently residing in New York City, must confront the last of his immortal opponents, a murderously brutal barbarian who lusts for the fabled &quot;Prize&quot;.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "A 500 year old Scottish swordsman, currently residing in New York City, must confront the last of his immortal opponents, a murderously brutal barbarian who lusts for the fabled \"Prize\".",
        "highlight": false
       }
      ],
