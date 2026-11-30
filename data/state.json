@@ -1,8 +1,8 @@
 {
  "lastReadCount": 34,
  "lastPublish": {
-  "scheduleHash": "b9db6c40672a17e6153096cdeb77ed09c8b2f6a7b9d4afe30878b70e39877df7",
-  "publishedAt": "2026-11-30T19:53:18.802Z"
+  "scheduleHash": "4f83096c1533fcab882ca4ffbb65c8130f2e3e26d200a3a7bd0f3b8e60bf1e5d",
+  "publishedAt": "2026-11-30T19:55:24.589Z"
  },
  "seen": {
   "titles": {
@@ -4335,7 +4335,7 @@
     }
    },
    "ray gunn": {
-    "lastShowtime": "2026-12-06T20:00:00.000Z",
+    "lastShowtime": "2026-12-06T19:30:00.000Z",
     "title": {
      "key": "ray gunn",
      "slug": "ray-gunn",
@@ -4390,7 +4390,7 @@
        "id": "cmwpg0n740uoj07n3qog7vt5f",
        "title": "Ray Gunn",
        "subtitle": null,
-       "startsAt": "2026-12-06T20:00:00.000Z",
+       "startsAt": "2026-12-06T19:30:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1273?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
