@@ -1,8 +1,8 @@
 {
- "lastReadCount": 30,
+ "lastReadCount": 31,
  "lastPublish": {
-  "scheduleHash": "ceb778e76888e04fd514c21b90c6700364427aeb6e8b3a6602b00491a9a118d8",
-  "publishedAt": "2026-11-30T07:56:53.690Z"
+  "scheduleHash": "d4d691007462aae458b4c1ad2bdbd90b21b1fc979af015a09f91fbfde0733cf2",
+  "publishedAt": "2026-11-30T19:47:19.472Z"
  },
  "seen": {
   "titles": {
@@ -1492,7 +1492,7 @@
     }
    },
    "rehearsals for a revolution": {
-    "lastShowtime": "2026-10-27T21:30:00.000Z",
+    "lastShowtime": "2026-12-08T00:30:00.000Z",
     "title": {
      "key": "rehearsals for a revolution",
      "slug": "rehearsals-for-a-revolution",
@@ -1502,10 +1502,22 @@
      "isFilm": true,
      "year": "2026",
      "director": "Pegah Ahangarani",
+     "starring": "Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste",
      "runtime": "1hr 35min",
      "rating": null,
      "synopsis": "Pegah Ahangarani traces her life through five portraits of relatives and mentors. Using personal archives, home videos, protests, and newspapers, she chronicles over 40 years of Iranian history from 1979 to 2026.",
+     "about": [
+      {
+       "text": "Rated PG-13",
+       "highlight": false
+      },
+      {
+       "text": "Pegah Ahangarani traces her life through five portraits of relatives and mentors. Using personal archives, home videos, protests, and newspapers, she chronicles over 40 years of Iranian history from 1979 to 2026.",
+       "highlight": false
+      }
+     ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsj8qjaklb07n3sp8q58bg",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/rehearsals-for-a-revolution",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -1520,16 +1532,22 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsj8qjaklb07n3sp8q58bg",
        "infoHtml": "<p>Year: 2026<br>Director: Pegah Ahangarani<br>Running Time: 1hr 35min</p><p>Pegah Ahangarani traces her life through five portraits of relatives and mentors. Using personal archives, home videos, protests, and newspapers, she chronicles over 40 years of Iranian history from 1979 to 2026.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "Pegah Ahangarani traces her life through five portraits of relatives and mentors. Using personal archives, home videos, protests, and newspapers, she chronicles over 40 years of Iranian history from 1979 to 2026.",
-       "highlight": false
+       "id": "cmx3ohy4asswn06lqz2yemdgh",
+       "title": "Rehearsals for a Revolution",
+       "subtitle": null,
+       "startsAt": "2026-12-08T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2005654528686?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsj8qjaklb07n3sp8q58bg",
+       "infoHtml": "<p>Year: 2026<br>Director: Pegah Ahangarani<br>Starring: Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste<br>Running Time: 1hr 35min</p><p>Rated PG-13</p><p>Pegah Ahangarani traces her life through five portraits of relatives and mentors. Using personal archives, home videos, protests, and newspapers, she chronicles over 40 years of Iranian history from 1979 to 2026.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/rehearsals-for-a-revolution"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "everest: the other side": {
