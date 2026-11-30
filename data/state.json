@@ -1,8 +1,8 @@
 {
- "lastReadCount": 34,
+ "lastReadCount": 36,
  "lastPublish": {
-  "scheduleHash": "4f83096c1533fcab882ca4ffbb65c8130f2e3e26d200a3a7bd0f3b8e60bf1e5d",
-  "publishedAt": "2026-11-30T19:55:24.589Z"
+  "scheduleHash": "521c1a6dcde2d86818a3370a62880138b4b22588dcbcdf5ab42421b1f21bdc19",
+  "publishedAt": "2026-11-30T20:03:18.366Z"
  },
  "seen": {
   "titles": {
@@ -4032,7 +4032,7 @@
     }
    },
    "i play rocky": {
-    "lastShowtime": "2026-12-03T00:15:00.000Z",
+    "lastShowtime": "2026-12-06T22:00:00.000Z",
     "title": {
      "key": "i play rocky",
      "slug": "i-play-rocky",
@@ -4138,6 +4138,34 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfn64xc6s07llbh3ygemn",
        "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min</p><p>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky"
+      },
+      {
+       "id": "cmx3p1ntyuesi06lqxxtbbcxw",
+       "title": "I Play Rocky",
+       "subtitle": null,
+       "startsAt": "2026-12-05T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1298?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12.00 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfnfkxrmn07lprb56oyjj",
+       "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min</p><p>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky2"
+      },
+      {
+       "id": "cmx3p3tigun1q06lqsvaz6baf",
+       "title": "I Play Rocky",
+       "subtitle": null,
+       "startsAt": "2026-12-06T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1299?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfmaaxc6l07ll3ia0cvt3",
+       "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min</p><p>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky3"
       }
      ]
     }
