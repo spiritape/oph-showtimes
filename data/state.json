@@ -1,8 +1,8 @@
 {
  "lastReadCount": 49,
  "lastPublish": {
-  "scheduleHash": "ad136e3ade399b01f9d4213a446be41789adb159c716ee3ce3b7ce8e9306218b",
-  "publishedAt": "2026-12-01T21:55:17.997Z"
+  "scheduleHash": "ed1a1a457a200f28d92a8f4c57d62a028e873c52f54a9437e71162a5a4027954",
+  "publishedAt": "2026-12-01T21:57:21.830Z"
  },
  "seen": {
   "titles": {
@@ -6720,7 +6720,7 @@
     }
    },
    "satellite movie pass": {
-    "lastShowtime": "2027-02-14T21:00:00.000Z",
+    "lastShowtime": "2027-02-14T20:45:00.000Z",
     "title": {
      "key": "satellite movie pass",
      "slug": "satellite-movie-pass",
@@ -6748,7 +6748,7 @@
        "id": "cmx58ivgq7cry06lqi64evrhi",
        "title": "Satellite Movie Pass",
        "subtitle": null,
-       "startsAt": "2027-02-14T21:00:00.000Z",
+       "startsAt": "2027-02-14T20:45:00.000Z",
        "category": "film",
        "ticketUrl": "https://www.ticketweb.com/event/satellite-movie-pass-ojai-playhouse-tickets/15083893",
        "rsvpUrl": null,
