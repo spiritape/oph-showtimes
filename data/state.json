@@ -1,8 +1,8 @@
 {
- "lastReadCount": 42,
+ "lastReadCount": 43,
  "lastPublish": {
-  "scheduleHash": "22b0aa0b9a42f27db1101673f5fb032fa794520c8114299028269b384a5b6ac7",
-  "publishedAt": "2026-12-01T18:17:18.004Z"
+  "scheduleHash": "6548c43c8f0d01d6d6eef3dd650f0710cfac559e42943e7a04ca3f971a281f04",
+  "publishedAt": "2026-12-01T19:31:31.694Z"
  },
  "seen": {
   "titles": {
@@ -6487,6 +6487,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4xn4qrmaft07n6je6meswi",
        "infoHtml": "<p>Year: 2026<br>Director: Beth de Araújo <br>Starring: Mason Reeves, Channing Tatum, Gemma Chan<br>Running Time: 2hr </p><p>Rated R </p><p>After 8-year-old Josephine accidentally witnesses a crime in Golden Gate Park, she acts out in search of a way to regain control of her safety, while adults are helpless to console her.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/josephine"
+      }
+     ]
+    }
+   },
+   "project hail mary": {
+    "lastShowtime": "2026-12-13T00:45:00.000Z",
+    "title": {
+     "key": "project hail mary",
+     "slug": "project-hail-mary",
+     "name": "Project Hail Mary",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Phil Lord, Christopher Miller",
+     "starring": "Ryan Gosling, Ken Leung, Sandra Huller",
+     "runtime": "2hr 36min",
+     "rating": "PG-13",
+     "synopsis": "Based on Andy Weir’s (The Martian) novel of the same name, Project Hail Mary is an exhilarating space adventure set in the near future. Ryland Grace (Ryan Gosling), a school-teacher-turned-astronaut, wakes up from a coma, alone, on a space station with no memory of who he is or his mission. His memory returns in bursts and he pieces together that he was sent to the Tau Ceti solar system, 12 light-years from Earth, to reverse the impact of a space event that had already hurled our planet into the early stages of an Ice Age. As details of the mission unravel, Grace must call on all of his scientific training and sheer ingenuity, but he might not have to do it alone…",
+     "about": [
+      {
+       "text": "Based on Andy Weir’s (The Martian) novel of the same name, Project Hail Mary is an exhilarating space adventure set in the near future. Ryland Grace (Ryan Gosling), a school-teacher-turned-astronaut, wakes up from a coma, alone, on a space station with no memory of who he is or his mission. His memory returns in bursts and he pieces together that he was sent to the Tau Ceti solar system, 12 light-years from Earth, to reverse the impact of a space event that had already hurled our planet into the early stages of an Ice Age. As details of the mission unravel, Grace must call on all of his scientific training and sheer ingenuity, but he might not have to do it alone…",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmlvdj8afgzwx07n4573crz5p",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/project-hail-mary",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx53e6kyxfaj07n6k9swd87m",
+       "title": "Project Hail Mary",
+       "subtitle": null,
+       "startsAt": "2026-12-13T00:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1308?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmlvdj8afgzwx07n4573crz5p",
+       "infoHtml": "<p>Year: 2026<br>Director: Phil Lord, Christopher Miller<br>Starring: Ryan Gosling, Ken Leung, Sandra Huller<br>Running Time: 2hr 36min </p><p>Rated: PG-13</p><p>Based on Andy Weir’s (The Martian) novel of the same name, Project Hail Mary is an exhilarating space adventure set in the near future. Ryland Grace (Ryan Gosling), a school-teacher-turned-astronaut, wakes up from a coma, alone, on a space station with no memory of who he is or his mission. His memory returns in bursts and he pieces together that he was sent to the Tau Ceti solar system, 12 light-years from Earth, to reverse the impact of a space event that had already hurled our planet into the early stages of an Ice Age. As details of the mission unravel, Grace must call on all of his scientific training and sheer ingenuity, but he might not have to do it alone…</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/project-hail-mary"
       }
      ]
     }
