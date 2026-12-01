@@ -1,8 +1,8 @@
 {
- "lastReadCount": 49,
+ "lastReadCount": 50,
  "lastPublish": {
-  "scheduleHash": "ed1a1a457a200f28d92a8f4c57d62a028e873c52f54a9437e71162a5a4027954",
-  "publishedAt": "2026-12-01T21:57:21.830Z"
+  "scheduleHash": "16f41ab8b653aeef7ee8c4c92427bd13f85db38c842439285ce0d6c059b1ddc7",
+  "publishedAt": "2026-12-01T22:55:18.347Z"
  },
  "seen": {
   "titles": {
@@ -234,7 +234,7 @@
     }
    },
    "digger": {
-    "lastShowtime": "2026-11-24T03:00:00.000Z",
+    "lastShowtime": "2026-12-16T03:00:00.000Z",
     "title": {
      "key": "digger",
      "slug": "digger",
@@ -258,19 +258,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/digger",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmu78hktv44u207lqtugpaw4y",
-       "title": "Digger",
-       "subtitle": null,
-       "startsAt": "2026-10-02T02:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1129?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu787g3s45ai07mz5l0fwe84",
-       "infoHtml": "<p>Year: 2026<br>Director: Alejandro G. Iñárritu<br>Starring: Tom Cruise, Riz Ahmed, John Goodman, Sandra Huller<br>Running Time: 2hr 8min</p><p>The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything.</p>"
-      },
       {
        "id": "cmu78k1c452un07mzvym2mxsu",
        "title": "Digger",
@@ -374,6 +361,20 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu787g8s3hs007lqqp1s5fo4",
        "infoHtml": "<p>Year: 2026<br>Director: Alejandro G. Iñárritu<br>Starring: Tom Cruise, Riz Ahmed, John Goodman, Sandra Huller<br>Running Time: 2hr 8min</p><p>The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/digger"
+      },
+      {
+       "id": "cmx5amqkad7e407n6smdqzn5x",
+       "title": "Digger",
+       "subtitle": null,
+       "startsAt": "2026-12-16T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2005731182961?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu787g8s3hs007lqqp1s5fo4",
+       "infoHtml": "<p>Year: 2026<br>Director: Alejandro G. Iñárritu<br>Starring: Tom Cruise, Riz Ahmed, John Goodman, Sandra Huller<br>Running Time: 2hr 8min</p><p>The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/digger"
       }
      ]
