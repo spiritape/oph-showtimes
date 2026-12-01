@@ -1,8 +1,8 @@
 {
- "lastReadCount": 36,
+ "lastReadCount": 37,
  "lastPublish": {
-  "scheduleHash": "693e1416477c92cf0c2a467c71b5992c4cd0100204c9574df81571ae69fe7675",
-  "publishedAt": "2026-12-01T01:07:14.718Z"
+  "scheduleHash": "465955da4fa41f66c64e810b50b7b551ba68a985ba2372d070a853f47e1c8011",
+  "publishedAt": "2026-12-01T01:09:18.475Z"
  },
  "seen": {
   "titles": {
@@ -6214,7 +6214,7 @@
     }
    },
    "hexed": {
-    "lastShowtime": "2026-12-06T20:00:00.000Z",
+    "lastShowtime": "2026-12-13T20:00:00.000Z",
     "title": {
      "key": "hexed",
      "slug": "hexed",
@@ -6255,6 +6255,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx3ztbyalcxg06lqec3h9a28",
        "infoHtml": "<p>Year: 2026<br>Director: Jason Hand, Fawn Veerasunthorn<br>Starring: Hailee Steinfeld, Rashida Jones, Walton Goggins<br>Running Time: 1hr 43min</p><p>Rated PG</p><p>An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/hexed"
+      },
+      {
+       "id": "cmx3zz0mam2xb07n6ebe1dnyf",
+       "title": "Hexed",
+       "subtitle": null,
+       "startsAt": "2026-12-13T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1302?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx3ztc11ltbr07n64h38v9i9",
+       "infoHtml": "<p>Year: 2026<br>Director: Jason Hand, Fawn Veerasunthorn<br>Starring: Hailee Steinfeld, Rashida Jones, Walton Goggins<br>Running Time: 1hr 43min</p><p>Rated PG</p><p>An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/hexed2"
       }
      ]
     }
