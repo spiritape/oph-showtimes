@@ -1,8 +1,8 @@
 {
- "lastReadCount": 39,
+ "lastReadCount": 40,
  "lastPublish": {
-  "scheduleHash": "fa2cf16ad043e9c86e45a2fd409fc15ffeb675e44f3d7a0eca0555b7897dbbc1",
-  "publishedAt": "2026-12-01T16:41:23.122Z"
+  "scheduleHash": "2c8e4bbe56961142fb05be8b3e3a2fc66bc2a3a2d513680cc847aa275d899d5b",
+  "publishedAt": "2026-12-01T16:49:25.489Z"
  },
  "seen": {
   "titles": {
@@ -6353,6 +6353,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmg6q8k2xkakp07n3mmv7pnjc",
        "infoHtml": "<p>Year: 1985<br>Director: Martin Scorsese<br>Starring: Griffin Dunne, Rosanna Arquette, Teri Garr, Linda Fiorentino, John Heard, Tommy Chong, Cheech Marin, Catherine O’Hara<br>Running Time: 1hr 37min</p><p>Rated: R</p><p>Ordinary word processor Paul Hackett experiences the worst night of his life after he agrees to visit Marcy, a Soho resident that he met that evening at a coffee shop.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/after-hours"
+      }
+     ]
+    }
+   },
+   "taxi driver": {
+    "lastShowtime": "2026-12-05T05:15:00.000Z",
+    "title": {
+     "key": "taxi driver",
+     "slug": "taxi-driver",
+     "name": "Taxi Driver",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1976",
+     "director": "Martin Scorsese",
+     "starring": "Robert De Niro, Jodie Foster, Cybil Shepherd, Peter Boyle, Albert Brooks",
+     "runtime": "1hr 54min",
+     "rating": "R",
+     "synopsis": "A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge for violent action.",
+     "about": [
+      {
+       "text": "A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge for violent action.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmnrxgv8zcirm07lt2lpxk23a",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/taxi-driver",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx4xjtvwljur06lqbtpgolkt",
+       "title": "Taxi Driver",
+       "subtitle": null,
+       "startsAt": "2026-12-05T05:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1305?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmnrxgv8zcirm07lt2lpxk23a",
+       "infoHtml": "<p>Year: 1976<br>Director: Martin Scorsese<br>Starring: Robert De Niro, Jodie Foster, Cybil Shepherd, Peter Boyle, Albert Brooks<br>Running Time: 1hr 54min</p><p>Rated: R </p><p>A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge for violent action.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/taxi-driver"
       }
      ]
     }
