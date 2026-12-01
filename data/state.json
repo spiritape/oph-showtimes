@@ -1,8 +1,8 @@
 {
- "lastReadCount": 38,
+ "lastReadCount": 39,
  "lastPublish": {
-  "scheduleHash": "fe4c2ef21c0787c29f4dbd89f2566639e66d49d1da6c651d4b1689741fc10daa",
-  "publishedAt": "2026-12-01T10:42:46.725Z"
+  "scheduleHash": "53737372040763191f06cb200671c2221d2fcc60f3a241f9bf174075943b0545",
+  "publishedAt": "2026-12-01T15:07:15.627Z"
  },
  "seen": {
   "titles": {
@@ -6311,6 +6311,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx429q51p71q07n680110o1t",
        "infoHtml": "<p>Year: 1952<br>Director: Stanley Donen<br>Starring: Gene Kelly, Donald O’Connor, Debbie Reynolds<br>Running Time: 1hr 43min </p><p>Rated: G</p><p>A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/singin-in-the-rain"
+      }
+     ]
+    }
+   },
+   "after hours": {
+    "lastShowtime": "2026-12-06T05:15:00.000Z",
+    "title": {
+     "key": "after hours",
+     "slug": "after-hours",
+     "name": "After Hours",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1985",
+     "director": "Martin Scorsese",
+     "starring": "Griffin Dunne, Rosanna Arquette, Teri Garr, Linda Fiorentino, John Heard, Tommy Chong, Cheech Marin, Catherine O’Hara",
+     "runtime": "1hr 37min",
+     "rating": "R",
+     "synopsis": "Ordinary word processor Paul Hackett experiences the worst night of his life after he agrees to visit Marcy, a Soho resident that he met that evening at a coffee shop.",
+     "about": [
+      {
+       "text": "Ordinary word processor Paul Hackett experiences the worst night of his life after he agrees to visit Marcy, a Soho resident that he met that evening at a coffee shop.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmg6q8k2xkakp07n3mmv7pnjc",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/after-hours",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx4tyfv5gsq107n6enrbn0kb",
+       "title": "After Hours",
+       "subtitle": null,
+       "startsAt": "2026-12-06T05:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1304?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmg6q8k2xkakp07n3mmv7pnjc",
+       "infoHtml": "<p>Year: 1985<br>Director: Martin Scorsese<br>Starring: Griffin Dunne, Rosanna Arquette, Teri Garr, Linda Fiorentino, John Heard, Tommy Chong, Cheech Marin, Catherine O’Hara<br>Running Time: 1hr 37min</p><p>Rated: R</p><p>Ordinary word processor Paul Hackett experiences the worst night of his life after he agrees to visit Marcy, a Soho resident that he met that evening at a coffee shop.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/after-hours"
       }
      ]
     }
