@@ -1,8 +1,8 @@
 {
- "lastReadCount": 36,
+ "lastReadCount": 35,
  "lastPublish": {
-  "scheduleHash": "fe389dcbc41d58b78f125db21c415ae887ef5364d7960f43acf9007d48a33518",
-  "publishedAt": "2026-11-30T21:39:19.460Z"
+  "scheduleHash": "a5d14b2972d317a5213a183416a67e8afe94b97cc98b0037d1787f6908ca51ca",
+  "publishedAt": "2026-12-01T00:57:17.962Z"
  },
  "seen": {
   "titles": {
@@ -4377,7 +4377,7 @@
     }
    },
    "ray gunn": {
-    "lastShowtime": "2026-12-06T19:30:00.000Z",
+    "lastShowtime": "2026-12-05T20:00:00.000Z",
     "title": {
      "key": "ray gunn",
      "slug": "ray-gunn",
@@ -4397,7 +4397,7 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpdahr7rkn207n32yywwcoi",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpgdrp81r3h07n3gppdy7zb",
      "sourceUrl": "https://www.ojaiplayhouse.com/event/ray-gunn",
      "livestreamUrl": null,
      "showtimes": [
@@ -4424,23 +4424,9 @@
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpdahr7rkn207n32yywwcoi",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpgdrp81r3h07n3gppdy7zb",
        "infoHtml": "<p>Year: 2026<br>Director: Brad Bird<br>Starring: Sam Rockwell, Scarlett Johansson, Tom Waits<br>Running Time: 1hr 59min</p><p>Rated: PG</p><p>In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.</p><p>  </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/ray-gunn"
-      },
-      {
-       "id": "cmwpg0n740uoj07n3qog7vt5f",
-       "title": "Ray Gunn",
-       "subtitle": null,
-       "startsAt": "2026-12-06T19:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1273?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpgdrp81r3h07n3gppdy7zb",
-       "infoHtml": "<p>Year: 2026<br>Director: Brad Bird<br>Starring: Sam Rockwell, Scarlett Johansson, Tom Waits<br>Running Time: 1hr 59min</p><p>Rated: PG</p><p>In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.</p><p> </p>",
-       "sourceUrl": "https://www.ojaiplayhouse.com/event/ray-gunn2"
       }
      ]
     }
