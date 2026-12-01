@@ -1,8 +1,8 @@
 {
- "lastReadCount": 46,
+ "lastReadCount": 47,
  "lastPublish": {
-  "scheduleHash": "a78a210cb642b29fcbee728b2c5181b4f2fef68578926aec22cac5c87bbb359c",
-  "publishedAt": "2026-12-01T20:59:16.449Z"
+  "scheduleHash": "159493ae084801bb916befa8169fc6bd2dac811c1e6cf1495af08f7c018ce863",
+  "publishedAt": "2026-12-01T21:03:15.477Z"
  },
  "seen": {
   "titles": {
@@ -6627,6 +6627,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7grobio07n66kx81tvv",
        "infoHtml": "<p>Year: 2026<br>Director: David Shadrack Smith<br>Running Time: 1hr 40min</p><p>The untold story of an unruly TV channel that shattered norms, subverted media, and provoked battles over content decades before the internet. Rare archives from New York&#39;s underground capture a world of controversial creators who transformed our TVs into groundbreaking spaces for self-expression that foretold today’s debates around platforms, power, and free speech.</p><p>  </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/public-access-satellite-tour"
+      }
+     ]
+    }
+   },
+   "cramps! a period piece (satellite tour)": {
+    "lastShowtime": "2027-02-15T01:00:00.000Z",
+    "title": {
+     "key": "cramps! a period piece (satellite tour)",
+     "slug": "cramps-a-period-piece-satellite-tour",
+     "name": "Cramps! A Period Piece (Satellite Tour)",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2025",
+     "director": "Brooke H. Cellars",
+     "starring": "Lauren Kitchen, Martinit Bear, Jared Bankens, Brooklyn Woods, Vincent Stalba",
+     "runtime": "1hr 29min",
+     "rating": null,
+     "synopsis": "Cramps A Period Piece is a surreal horror comedy that externalizes the agonizing reality of living with endometriosis. Shot entirely on expired analog film stock, this vivid genre piece follows Agnes Applewhite as she navigates intense family tensions and medical gaslighting while trying to understand the monstrous, glittery transformations happening to her body. Agnes eventually finds solace, confidence, and a sense of belonging through an eccentric found family at a local beauty salon. Equal parts campy midnight movie and cathartic feminist scream, the film serves as a raw, DIY challenge to societal taboos surrounding uterine health.",
+     "about": [
+      {
+       "text": "Cramps A Period Piece is a surreal horror comedy that externalizes the agonizing reality of living with endometriosis. Shot entirely on expired analog film stock, this vivid genre piece follows Agnes Applewhite as she navigates intense family tensions and medical gaslighting while trying to understand the monstrous, glittery transformations happening to her body. Agnes eventually finds solace, confidence, and a sense of belonging through an eccentric found family at a local beauty salon. Equal parts campy midnight movie and cathartic feminist scream, the film serves as a raw, DIY challenge to societal taboos surrounding uterine health.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ycwc5oecx07n60vz4lxmo",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/cramps-a-period-piece-satellite-tour",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx56n3ws3mm007n6uhve4xfp",
+       "title": "Cramps! A Period Piece (Satellite Tour)",
+       "subtitle": null,
+       "startsAt": "2027-02-15T01:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1314?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ycwc5oecx07n60vz4lxmo",
+       "infoHtml": "<p>Year: 2025<br>Director: Brooke H. Cellars<br>Starring: Lauren Kitchen, Martinit Bear, Jared Bankens, Brooklyn Woods, Vincent Stalba<br>Running Time: 1hr 29min </p><p>Cramps A Period Piece is a surreal horror comedy that externalizes the agonizing reality of living with endometriosis. Shot entirely on expired analog film stock, this vivid genre piece follows Agnes Applewhite as she navigates intense family tensions and medical gaslighting while trying to understand the monstrous, glittery transformations happening to her body. Agnes eventually finds solace, confidence, and a sense of belonging through an eccentric found family at a local beauty salon. Equal parts campy midnight movie and cathartic feminist scream, the film serves as a raw, DIY challenge to societal taboos surrounding uterine health.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/cramps-a-period-piece-satellite-tour"
       }
      ]
     }
