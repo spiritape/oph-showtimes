@@ -1,8 +1,8 @@
 {
  "lastReadCount": 41,
  "lastPublish": {
-  "scheduleHash": "380daf2479384c2aaec3684cf83d37cb0d0554ab3e4d1c05d136b398bd7126d6",
-  "publishedAt": "2026-12-01T16:55:21.674Z"
+  "scheduleHash": "0026002320dcb35491fc146dba1322bd774af2ff1a220355b98f4d03257cf9c9",
+  "publishedAt": "2026-12-01T16:57:20.138Z"
  },
  "seen": {
   "titles": {
@@ -6435,7 +6435,7 @@
        "startsAt": "2026-12-11T03:00:00.000Z",
        "category": "film",
        "ticketUrl": null,
-       "rsvpUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2005709001616?aff=oddtdtcreator",
        "livestreamUrl": null,
        "price": "REGISTRATION REQUIRED",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4xn4qrmaft07n6je6meswi",
