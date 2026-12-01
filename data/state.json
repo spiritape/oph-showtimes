@@ -1,8 +1,8 @@
 {
- "lastReadCount": 48,
+ "lastReadCount": 49,
  "lastPublish": {
-  "scheduleHash": "0e19c09dab1bd6ac6a78cc66a7dd4d97d4a649056c1982e33b42c68fa80f6466",
-  "publishedAt": "2026-12-01T21:05:24.835Z"
+  "scheduleHash": "ad136e3ade399b01f9d4213a446be41789adb159c716ee3ce3b7ce8e9306218b",
+  "publishedAt": "2026-12-01T21:55:17.997Z"
  },
  "seen": {
   "titles": {
@@ -6715,6 +6715,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ypzz7ozfp07n6hzk1erhc",
        "infoHtml": "<p>Year: 2025<br>Director: Brooke H. Cellars<br>Starring: Joe Fadem, James Urbaniak, Tipper Newton, Vera Drew<br>Running Time: 1hr 29min </p><p>Joe is an ad-seller (Josh Fadem) for one of the last alt-weeklies in the country. After witnessing a murder, he is confronted by the killer (James Urbaniak) and coerced into becoming the killer&#39;s reluctant confidant. This relationship gets complicated when the ad-seller is also tasked with helping a reporter (Kaylene Snarsky) actively investigate a series of disappearances that Joe realizes are connected to the killer. As the murderer begins to haunt Joe&#39;s every waking moment, Joe must decide</p><p>whether to sabotage this investigation or risk becoming the next victim by exposing the murderer. With the bodies piling up... will Joe do the right thing?</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/every-heavy-thing-satellite-tour"
+      }
+     ]
+    }
+   },
+   "satellite movie pass": {
+    "lastShowtime": "2027-02-14T21:00:00.000Z",
+    "title": {
+     "key": "satellite movie pass",
+     "slug": "satellite-movie-pass",
+     "name": "Satellite Movie Pass",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": null,
+     "director": null,
+     "starring": null,
+     "runtime": null,
+     "rating": null,
+     "synopsis": "This pass allows holder to attend all Satellite movie screenings at the Ojai Playhouse on February 14th, 2027.\nLucky Lu 1PM\nPublic Access 3PM\nCramps! A Period Piece 5PM\nEvery Heavy Thing 7PM",
+     "about": [
+      {
+       "text": "This pass allows holder to attend all Satellite movie screenings at the Ojai Playhouse on February 14th, 2027.\nLucky Lu 1PM\nPublic Access 3PM\nCramps! A Period Piece 5PM\nEvery Heavy Thing 7PM",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7grobio07n66kx81tvv",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/satellite-movie-pass",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx58ivgq7cry06lqi64evrhi",
+       "title": "Satellite Movie Pass",
+       "subtitle": null,
+       "startsAt": "2027-02-14T21:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://www.ticketweb.com/event/satellite-movie-pass-ojai-playhouse-tickets/15083893",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$35",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7grobio07n66kx81tvv",
+       "infoHtml": "<p>This pass allows holder to attend all Satellite movie screenings at the Ojai Playhouse on February 14th, 2027.<br><br><br><strong>Lucky Lu </strong>1PM<br><br><strong>Public Access </strong>3PM<br><br><strong>Cramps! A Period Piece</strong> 5PM<br><br><strong>Every Heavy Thing </strong>7PM</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/satellite-movie-pass"
       }
      ]
     }
