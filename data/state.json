@@ -1,8 +1,8 @@
 {
- "lastReadCount": 35,
+ "lastReadCount": 36,
  "lastPublish": {
-  "scheduleHash": "a5d14b2972d317a5213a183416a67e8afe94b97cc98b0037d1787f6908ca51ca",
-  "publishedAt": "2026-12-01T00:57:17.962Z"
+  "scheduleHash": "693e1416477c92cf0c2a467c71b5992c4cd0100204c9574df81571ae69fe7675",
+  "publishedAt": "2026-12-01T01:07:14.718Z"
  },
  "seen": {
   "titles": {
@@ -6209,6 +6209,52 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmd65ey7pav4h07muuc2v16mn",
        "infoHtml": "<p>Year: 1984<br>Director: David Lynch<br>Starring: Kyle MacLachlan, Virginia Madsen, Francesca Annis, Everett McGill, Brad Dourif, Sean Young, Sting<br>Running Time: 2hr 17min</p><p>The long-awaited film version of Frank Herbert&#39;s classic science fiction epic, Dune, explodes on the screen with dazzling special effects, unforgettable images, and powerful performances. The saga of intergalactic warrior Paul Atreides (Kyle MacLachlan) and his messianic rise to leadership features an all-star cast, including Jose Ferrer, Max Von Sydow, Oscar® winner Linda Hunt and rock legend, Sting. This monumental Dino DeLaurentiis presentation is directed by David Lynch (The Elephant Man, Eraserhead), with photography by Academy Award® winner Freddie Francis, music by Grammy® winner Toto, and incredible monster creation by E.T.&#39;s Carlo Rambaldi. </p><p>Visit an unbelievable world beyond time and space and experience the ultimate adventure that goes beyond the imagination.</p><p><strong>4K RESTORATION</strong></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/dune-david-lynch-4k-restored"
+      }
+     ]
+    }
+   },
+   "hexed": {
+    "lastShowtime": "2026-12-06T20:00:00.000Z",
+    "title": {
+     "key": "hexed",
+     "slug": "hexed",
+     "name": "Hexed",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Jason Hand, Fawn Veerasunthorn",
+     "starring": "Hailee Steinfeld, Rashida Jones, Walton Goggins",
+     "runtime": "1hr 43min",
+     "rating": null,
+     "synopsis": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
+     "about": [
+      {
+       "text": "Rated PG",
+       "highlight": false
+      },
+      {
+       "text": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx3ztbyalcxg06lqec3h9a28",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/hexed",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx3zx0fxlzag07n6jtsewxtd",
+       "title": "Hexed",
+       "subtitle": null,
+       "startsAt": "2026-12-06T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1301?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx3ztbyalcxg06lqec3h9a28",
+       "infoHtml": "<p>Year: 2026<br>Director: Jason Hand, Fawn Veerasunthorn<br>Starring: Hailee Steinfeld, Rashida Jones, Walton Goggins<br>Running Time: 1hr 43min</p><p>Rated PG</p><p>An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/hexed"
       }
      ]
     }
