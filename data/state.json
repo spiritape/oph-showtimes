@@ -1,8 +1,8 @@
 {
- "lastReadCount": 44,
+ "lastReadCount": 46,
  "lastPublish": {
-  "scheduleHash": "c325c75c2bec2523b3bde7a3208b391b03268a9fc19f7ebc345e51ad7a8cdd76",
-  "publishedAt": "2026-12-01T19:49:17.172Z"
+  "scheduleHash": "a78a210cb642b29fcbee728b2c5181b4f2fef68578926aec22cac5c87bbb359c",
+  "publishedAt": "2026-12-01T20:59:16.449Z"
  },
  "seen": {
   "titles": {
@@ -6543,6 +6543,90 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmlvdj8afgzwx07n4573crz5p",
        "infoHtml": "<p>Year: 2026<br>Director: Phil Lord, Christopher Miller<br>Starring: Ryan Gosling, Ken Leung, Sandra Huller<br>Running Time: 2hr 36min </p><p>Rated: PG-13</p><p>Based on Andy Weir’s (The Martian) novel of the same name, Project Hail Mary is an exhilarating space adventure set in the near future. Ryland Grace (Ryan Gosling), a school-teacher-turned-astronaut, wakes up from a coma, alone, on a space station with no memory of who he is or his mission. His memory returns in bursts and he pieces together that he was sent to the Tau Ceti solar system, 12 light-years from Earth, to reverse the impact of a space event that had already hurled our planet into the early stages of an Ice Age. As details of the mission unravel, Grace must call on all of his scientific training and sheer ingenuity, but he might not have to do it alone…</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/project-hail-mary"
+      }
+     ]
+    }
+   },
+   "lucky lu (satellite tour)": {
+    "lastShowtime": "2027-02-14T21:00:00.000Z",
+    "title": {
+     "key": "lucky lu (satellite tour)",
+     "slug": "lucky-lu-satellite-tour",
+     "name": "Lucky Lu (Satellite Tour)",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2025",
+     "director": "Lloyd Lee Choi",
+     "starring": "Chang Chen, Fala Chen, Carabelle Manna Wei",
+     "runtime": "1hr 43min",
+     "rating": null,
+     "synopsis": "LU, an immigrant in New York City, puts the final touches to his new studio apartment for the long awaited arrival of his wife (CHUN) and daughter (QUEENIE) after years being apart. Lu rents out an e-bike and driver profile to deliver food - a new job that has allowed him to afford this new apartment for his family. After a difficult delivery, Lu returns to the street only to discover his e-bike has been stolen. Lu embarks on a panicked search to find the thief. Both the police and security cameras prove useless. Without the bike, his livelihood is in jeopardy - and the home for his family. Lu must find another $1200 for a new e-bike deposit. Lu pawns some of his belongings, but only gets a measly amount in return. He then turns to his community for help. But through each interaction with old embittered friends and former business partners, we learn that Lu has become a pariah - distrusted by those who have been burned by him, or know that his promises are fleeting. He even turns to a loan shark, but is denied when he’s caught in a lie.",
+     "about": [
+      {
+       "text": "LU, an immigrant in New York City, puts the final touches to his new studio apartment for the long awaited arrival of his wife (CHUN) and daughter (QUEENIE) after years being apart. Lu rents out an e-bike and driver profile to deliver food - a new job that has allowed him to afford this new apartment for his family. After a difficult delivery, Lu returns to the street only to discover his e-bike has been stolen. Lu embarks on a panicked search to find the thief. Both the police and security cameras prove useless. Without the bike, his livelihood is in jeopardy - and the home for his family. Lu must find another $1200 for a new e-bike deposit. Lu pawns some of his belongings, but only gets a measly amount in return. He then turns to his community for help. But through each interaction with old embittered friends and former business partners, we learn that Lu has become a pariah - distrusted by those who have been burned by him, or know that his promises are fleeting. He even turns to a loan shark, but is denied when he’s caught in a lie.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7dunq5v06lqjp5hzk2a",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/lucky-lu-satellite-tour",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx56guzn38ik07n6z6hvm2df",
+       "title": "Lucky Lu (Satellite Tour)",
+       "subtitle": null,
+       "startsAt": "2027-02-14T21:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1312?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7dunq5v06lqjp5hzk2a",
+       "infoHtml": "<p>Year: 2025<br>Director: Lloyd Lee Choi<br>Starring: Chang Chen, Fala Chen, Carabelle Manna Wei <br>Running Time: 1hr 43min </p><p>LU, an immigrant in New York City, puts the final touches to his new studio apartment for the long awaited arrival of his wife (CHUN) and daughter (QUEENIE) after years being apart. Lu rents out an e-bike and driver profile to deliver food - a new job that has allowed him to afford this new apartment for his family. After a difficult delivery, Lu returns to the street only to discover his e-bike has been stolen. Lu embarks on a panicked search to find the thief. Both the police and security cameras prove useless. Without the bike, his livelihood is in jeopardy - and the home for his family. Lu must find another $1200 for a new e-bike deposit. Lu pawns some of his belongings, but only gets a measly amount in return. He then turns to his community for help. But through each interaction with old embittered friends and former business partners, we learn that Lu has become a pariah - distrusted by those who have been burned by him, or know that his promises are fleeting. He even turns to a loan shark, but is denied when he’s caught in a lie.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/lucky-lu-satellite-tour"
+      }
+     ]
+    }
+   },
+   "public access (satellite tour)": {
+    "lastShowtime": "2027-02-14T23:00:00.000Z",
+    "title": {
+     "key": "public access (satellite tour)",
+     "slug": "public-access-satellite-tour",
+     "name": "Public Access (Satellite Tour)",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "David Shadrack Smith",
+     "starring": null,
+     "runtime": "1hr 40min",
+     "rating": null,
+     "synopsis": "The untold story of an unruly TV channel that shattered norms, subverted media, and provoked battles over content decades before the internet. Rare archives from New York's underground capture a world of controversial creators who transformed our TVs into groundbreaking spaces for self-expression that foretold today’s debates around platforms, power, and free speech.",
+     "about": [
+      {
+       "text": "The untold story of an unruly TV channel that shattered norms, subverted media, and provoked battles over content decades before the internet. Rare archives from New York's underground capture a world of controversial creators who transformed our TVs into groundbreaking spaces for self-expression that foretold today’s debates around platforms, power, and free speech.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7grobio07n66kx81tvv",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/public-access-satellite-tour",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx56jeo32qrp06lqyf5732yh",
+       "title": "Public Access (Satellite Tour)",
+       "subtitle": null,
+       "startsAt": "2027-02-14T23:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1313?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7grobio07n66kx81tvv",
+       "infoHtml": "<p>Year: 2026<br>Director: David Shadrack Smith<br>Running Time: 1hr 40min</p><p>The untold story of an unruly TV channel that shattered norms, subverted media, and provoked battles over content decades before the internet. Rare archives from New York&#39;s underground capture a world of controversial creators who transformed our TVs into groundbreaking spaces for self-expression that foretold today’s debates around platforms, power, and free speech.</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/public-access-satellite-tour"
       }
      ]
     }
