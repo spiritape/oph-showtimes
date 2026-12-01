@@ -1,8 +1,8 @@
 {
- "lastReadCount": 47,
+ "lastReadCount": 48,
  "lastPublish": {
-  "scheduleHash": "159493ae084801bb916befa8169fc6bd2dac811c1e6cf1495af08f7c018ce863",
-  "publishedAt": "2026-12-01T21:03:15.477Z"
+  "scheduleHash": "0e19c09dab1bd6ac6a78cc66a7dd4d97d4a649056c1982e33b42c68fa80f6466",
+  "publishedAt": "2026-12-01T21:05:24.835Z"
  },
  "seen": {
   "titles": {
@@ -6669,6 +6669,52 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ycwc5oecx07n60vz4lxmo",
        "infoHtml": "<p>Year: 2025<br>Director: Brooke H. Cellars<br>Starring: Lauren Kitchen, Martinit Bear, Jared Bankens, Brooklyn Woods, Vincent Stalba<br>Running Time: 1hr 29min </p><p>Cramps A Period Piece is a surreal horror comedy that externalizes the agonizing reality of living with endometriosis. Shot entirely on expired analog film stock, this vivid genre piece follows Agnes Applewhite as she navigates intense family tensions and medical gaslighting while trying to understand the monstrous, glittery transformations happening to her body. Agnes eventually finds solace, confidence, and a sense of belonging through an eccentric found family at a local beauty salon. Equal parts campy midnight movie and cathartic feminist scream, the film serves as a raw, DIY challenge to societal taboos surrounding uterine health.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/cramps-a-period-piece-satellite-tour"
+      }
+     ]
+    }
+   },
+   "every heavy thing (satellite tour)": {
+    "lastShowtime": "2027-02-15T03:00:00.000Z",
+    "title": {
+     "key": "every heavy thing (satellite tour)",
+     "slug": "every-heavy-thing-satellite-tour",
+     "name": "Every Heavy Thing (Satellite Tour)",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2025",
+     "director": "Brooke H. Cellars",
+     "starring": "Joe Fadem, James Urbaniak, Tipper Newton, Vera Drew",
+     "runtime": "1hr 29min",
+     "rating": null,
+     "synopsis": "Joe is an ad-seller (Josh Fadem) for one of the last alt-weeklies in the country. After witnessing a murder, he is confronted by the killer (James Urbaniak) and coerced into becoming the killer's reluctant confidant. This relationship gets complicated when the ad-seller is also tasked with helping a reporter (Kaylene Snarsky) actively investigate a series of disappearances that Joe realizes are connected to the killer. As the murderer begins to haunt Joe's every waking moment, Joe must decide",
+     "about": [
+      {
+       "text": "Joe is an ad-seller (Josh Fadem) for one of the last alt-weeklies in the country. After witnessing a murder, he is confronted by the killer (James Urbaniak) and coerced into becoming the killer's reluctant confidant. This relationship gets complicated when the ad-seller is also tasked with helping a reporter (Kaylene Snarsky) actively investigate a series of disappearances that Joe realizes are connected to the killer. As the murderer begins to haunt Joe's every waking moment, Joe must decide",
+       "highlight": false
+      },
+      {
+       "text": "whether to sabotage this investigation or risk becoming the next victim by exposing the murderer. With the bodies piling up... will Joe do the right thing?",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ypzz7ozfp07n6hzk1erhc",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/every-heavy-thing-satellite-tour",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx56qnpl372806lqy4dyoto3",
+       "title": "Every Heavy Thing (Satellite Tour)",
+       "subtitle": null,
+       "startsAt": "2027-02-15T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1315?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ypzz7ozfp07n6hzk1erhc",
+       "infoHtml": "<p>Year: 2025<br>Director: Brooke H. Cellars<br>Starring: Joe Fadem, James Urbaniak, Tipper Newton, Vera Drew<br>Running Time: 1hr 29min </p><p>Joe is an ad-seller (Josh Fadem) for one of the last alt-weeklies in the country. After witnessing a murder, he is confronted by the killer (James Urbaniak) and coerced into becoming the killer&#39;s reluctant confidant. This relationship gets complicated when the ad-seller is also tasked with helping a reporter (Kaylene Snarsky) actively investigate a series of disappearances that Joe realizes are connected to the killer. As the murderer begins to haunt Joe&#39;s every waking moment, Joe must decide</p><p>whether to sabotage this investigation or risk becoming the next victim by exposing the murderer. With the bodies piling up... will Joe do the right thing?</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/every-heavy-thing-satellite-tour"
       }
      ]
     }
