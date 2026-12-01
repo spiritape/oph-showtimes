@@ -1,8 +1,8 @@
 {
  "lastReadCount": 39,
  "lastPublish": {
-  "scheduleHash": "53737372040763191f06cb200671c2221d2fcc60f3a241f9bf174075943b0545",
-  "publishedAt": "2026-12-01T15:07:15.627Z"
+  "scheduleHash": "fa2cf16ad043e9c86e45a2fd409fc15ffeb675e44f3d7a0eca0555b7897dbbc1",
+  "publishedAt": "2026-12-01T16:41:23.122Z"
  },
  "seen": {
   "titles": {
@@ -4157,7 +4157,7 @@
        "id": "cmx3p1ntyuesi06lqxxtbbcxw",
        "title": "I Play Rocky",
        "subtitle": null,
-       "startsAt": "2026-12-05T03:00:00.000Z",
+       "startsAt": "2026-12-05T02:45:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1298?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
