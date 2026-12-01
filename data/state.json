@@ -1,8 +1,8 @@
 {
- "lastReadCount": 43,
+ "lastReadCount": 44,
  "lastPublish": {
-  "scheduleHash": "6548c43c8f0d01d6d6eef3dd650f0710cfac559e42943e7a04ca3f971a281f04",
-  "publishedAt": "2026-12-01T19:31:31.694Z"
+  "scheduleHash": "c325c75c2bec2523b3bde7a3208b391b03268a9fc19f7ebc345e51ad7a8cdd76",
+  "publishedAt": "2026-12-01T19:49:17.172Z"
  },
  "seen": {
   "titles": {
@@ -1261,7 +1261,7 @@
     }
    },
    "spider-man: brand new day": {
-    "lastShowtime": "2026-10-03T19:00:00.000Z",
+    "lastShowtime": "2026-12-12T22:00:00.000Z",
     "title": {
      "key": "spider-man: brand new day",
      "slug": "spider-man-brand-new-day",
@@ -1271,10 +1271,18 @@
      "isFilm": true,
      "year": "2026",
      "director": "Destin Daniel Cretton",
+     "starring": "Tom Holland, Zendaya, Mark Ruffalo, Jon Bernthal",
      "runtime": "2hr 25min",
      "rating": null,
      "synopsis": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+     "about": [
+      {
+       "text": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+       "highlight": false
+      }
+     ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmulm0odplrk507lmemf726ky",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/spider-man-brand-new-day",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -1289,16 +1297,22 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmulm0odplrk507lmemf726ky",
        "infoHtml": "<p>Year: 2026<br>Director: Destin Daniel Cretton<br>Starring: Tom Holland, Zendaya, Mark Ruffalo, Jon Bernthal<br>Running Time: 2hr 25min</p><p>A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
-       "highlight": false
+       "id": "cmx53u44myfd707n64ymjher6",
+       "title": "Spider-Man: Brand New Day",
+       "subtitle": null,
+       "startsAt": "2026-12-12T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2005719761800?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmulm0odplrk507lmemf726ky",
+       "infoHtml": "<p>Year: 2026<br>Director: Destin Daniel Cretton<br>Starring: Tom Holland, Zendaya, Mark Ruffalo, Jon Bernthal<br>Running Time: 2hr 25min</p><p>A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/spider-man-brand-new-day"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "shaun the sheep: the beast of mossy bottom": {
