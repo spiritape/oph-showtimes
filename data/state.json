@@ -1,8 +1,8 @@
 {
- "lastReadCount": 40,
+ "lastReadCount": 41,
  "lastPublish": {
-  "scheduleHash": "2c8e4bbe56961142fb05be8b3e3a2fc66bc2a3a2d513680cc847aa275d899d5b",
-  "publishedAt": "2026-12-01T16:49:25.489Z"
+  "scheduleHash": "7dd49297f02e8d1bcba06d8d12d32c1156bf5c1ed478a78ee5a6dd8c8c5d474b",
+  "publishedAt": "2026-12-01T16:53:19.318Z"
  },
  "seen": {
   "titles": {
@@ -6395,6 +6395,52 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmnrxgv8zcirm07lt2lpxk23a",
        "infoHtml": "<p>Year: 1976<br>Director: Martin Scorsese<br>Starring: Robert De Niro, Jodie Foster, Cybil Shepherd, Peter Boyle, Albert Brooks<br>Running Time: 1hr 54min</p><p>Rated: R </p><p>A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge for violent action.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/taxi-driver"
+      }
+     ]
+    }
+   },
+   "josephine": {
+    "lastShowtime": "2026-12-11T03:00:00.000Z",
+    "title": {
+     "key": "josephine",
+     "slug": "josephine",
+     "name": "Josephine",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Beth de Araújo",
+     "starring": "Mason Reeves, Channing Tatum, Gemma Chan",
+     "runtime": "2hr",
+     "rating": null,
+     "synopsis": "After 8-year-old Josephine accidentally witnesses a crime in Golden Gate Park, she acts out in search of a way to regain control of her safety, while adults are helpless to console her.",
+     "about": [
+      {
+       "text": "Rated R",
+       "highlight": false
+      },
+      {
+       "text": "After 8-year-old Josephine accidentally witnesses a crime in Golden Gate Park, she acts out in search of a way to regain control of her safety, while adults are helpless to console her.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4xn4qrmaft07n6je6meswi",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/josephine",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx4xonnslvke06lqxukmou47",
+       "title": "Josephine",
+       "subtitle": null,
+       "startsAt": "2026-12-11T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4xn4qrmaft07n6je6meswi",
+       "infoHtml": "<p>Year: 2026<br>Director: Beth de Araújo <br>Starring: Mason Reeves, Channing Tatum, Gemma Chan<br>Running Time: 2hr </p><p>Rated R </p><p>After 8-year-old Josephine accidentally witnesses a crime in Golden Gate Park, she acts out in search of a way to regain control of her safety, while adults are helpless to console her.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/josephine"
       }
      ]
     }
