@@ -1,8 +1,8 @@
 {
- "lastReadCount": 37,
+ "lastReadCount": 38,
  "lastPublish": {
-  "scheduleHash": "465955da4fa41f66c64e810b50b7b551ba68a985ba2372d070a853f47e1c8011",
-  "publishedAt": "2026-12-01T01:09:18.475Z"
+  "scheduleHash": "fe4c2ef21c0787c29f4dbd89f2566639e66d49d1da6c651d4b1689741fc10daa",
+  "publishedAt": "2026-12-01T02:15:22.538Z"
  },
  "seen": {
   "titles": {
@@ -6269,6 +6269,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx3ztc11ltbr07n64h38v9i9",
        "infoHtml": "<p>Year: 2026<br>Director: Jason Hand, Fawn Veerasunthorn<br>Starring: Hailee Steinfeld, Rashida Jones, Walton Goggins<br>Running Time: 1hr 43min</p><p>Rated PG</p><p>An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/hexed2"
+      }
+     ]
+    }
+   },
+   "singin’ in the rain": {
+    "lastShowtime": "2026-12-01T21:00:00.000Z",
+    "title": {
+     "key": "singin’ in the rain",
+     "slug": "singin-in-the-rain",
+     "name": "Singin’ in the Rain",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1952",
+     "director": "Stanley Donen",
+     "starring": "Gene Kelly, Donald O’Connor, Debbie Reynolds",
+     "runtime": "1hr 43min",
+     "rating": "G",
+     "synopsis": "A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.",
+     "about": [
+      {
+       "text": "A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx429q51p71q07n680110o1t",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/singin-in-the-rain",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx42bmwgot6606lq94vkmcns",
+       "title": "Singin’ in the Rain",
+       "subtitle": null,
+       "startsAt": "2026-12-01T21:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1303?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx429q51p71q07n680110o1t",
+       "infoHtml": "<p>Year: 1952<br>Director: Stanley Donen<br>Starring: Gene Kelly, Donald O’Connor, Debbie Reynolds<br>Running Time: 1hr 43min </p><p>Rated: G</p><p>A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/singin-in-the-rain"
       }
      ]
     }
