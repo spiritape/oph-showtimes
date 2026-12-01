@@ -1,8 +1,8 @@
 {
- "lastReadCount": 42,
+ "lastReadCount": 43,
  "lastPublish": {
-  "scheduleHash": "c82122aeccd4b2948de1564665cf5c204d1a9f252d2f898daed1a64ecdb7b74f",
-  "publishedAt": "2026-12-01T17:53:18.482Z"
+  "scheduleHash": "015cd1d61fcb3f43e4bcd5cfd533b761b289bd20f40b78b90abe66662ffb022e",
+  "publishedAt": "2026-12-01T18:01:16.645Z"
  },
  "seen": {
   "titles": {
@@ -4945,21 +4945,25 @@
     }
    },
    "queen at sea": {
-    "lastShowtime": "2026-11-23T00:15:00.000Z",
+    "lastShowtime": "2026-12-09T00:30:00.000Z",
     "title": {
      "key": "queen at sea",
      "slug": "queen-at-sea",
      "name": "Queen at Sea",
      "subtitle": null,
-     "category": "film",
+     "category": null,
      "isFilm": true,
      "year": "2026",
      "director": "Lance Hammer",
      "starring": "Juliette Binoche, Tom Courtenay, Anna Calder-Marshall",
      "runtime": "2hr 1min",
      "rating": null,
-     "synopsis": "As dementia erodes a woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interest, navigating love and the fragile boundaries between care, protection, and autonomy.",
+     "synopsis": "2026 Gotham Awards Winner\nOutstanding Supporting Performance\nTom Courtenay",
      "about": [
+      {
+       "text": "2026 Gotham Awards Winner\nOutstanding Supporting Performance\nTom Courtenay",
+       "highlight": false
+      },
       {
        "text": "As dementia erodes a woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interest, navigating love and the fragile boundaries between care, protection, and autonomy.",
        "highlight": false
@@ -4981,6 +4985,20 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvtrc7qxrcgs07lqd1acjtve",
        "infoHtml": "<p>Year: 2026<br>Director: Lance Hammer<br>Starring: Juliette Binoche, Tom Courtenay, Anna Calder-Marshall<br>Running Time: 2hr 1min</p><p>As dementia erodes a woman&#39;s ability to communicate her inner life, her husband and daughter struggle to act in her best interest, navigating love and the fragile boundaries between care, protection, and autonomy.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/queen-at-sea"
+      },
+      {
+       "id": "cmx4zzz1rqlpx06lqwecfl5mm",
+       "title": "Queen at Sea",
+       "subtitle": null,
+       "startsAt": "2026-12-09T00:30:00.000Z",
+       "category": null,
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1307?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvtrc7qxrcgs07lqd1acjtve",
+       "infoHtml": "<p>Year: 2026<br>Director: Lance Hammer<br>Starring: Juliette Binoche, Tom Courtenay, Anna Calder-Marshall<br>Running Time: 2hr 1min </p><p>2026 Gotham Awards Winner<br>Outstanding Supporting Performance<br>Tom Courtenay<br></p><p>As dementia erodes a woman&#39;s ability to communicate her inner life, her husband and daughter struggle to act in her best interest, navigating love and the fragile boundaries between care, protection, and autonomy.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/queen-at-sea"
       }
      ]
