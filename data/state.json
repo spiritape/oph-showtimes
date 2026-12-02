@@ -1,8 +1,8 @@
 {
  "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "b2d01d85ea6595245abbc29a35c324bc5bb7b88cb2d58d0c12e9d24b77a9b769",
-  "publishedAt": "2026-12-02T23:09:18.288Z"
+  "scheduleHash": "7f6bc4b1aa52258702040cccbe77aa823cfd4bfb91be9034288d4cf40343f0e9",
+  "publishedAt": "2026-12-02T23:11:17.101Z"
  },
  "seen": {
   "titles": {
@@ -6700,7 +6700,7 @@
        "subtitle": null,
        "startsAt": "2026-12-22T03:00:00.000Z",
        "category": "film",
-       "ticketUrl": null,
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1309?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50",
@@ -6942,7 +6942,7 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9m4959y07naf0rwpaid",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6cbf5xh6j807n46xit0wzc",
      "sourceUrl": "https://www.ojaiplayhouse.com/event/the-muppet-christmas-carol",
      "livestreamUrl": null,
      "showtimes": [
@@ -6956,7 +6956,7 @@
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9m4959y07naf0rwpaid",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6cbf5xh6j807n46xit0wzc",
        "infoHtml": "<p>Year: 1992<br>Director: Brian Henson<br>Starring: Michael Caine, Dave Goelz, Steve Whitmire<br>Running Time: 1hr 25min</p><p>Scrooge, an old miser who dislikes Christmas, is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-muppet-christmas-carol"
       }
