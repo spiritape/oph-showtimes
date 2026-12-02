@@ -1,8 +1,8 @@
 {
- "lastReadCount": 47,
+ "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "5f2a754652c21c256ce89e194d993e1ce49214f7d3c2c489290aab8b4011b5a5",
-  "publishedAt": "2026-12-02T15:43:23.270Z"
+  "scheduleHash": "b2d01d85ea6595245abbc29a35c324bc5bb7b88cb2d58d0c12e9d24b77a9b769",
+  "publishedAt": "2026-12-02T23:09:18.288Z"
  },
  "seen": {
   "titles": {
@@ -258,19 +258,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/digger",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmu78nxhg5fgv07mz4ybhd5cs",
-       "title": "Digger",
-       "subtitle": null,
-       "startsAt": "2026-10-03T22:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1132?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu787gb03hs707lqmllahmjn",
-       "infoHtml": "<p>Year: 2026<br>Director: Alejandro G. Iñárritu<br>Starring: Tom Cruise, Riz Ahmed, John Goodman, Sandra Huller<br>Running Time: 2hr 8min</p><p>The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything.</p>"
-      },
       {
        "id": "cmu78pwpi4ud707lqahdf5i71",
        "title": "Digger",
@@ -1219,19 +1206,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/spider-man-brand-new-day",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmulm2krtlufy07lmm2j9sdlo",
-       "title": "Spider-Man: Brand New Day",
-       "subtitle": null,
-       "startsAt": "2026-10-03T19:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1162?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmulm0odplrk507lmemf726ky",
-       "infoHtml": "<p>Year: 2026<br>Director: Destin Daniel Cretton<br>Starring: Tom Holland, Zendaya, Mark Ruffalo, Jon Bernthal<br>Running Time: 2hr 25min</p><p>A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.</p>"
-      },
       {
        "id": "cmx53u44myfd707n64ymjher6",
        "title": "Spider-Man: Brand New Day",
@@ -6691,6 +6665,570 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx4ya7grobio07n66kx81tvv",
        "infoHtml": "<p>This pass allows holder to attend all Satellite movie screenings at the Ojai Playhouse on February 14th, 2027.<br><br><br><strong>Lucky Lu </strong>1PM<br><br><strong>Public Access </strong>3PM<br><br><strong>Cramps! A Period Piece</strong> 5PM<br><br><strong>Every Heavy Thing </strong>7PM</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/satellite-movie-pass"
+      }
+     ]
+    }
+   },
+   "elf": {
+    "lastShowtime": "2026-12-22T03:00:00.000Z",
+    "title": {
+     "key": "elf",
+     "slug": "elf",
+     "name": "Elf",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2003",
+     "director": "Jon Favreau",
+     "starring": "Will Ferrel, James Caan, Bob Newhart, Mary Steenburgen, Zooey Deschanel",
+     "runtime": "1hr 37min",
+     "rating": "PG",
+     "synopsis": "Raised as an oversized elf, Buddy travels from the North Pole to New York City to meet his biological father, Walter Hobbs, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+     "about": [
+      {
+       "text": "Raised as an oversized elf, Buddy travels from the North Pole to New York City to meet his biological father, Walter Hobbs, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rfj9m6l07lpaklwywyx",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/elf",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx54j5vaz8ai06lq9wiq3x3i",
+       "title": "Elf",
+       "subtitle": null,
+       "startsAt": "2026-12-22T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rfj9m6l07lpaklwywyx",
+       "infoHtml": "<p>Year: 2003<br>Director: Jon Favreau<br>Starring: Will Ferrel, James Caan, Bob Newhart, Mary Steenburgen, Zooey Deschanel<br>Running Time: 1hr 37min</p><p>Rated: PG</p><p>Raised as an oversized elf, Buddy travels from the North Pole to New York City to meet his biological father, Walter Hobbs, who doesn&#39;t know he exists and is in desperate need of some Christmas spirit.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/elf"
+      }
+     ]
+    }
+   },
+   "a christmas story": {
+    "lastShowtime": "2026-12-22T20:00:00.000Z",
+    "title": {
+     "key": "a christmas story",
+     "slug": "a-christmas-story",
+     "name": "A Christmas Story",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1983",
+     "director": "Bob Clark",
+     "starring": "Melinda Dillon, Darren McGavin, Scott Schwartz",
+     "runtime": "1hr 33min",
+     "rating": "PG",
+     "synopsis": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+     "about": [
+      {
+       "text": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rga9m6w07lpu2m2hx8v",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/a-christmas-story",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6q8morlvc007ljs0783vue",
+       "title": "A Christmas Story",
+       "subtitle": null,
+       "startsAt": "2026-12-22T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1327?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rga9m6w07lpu2m2hx8v",
+       "infoHtml": "<p>Year: 1983<br>Director: Bob Clark<br>Starring: Melinda Dillon, Darren McGavin, Scott Schwartz<br>Running Time: 1hr 33min</p><p>Rated: PG</p><p>In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/a-christmas-story"
+      }
+     ]
+    }
+   },
+   "tokyo godfathers": {
+    "lastShowtime": "2026-12-22T22:30:00.000Z",
+    "title": {
+     "key": "tokyo godfathers",
+     "slug": "tokyo-godfathers",
+     "name": "Tokyo Godfathers",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2003",
+     "director": "Satoshi Kon, Shōgo Furuya",
+     "starring": "Tôru Emori, Yoshiaki Umegaki, Aya Okamoto",
+     "runtime": "1hr 28min",
+     "rating": "PG-13",
+     "synopsis": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+     "about": [
+      {
+       "text": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6pw1hhlcne07lj8qqgwhee",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/tokyo-godfathers",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6pxwe2lcs207n4epffypc9",
+       "title": "Tokyo Godfathers",
+       "subtitle": null,
+       "startsAt": "2026-12-22T22:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1324?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6pw1hhlcne07lj8qqgwhee",
+       "infoHtml": "<p>Year: 2003<br>Director: Satoshi Kon, Shōgo Furuya <br>Starring: Tôru Emori, Yoshiaki Umegaki, Aya Okamoto<br>Running Time: 1hr 28min</p><p>Rated: PG-13</p><p>On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/tokyo-godfathers"
+      }
+     ]
+    }
+   },
+   "tangerine": {
+    "lastShowtime": "2026-12-23T00:30:00.000Z",
+    "title": {
+     "key": "tangerine",
+     "slug": "tangerine",
+     "name": "Tangerine",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2015",
+     "director": "Sean Baker",
+     "starring": "Kitana Kiki Rodriguez, Mya Taylor, Karren Karagulian",
+     "runtime": "1hr 28min",
+     "rating": null,
+     "synopsis": "A hooker tears through Tinseltown on Christmas Eve searching for the pimp who broke her heart.",
+     "about": [
+      {
+       "text": "A hooker tears through Tinseltown on Christmas Eve searching for the pimp who broke her heart.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv7wf1tp07ljlfshezza",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/tangerine",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6aqlilfb3j07ljvpsx54rj",
+       "title": "Tangerine",
+       "subtitle": null,
+       "startsAt": "2026-12-23T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1323?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv7wf1tp07ljlfshezza",
+       "infoHtml": "<p>Year: 2015<br>Director: Sean Baker<br>Starring: Kitana Kiki Rodriguez, Mya Taylor, Karren Karagulian<br>Running Time: 1hr 28min</p><p>A hooker tears through Tinseltown on Christmas Eve searching for the pimp who broke her heart.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/tangerine"
+      }
+     ]
+    }
+   },
+   "gremlins": {
+    "lastShowtime": "2026-12-23T20:00:00.000Z",
+    "title": {
+     "key": "gremlins",
+     "slug": "gremlins",
+     "name": "Gremlins",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1984",
+     "director": "Joe Dante",
+     "starring": "Zach Galligan, Hoyt Axton, John Louie, Keye Luke",
+     "runtime": "1hr 46min",
+     "rating": "PG",
+     "synopsis": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+     "about": [
+      {
+       "text": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rg99m6u07lpi8xmz0sl",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/gremlins",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx53i12bxk1407n6w3ffjz2u",
+       "title": "Gremlins",
+       "subtitle": null,
+       "startsAt": "2026-12-23T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1310?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rg99m6u07lpi8xmz0sl",
+       "infoHtml": "<p>Year: 1984<br>Director: Joe Dante<br>Starring: Zach Galligan, Hoyt Axton, John Louie, Keye Luke<br>Running Time: 1hr 46min </p><p>Rated: PG</p><p>After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/gremlins"
+      }
+     ]
+    }
+   },
+   "white christmas": {
+    "lastShowtime": "2026-12-23T22:00:00.000Z",
+    "title": {
+     "key": "white christmas",
+     "slug": "white-christmas",
+     "name": "White Christmas",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1954",
+     "director": "Michael Curtiz",
+     "starring": "Bing Crosby, Danny Kaye, Rosemary Clooney",
+     "runtime": "2hr",
+     "rating": null,
+     "synopsis": "A successful song-and-dance team become romantically involved with a sister act and team up to save the failing Vermont inn of their former commanding general.",
+     "about": [
+      {
+       "text": "A successful song-and-dance team become romantically involved with a sister act and team up to save the failing Vermont inn of their former commanding general.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9lu9mdn07lp00f8gp9b",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/white-christmas",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6q5j20lmbl07n401c364bl",
+       "title": "White Christmas",
+       "subtitle": null,
+       "startsAt": "2026-12-23T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1326?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9lu9mdn07lp00f8gp9b",
+       "infoHtml": "<p>Year: 1954<br>Director: Michael Curtiz<br>Starring: Bing Crosby, Danny Kaye, Rosemary Clooney<br>Running Time: 2hr</p><p>A successful song-and-dance team become romantically involved with a sister act and team up to save the failing Vermont inn of their former commanding general.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/white-christmas"
+      }
+     ]
+    }
+   },
+   "the muppet christmas carol": {
+    "lastShowtime": "2026-12-24T20:00:00.000Z",
+    "title": {
+     "key": "the muppet christmas carol",
+     "slug": "the-muppet-christmas-carol",
+     "name": "The Muppet Christmas Carol",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1992",
+     "director": "Brian Henson",
+     "starring": "Michael Caine, Dave Goelz, Steve Whitmire",
+     "runtime": "1hr 25min",
+     "rating": null,
+     "synopsis": "Scrooge, an old miser who dislikes Christmas, is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life",
+     "about": [
+      {
+       "text": "Scrooge, an old miser who dislikes Christmas, is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9m4959y07naf0rwpaid",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-muppet-christmas-carol",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6b5chffs5q07n4t12ldd8h",
+       "title": "The Muppet Christmas Carol",
+       "subtitle": null,
+       "startsAt": "2026-12-24T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1316?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9m4959y07naf0rwpaid",
+       "infoHtml": "<p>Year: 1992<br>Director: Brian Henson<br>Starring: Michael Caine, Dave Goelz, Steve Whitmire<br>Running Time: 1hr 25min</p><p>Scrooge, an old miser who dislikes Christmas, is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-muppet-christmas-carol"
+      }
+     ]
+    }
+   },
+   "it’s a wonderful life": {
+    "lastShowtime": "2026-12-24T21:45:00.000Z",
+    "title": {
+     "key": "it’s a wonderful life",
+     "slug": "its-a-wonderful-life",
+     "name": "It’s a Wonderful Life",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1946",
+     "director": "Frank Capra",
+     "starring": "James Stewart, Donna Reed, Lionel Barrymore",
+     "runtime": "2hr 10min",
+     "rating": "PG",
+     "synopsis": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
+     "about": [
+      {
+       "text": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9m4959y07naf0rwpaid",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/its-a-wonderful-life",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6b2qlwfozr07n4ctn0lko8",
+       "title": "It’s a Wonderful Life",
+       "subtitle": null,
+       "startsAt": "2026-12-24T21:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1318?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifda9m4959y07naf0rwpaid",
+       "infoHtml": "<p>Year: 1946<br>Director: Frank Capra<br>Starring: James Stewart, Donna Reed, Lionel Barrymore<br>Running Time: 2hr 10min</p><p>Rated: PG</p><p>An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/its-a-wonderful-life"
+      }
+     ]
+    }
+   },
+   "national lampoon’s christmas vacation": {
+    "lastShowtime": "2026-12-25T00:15:00.000Z",
+    "title": {
+     "key": "national lampoon’s christmas vacation",
+     "slug": "national-lampoons-christmas-vacation",
+     "name": "National Lampoon’s Christmas Vacation",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1989",
+     "director": "Jeremiah S. Chechik",
+     "starring": "Juliette Lewis, Chevy Chase, Beverly D’Angelo, Diane Ladd",
+     "runtime": "1hr 37min",
+     "rating": "PG-13",
+     "synopsis": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+     "about": [
+      {
+       "text": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmig63zfh7fg807luxie42d0k",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/national-lampoons-christmas-vacation",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx54o1ms02tw07n6keejzlne",
+       "title": "National Lampoon’s Christmas Vacation",
+       "subtitle": null,
+       "startsAt": "2026-12-25T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1311?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmig63zfh7fg807luxie42d0k",
+       "infoHtml": "<p>Year: 1989<br>Director: Jeremiah S. Chechik<br>Starring: Juliette Lewis, Chevy Chase, Beverly D’Angelo, Diane Ladd<br>Running Time: 1hr 37min</p><p>Rated: PG-13 </p><p>The Griswold family&#39;s plans for a big family Christmas predictably turn into a big disaster.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/national-lampoons-christmas-vacation"
+      }
+     ]
+    }
+   },
+   "die hard": {
+    "lastShowtime": "2026-12-25T03:00:00.000Z",
+    "title": {
+     "key": "die hard",
+     "slug": "die-hard",
+     "name": "Die Hard",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1988",
+     "director": "John McTiernan",
+     "starring": "Bruce Willis, Bonnie, Bedelia, Alan Rickman, Paul Gleason, Reginald VelJohnson",
+     "runtime": "2hr 12min",
+     "rating": "R",
+     "synopsis": "A New York City cop, John McClane, tries to save his estranged wife and several others taken hostage by terrorists during a Christmas Eve party at the Nakatomi Plaza Skyscraper in Los Angeles, California.",
+     "about": [
+      {
+       "text": "A New York City cop, John McClane, tries to save his estranged wife and several others taken hostage by terrorists during a Christmas Eve party at the Nakatomi Plaza Skyscraper in Los Angeles, California.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rgd953r07nan9uwjf56",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/die-hard",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6ax43vfj7x07n48rkgfqms",
+       "title": "Die Hard",
+       "subtitle": null,
+       "startsAt": "2026-12-25T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1319?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rgd953r07nan9uwjf56",
+       "infoHtml": "<p>Year: 1988<br>Director: John McTiernan<br>Starring: Bruce Willis, Bonnie, Bedelia, Alan Rickman, Paul Gleason, Reginald VelJohnson<br>Running Time: 2hr 12min</p><p>Rated: R</p><p>A New York City cop, John McClane, tries to save his estranged wife and several others taken hostage by terrorists during a Christmas Eve party at the Nakatomi Plaza Skyscraper in Los Angeles, California.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/die-hard"
+      }
+     ]
+    }
+   },
+   "go": {
+    "lastShowtime": "2026-12-25T05:15:00.000Z",
+    "title": {
+     "key": "go",
+     "slug": "go",
+     "name": "Go",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1999",
+     "director": "Doug Liman",
+     "starring": "Sarah Polley, Jay Mohr, Scott Wolf, Katie Holmes",
+     "runtime": "1hr 42min",
+     "rating": "R",
+     "synopsis": "Told from three perspectives, a story of a bunch of young Californians trying to get some cash, do and deal some drugs, score money and sex in Las Vegas, and generally experience the rush of life.",
+     "about": [
+      {
+       "text": "Christmas Eve in Los Angeles.",
+       "highlight": false
+      },
+      {
+       "text": "Told from three perspectives, a story of a bunch of young Californians trying to get some cash, do and deal some drugs, score money and sex in Las Vegas, and generally experience the rush of life.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv14f2y107n4sjuiwqe6",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/go",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6atabdfekf07n4egil8y0v",
+       "title": "Go",
+       "subtitle": null,
+       "startsAt": "2026-12-25T05:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1320?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv14f2y107n4sjuiwqe6",
+       "infoHtml": "<p>Year: 1999<br>Director: Doug Liman<br>Starring: Sarah Polley, Jay Mohr, Scott Wolf, Katie Holmes<br>Running Time: 1hr 42min</p><p>Rated: R </p><p>Christmas Eve in Los Angeles.</p><p>Told from three perspectives, a story of a bunch of young Californians trying to get some cash, do and deal some drugs, score money and sex in Las Vegas, and generally experience the rush of life.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/go"
+      }
+     ]
+    }
+   },
+   "werwulf": {
+    "lastShowtime": "2026-12-27T05:15:00.000Z",
+    "title": {
+     "key": "werwulf",
+     "slug": "werwulf",
+     "name": "Werwulf",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Robert Eggers",
+     "starring": "Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp",
+     "runtime": "2hrs",
+     "rating": null,
+     "synopsis": "England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.",
+     "about": [
+      {
+       "text": "England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvavf2yf07n4n13jsour",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6am6oqf5n507ljy3190olg",
+       "title": "Werwulf",
+       "subtitle": null,
+       "startsAt": "2026-12-26T02:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1321?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvavf2yf07n4n13jsour",
+       "infoHtml": "<p>Year: 2026<br>Director: Robert Eggers<br>Starring: Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp<br>Running Time: 2hrs</p><p>England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf"
+      },
+      {
+       "id": "cmx6anpnvf8vn07n43i8fvopy",
+       "title": "Werwulf",
+       "subtitle": null,
+       "startsAt": "2026-12-27T05:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1322?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvdcf1tw07ljebsdc46t",
+       "infoHtml": "<p>Year: 2026<br>Director: Robert Eggers<br>Starring: Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp<br>Running Time: 2hrs</p><p>England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf2"
+      }
+     ]
+    }
+   },
+   "barry lyndon (4k restored)": {
+    "lastShowtime": "2026-12-30T23:00:00.000Z",
+    "title": {
+     "key": "barry lyndon (4k restored)",
+     "slug": "barry-lyndon-4k-restored",
+     "name": "Barry Lyndon (4k restored)",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1975",
+     "director": "Stanley Kubrick",
+     "starring": "Ryan O’Neil, Marissa Berenson, Patrick Magee",
+     "runtime": "3hr 5min",
+     "rating": "PG",
+     "synopsis": "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England.",
+     "about": [
+      {
+       "text": "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/e02TKrlnQpCJstEuB8Mg",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/barry-lyndon-4k-restored",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6q2rxnlja307n40ndrx3vz",
+       "title": "Barry Lyndon (4k restored)",
+       "subtitle": null,
+       "startsAt": "2026-12-30T23:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1325?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/e02TKrlnQpCJstEuB8Mg",
+       "infoHtml": "<p>Year: 1975<br>Director: Stanley Kubrick<br>Starring: Ryan O’Neil, Marissa Berenson, Patrick Magee<br>Running Time: 3hr 5min</p><p>Rated: PG</p><p>An Irish rogue wins the heart of a rich widow and assumes her dead husband&#39;s aristocratic position in 18th-century England.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/barry-lyndon-4k-restored"
       }
      ]
     }
