@@ -1,8 +1,8 @@
 {
- "lastReadCount": 60,
+ "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "a4cb61da78a4c5cd7df0a5da4fd69ee117d7bce0e60950e207b8aca97a066b68",
-  "publishedAt": "2026-12-03T15:11:20.976Z"
+  "scheduleHash": "38cf70114a770f5fa7f37aedfc18b4701150e7d7331880fb0c75b69730c6208d",
+  "publishedAt": "2026-12-03T18:25:18.875Z"
  },
  "seen": {
   "titles": {
@@ -7230,6 +7230,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv5hf2y807n4x7oc0x4h",
        "infoHtml": "<p>Year: 2008<br>Director: Martin McDonagh <br>Starring: Colin Farrell, Brenden Gleeson, Ralph Fiennes<br>Running Time: 1hr 47min</p><p>Rated: R</p><p>After a job gone wrong, hitman Ray and his partner await orders from their ruthless boss in Bruges, Belgium, the last place in the world Ray wants to be.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/in-bruges"
+      }
+     ]
+    }
+   },
+   "the godfather": {
+    "lastShowtime": "2026-12-29T02:30:00.000Z",
+    "title": {
+     "key": "the godfather",
+     "slug": "the-godfather",
+     "name": "The Godfather",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1972",
+     "director": "Francis Ford Coppola",
+     "starring": "Marlon Brando, Al Pacino, James Caan, Robert Duvall, Diane Keaton",
+     "runtime": "2hr 55min",
+     "rating": "R",
+     "synopsis": "Widely regarded as one of the greatest films of all time, this mob drama, based on Mario Puzo's novel of the same name, focuses on the powerful Italian-American crime family of Don Vito Corleone (Marlon Brando). When the don's youngest son, Michael (Al Pacino), reluctantly joins the Mafia, he becomes involved in the inevitable cycle of violence and betrayal. Although Michael tries to maintain a normal relationship with his wife, Kay (Diane Keaton), he is drawn deeper into the family business.",
+     "about": [
+      {
+       "text": "Widely regarded as one of the greatest films of all time, this mob drama, based on Mario Puzo's novel of the same name, focuses on the powerful Italian-American crime family of Don Vito Corleone (Marlon Brando). When the don's youngest son, Michael (Al Pacino), reluctantly joins the Mafia, he becomes involved in the inevitable cycle of violence and betrayal. Although Michael tries to maintain a normal relationship with his wife, Kay (Diane Keaton), he is drawn deeper into the family business.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx7t5jybqb7l07n408l2scof",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-godfather",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx7vwtoswlhn07ljuc61rnr6",
+       "title": "The Godfather",
+       "subtitle": null,
+       "startsAt": "2026-12-29T02:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1328?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx7t5jybqb7l07n408l2scof",
+       "infoHtml": "<p>Year: 1972<br>Director: Francis Ford Coppola<br>Starring: Marlon Brando, Al Pacino, James Caan, Robert Duvall, Diane Keaton<br>Running Time: 2hr 55min</p><p>Rated: R</p><p>Widely regarded as one of the greatest films of all time, this mob drama, based on Mario Puzo&#39;s novel of the same name, focuses on the powerful Italian-American crime family of Don Vito Corleone (Marlon Brando). When the don&#39;s youngest son, Michael (Al Pacino), reluctantly joins the Mafia, he becomes involved in the inevitable cycle of violence and betrayal. Although Michael tries to maintain a normal relationship with his wife, Kay (Diane Keaton), he is drawn deeper into the family business.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-godfather"
       }
      ]
     }
