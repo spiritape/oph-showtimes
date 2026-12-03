@@ -12,7 +12,7 @@ import java.time.Instant
 import javax.xml.parsers.DocumentBuilderFactory
 
 /**
- * The v1 feed contract, shared with the website build and the iOS app: the sample Feed src/feed.ts
+ * The v1 feed contract, shared with the build (src/) and the iOS app: the sample Feed src/feed.ts
  * writes, checked against the same answer sheet (test/fixtures/feed/README.md). If one of these
  * fails after changing a rule, change it in cases.json and in the other two apps as well.
  */
@@ -58,11 +58,11 @@ class FeedContractTest {
 
     private fun moments() = cases.getJSONArray("moments").let { all -> (0 until all.length()).map { all.getJSONObject(it) } }
 
-    @Test fun dropsShowtimesAsLongAfterTheyStartAsTheWebsite() {
+    @Test fun dropsShowtimesAsLongAfterTheyStartAsTheBuild() {
         assertEquals(cases.getJSONObject("rules").getLong("listedMinutesAfterStart") * 60, Showtime.LISTED_AFTER_START_SECONDS)
     }
 
-    @Test fun listsWhatTheWebsiteLists() {
+    @Test fun listsWhatTheBuildLists() {
         for (moment in moments()) {
             val now = Instant.parse(moment.getString("now"))
             val about = moment.getString("about")
@@ -128,7 +128,7 @@ class FeedContractTest {
         }
     }
 
-    @Test fun readsPricesAsTheWebsiteDoes() {
+    @Test fun readsPricesAsTheBuildDoes() {
         val all = cases.getJSONArray("prices")
         for (i in 0 until all.length()) {
             val expected = all.getJSONObject(i)

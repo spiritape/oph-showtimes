@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import Playhouse
 
-// The v1 feed contract, shared with the website build and the Android app: the
+// The v1 feed contract, shared with the build (src/) and the Android app: the
 // sample Feed src/feed.ts writes, checked against the same answer sheet
 // (test/fixtures/feed/README.md). If one of these fails after changing a rule,
 // change it in cases.json and in the other two apps as well.
@@ -45,13 +45,13 @@ private let everyShowtime: [String: ScheduledShowtime] = Dictionary(
     }
 )
 
-@Test func dropsShowtimesAsLongAfterTheyStartAsTheWebsite() {
+@Test func dropsShowtimesAsLongAfterTheyStartAsTheBuild() {
     let rules = cases["rules"] as! [String: Any]
     #expect(Showtime.listedAfterStart == TimeInterval(rules["listedMinutesAfterStart"] as! Int * 60))
 }
 
 @Test(arguments: moments.indices)
-func listsWhatTheWebsiteLists(moment: Int) {
+func listsWhatTheBuildLists(moment: Int) {
     let moment = moments[moment]
     let now = date(moment["now"])
     for (name, expected) in moment["listed"] as! [String: [String]] {
@@ -102,7 +102,7 @@ func labelsEachShowtimeAsAndroidDoes(moment: Int) {
     }
 }
 
-@Test func readsPricesAsTheWebsiteDoes() {
+@Test func readsPricesAsTheBuildDoes() {
     for expected in cases["prices"] as! [[String: Any]] {
         let showtime = Showtime(id: "x", startsAt: .now, endsAt: .now,
                                 price: expected["price"] as? String, soldOut: expected["soldOut"] as? Bool)

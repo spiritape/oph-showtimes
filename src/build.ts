@@ -62,6 +62,8 @@ const titles = buildSchedule(read.showtimes, knownSlugs(previous?.seen ?? null))
 const newTitles = findNewTitles(previous?.seen ?? null, titles, now);
 const seen = rememberTitles(previous?.seen ?? null, titles, now);
 const finished = finishedTitles(seen, titles);
+// The Past page and the feed's `past` list. Keep it even without the Past page:
+// the apps' schedules open with what played recently (docs/plans/website-as-silent-engine.md).
 const past = pastShowtimes(seen, now);
 
 const write = (path: string, content: string) => {

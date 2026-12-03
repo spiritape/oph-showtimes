@@ -13,6 +13,9 @@
 ## What must keep working (the apps depend on it)
 
 - **`/api/v1/schedule.json`.** Installed apps, widgets and the Watch read this address for years (ADR 0003).
+  - Its **`past` list** comes from `pastShowtimes` in `src/build.ts`, the same list the Past page uses. Keep passing it to `renderFeed` after the Past page goes, or the apps lose the played Showtimes at the top of their schedules. The shared feed tests won't catch this: they hand `renderFeed` its past list themselves.
+  - **`src/feed.ts` and `src/showtime.ts` stay.** The feed uses the showtime rules (`isListed`, `bookingLink`, `isSoldOut`, `calendarEntry`, `thumbnailUrl`, `categoryLabel`, `titlePath`). Only `googleCalendarUrl` and `calendarStamp` are page-only.
+  - **The shared feed tests must still pass** after the build changes: `npx vitest run test/feed-contract.test.ts`. They check the feed against the answer sheet the iOS and Android tests use (`test/fixtures/feed/README.md`).
 - **The GitHub build (`update.yml`) and the Cloudflare watcher.** Together they read the Source, detect New Titles and send app notifications (APNs).
 - **The Title page addresses `/t/<slug>/`.** These places link to them:
   - Share buttons on iOS (`TitleView.swift`) and Android (`TitleScreen.kt`).

@@ -1,5 +1,5 @@
 {
-  "about": "What the website build, the iOS app and the Android app must all agree on, checked against schedule.v1.json. See README.md.",
+  "about": "What the build (src/), the iOS app and the Android app must all agree on, checked against schedule.v1.json. See README.md.",
   "rules": {
     "listedMinutesAfterStart": 30,
     "unknownKindReadsAs": "liveShow"
