@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "38cf70114a770f5fa7f37aedfc18b4701150e7d7331880fb0c75b69730c6208d",
-  "publishedAt": "2026-12-03T18:25:18.875Z"
+  "scheduleHash": "badd14bd27e52985dc5ac9d6a45185a1f7aa37ab653a9a5efaf4619c3f5a622f",
+  "publishedAt": "2026-12-03T18:29:18.073Z"
  },
  "seen": {
   "titles": {
@@ -7272,6 +7272,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx7t5jybqb7l07n408l2scof",
        "infoHtml": "<p>Year: 1972<br>Director: Francis Ford Coppola<br>Starring: Marlon Brando, Al Pacino, James Caan, Robert Duvall, Diane Keaton<br>Running Time: 2hr 55min</p><p>Rated: R</p><p>Widely regarded as one of the greatest films of all time, this mob drama, based on Mario Puzo&#39;s novel of the same name, focuses on the powerful Italian-American crime family of Don Vito Corleone (Marlon Brando). When the don&#39;s youngest son, Michael (Al Pacino), reluctantly joins the Mafia, he becomes involved in the inevitable cycle of violence and betrayal. Although Michael tries to maintain a normal relationship with his wife, Kay (Diane Keaton), he is drawn deeper into the family business.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-godfather"
+      }
+     ]
+    }
+   },
+   "the godfather part ii": {
+    "lastShowtime": "2026-12-30T02:30:00.000Z",
+    "title": {
+     "key": "the godfather part ii",
+     "slug": "the-godfather-part-ii",
+     "name": "The Godfather Part II",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1974",
+     "director": "Francis Ford Coppola",
+     "starring": "Al Pacino, Robert De Niro, Robert Duvall, Diane Keaton, John Cazale",
+     "runtime": "3hr 22min",
+     "rating": "R",
+     "synopsis": "The compelling sequel to “The Godfather,” contrasting the life of Corleone father and son. Traces the problems of Michael Corleone (Al Pacino) in 1958 and that of a young immigrant Vito Corleone (Robert De Niro) in 1917’s Hell’s Kitchen. Michael survives many misfortunes and Vito is introduced to a life of crime.",
+     "about": [
+      {
+       "text": "The compelling sequel to “The Godfather,” contrasting the life of Corleone father and son. Traces the problems of Michael Corleone (Al Pacino) in 1958 and that of a young immigrant Vito Corleone (Robert De Niro) in 1917’s Hell’s Kitchen. Michael survives many misfortunes and Vito is introduced to a life of crime.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx7t5k30qv4i07ljvrjr2dzn",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-godfather-part-ii",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx7vyyklw2ww07n4ea85cokg",
+       "title": "The Godfather Part II",
+       "subtitle": null,
+       "startsAt": "2026-12-30T02:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1329?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx7t5k30qv4i07ljvrjr2dzn",
+       "infoHtml": "<p>Year: 1974<br>Director: Francis Ford Coppola<br>Starring: Al Pacino, Robert De Niro, Robert Duvall, Diane Keaton, John Cazale<br>Running Time: 3hr 22min</p><p>Rated: R</p><p>The compelling sequel to “The Godfather,” contrasting the life of Corleone father and son. Traces the problems of Michael Corleone (Al Pacino) in 1958 and that of a young immigrant Vito Corleone (Robert De Niro) in 1917’s Hell’s Kitchen. Michael survives many misfortunes and Vito is introduced to a life of crime.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-godfather-part-ii"
       }
      ]
     }
