@@ -61,6 +61,21 @@ data class Feed(
 
     fun title(key: String): Title? = titles.firstOrNull { it.key == key } ?: past.firstOrNull { it.key == key }
 
+    /**
+     * When what's listed (or how it's labeled) changes without a new Feed: as each Showtime drops
+     * off the list, and at midnight in the theater's time zone when "Tomorrow" becomes "Today".
+     */
+    fun listChanges(after: Instant, within: java.time.Duration): List<Instant> {
+        val horizon = after.plus(within)
+        val dropOffs = listed(now = after).map { it.showtime.startsAt.plusSeconds(Showtime.LISTED_AFTER_START_SECONDS) }
+        val today = after.atZone(zone).toLocalDate()
+        val midnights = (1L..2L).map { today.plusDays(it).atStartOfDay(zone).toInstant() }
+        return (dropOffs + midnights).filter { it.isAfter(after) && !it.isAfter(horizon) }.distinct().sorted()
+    }
+
+    /** The next moment the list changes. There's always a midnight within a day. */
+    fun nextChange(now: Instant): Instant? = listChanges(now, java.time.Duration.ofDays(1)).firstOrNull()
+
     companion object {
         const val URL = "https://ojaishowtimes.com/api/v1/schedule.json"
 
@@ -134,7 +149,8 @@ data class Title(
             slug = json.getString("slug"),
             name = json.getString("name"),
             subtitle = json.str("subtitle"),
-            kind = if (json.getString("kind") == "liveShow") Kind.LiveShow else Kind.Film,
+            // A kind added after this app was built reads as a Live Show (a Title that isn't a film), as on iOS.
+            kind = if (json.getString("kind") == "film") Kind.Film else Kind.LiveShow,
             categoryLabel = json.getString("categoryLabel"),
             year = json.str("year"),
             director = json.str("director"),

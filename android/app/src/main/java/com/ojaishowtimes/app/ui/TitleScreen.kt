@@ -62,6 +62,7 @@ import com.ojaishowtimes.app.data.Feed
 import com.ojaishowtimes.app.data.ScheduledShowtime
 import com.ojaishowtimes.app.data.Showtime
 import com.ojaishowtimes.app.data.Title
+import com.ojaishowtimes.app.data.buttonLabel
 
 /** A Film or Live Show (ios/Playhouse/TitleView.swift): the still, the facts, the Showtimes with tickets, then About. */
 @Composable
@@ -209,11 +210,7 @@ private fun ShowtimeCard(title: Title, showtime: Showtime, feed: Feed?, formats:
             val stacked = androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f
             val buttons: @Composable (Modifier, Modifier) -> Unit = { bookingModifier, inviteModifier ->
                 if (booking != null) {
-                    val label = when {
-                        showtime.isSoldOut -> stringResource(R.string.title_soldOut)
-                        booking.free -> stringResource(R.string.title_rsvpFree)
-                        else -> booking.label
-                    }
+                    val label = booking.buttonLabel(showtime.isSoldOut)?.let { stringResource(it) } ?: booking.label
                     // Sold out: still opens the ticket page, in case seats come back.
                     Button(
                         onClick = { Links.openInApp(context, booking.url, colors) },

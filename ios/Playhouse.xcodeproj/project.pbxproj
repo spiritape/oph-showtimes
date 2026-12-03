@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		03E2F32E4D90C6133896251A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3D4F9677C43C7DE0CBD7105 /* Assets.xcassets */; };
+		0F38EAC531F17D59C704D2EB /* ListChangeSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C431AB7F93B71EC3485216 /* ListChangeSchedule.swift */; };
 		15AB53CDC238652B2715C76C /* PlayhouseWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B66598ABEB01C0FF7F4FC1F5 /* PlayhouseWatchApp.swift */; };
 		188F897016A3C144B533969E /* ComplicationGallery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 379807FC88EF4B18A6FB84DF /* ComplicationGallery.swift */; };
 		19BF016E89AB2BCB96A1E5BB /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 15F6F30B649B35EF4900A6B2 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -15,11 +16,14 @@
 		20B09F682616ACBE1BDCFF5F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC8CC47430F629A8E89F93E /* Theme.swift */; };
 		277288732869FC644400E362 /* ShowtimeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9C47C6F1C72DC72DC088BD7 /* ShowtimeCard.swift */; };
 		2B01EBDF904087B03F029D82 /* TextSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61AB9FE0722B39F2C2067546 /* TextSize.swift */; };
+		2C6E5558794BD4416BB634FE /* ListChangeSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C431AB7F93B71EC3485216 /* ListChangeSchedule.swift */; };
 		2CD0266245479CBC28A62EF9 /* PlayhouseWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 144E1CE9FF459213BA08DC75 /* PlayhouseWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		2F9D98E92DF9D48F4FCFF03F /* TicketPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 404885DDDBC74270119939F0 /* TicketPageView.swift */; };
 		34B3E7CC019D71D8FF1CE6DD /* GoogleCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201F431AA204C778FCC3F6AD /* GoogleCalendar.swift */; };
 		40286F4CD301DD3368BD56F9 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D0627813423CEDCF503583 /* Appearance.swift */; };
+		40395F0FCBD54E664AE64668 /* ListChangeSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C431AB7F93B71EC3485216 /* ListChangeSchedule.swift */; };
 		424EA2A7DF3DA1E281956849 /* ShowtimeRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2C8CF6F19476783A106867 /* ShowtimeRow.swift */; };
+		4667DC31B3FDE1502A4CB7A2 /* FeedContractTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEFD1909BCFDB160318868BF /* FeedContractTests.swift */; };
 		4B496EF13A03AE59854C2EAD /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F69DA2AAE438D5964A4A3A /* Feed.swift */; };
 		4FB2112256491BB6B173DF20 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5B2329E61FF2F6D94881C7B /* Assets.xcassets */; };
 		4FEE79E64D397543508E3F0E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757EC7C4537093AF97DBE301 /* SettingsView.swift */; };
@@ -35,6 +39,7 @@
 		89D266DAEF14B245D7F92B28 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49EAD2811560EFD04DF3FE02 /* Notifications.swift */; };
 		8BD30DDDFC5190E83140FA9A /* NextShowtimeComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE8B9F4B96F4F7240B949F /* NextShowtimeComplication.swift */; };
 		8DA6A237D49F9751BB889FAE /* RequestFilmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 805B7F42AC42D85D09CB24D4 /* RequestFilmView.swift */; };
+		8FCA38D81CC9D4DC81E4D5E8 /* ListChangeSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C431AB7F93B71EC3485216 /* ListChangeSchedule.swift */; };
 		915C5004765E86780AAA35F0 /* PlayhouseWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8620946FEB3C6B307C393700 /* PlayhouseWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		9410079B5503CE1014F51834 /* BookingBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD4445C17726A22F08BFFB6C /* BookingBadge.swift */; };
 		A578D19260E9B79C0770E03A /* FeedTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8483212570BB1330E953787D /* FeedTests.swift */; };
@@ -156,6 +161,7 @@
 		6F5F0B1787EB95FBC65C51F2 /* WatchShowtimeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchShowtimeView.swift; sourceTree = "<group>"; };
 		757EC7C4537093AF97DBE301 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		75E8703096D88355A5D13A31 /* TitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleView.swift; sourceTree = "<group>"; };
+		77C431AB7F93B71EC3485216 /* ListChangeSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListChangeSchedule.swift; sourceTree = "<group>"; };
 		7A2C8CF6F19476783A106867 /* ShowtimeRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowtimeRow.swift; sourceTree = "<group>"; };
 		7C7DF878AA52162B32BA06B4 /* NextShowtimesWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextShowtimesWidget.swift; sourceTree = "<group>"; };
 		805B7F42AC42D85D09CB24D4 /* RequestFilmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestFilmView.swift; sourceTree = "<group>"; };
@@ -182,6 +188,7 @@
 		D179C3B5AF1B8BC52DEFB7DC /* FilmRequests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmRequests.swift; sourceTree = "<group>"; };
 		D819CF7A64943882B3FBE3BC /* AddToCalendarSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddToCalendarSheet.swift; sourceTree = "<group>"; };
 		DC55C694C492832C9C8B6BC7 /* Watch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Watch.entitlements; sourceTree = "<group>"; };
+		DEFD1909BCFDB160318868BF /* FeedContractTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedContractTests.swift; sourceTree = "<group>"; };
 		E2AE8B9F4B96F4F7240B949F /* NextShowtimeComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextShowtimeComplication.swift; sourceTree = "<group>"; };
 		E303C6455E7F69F9774CD08A /* PlayhouseInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayhouseInfoView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -205,6 +212,7 @@
 			isa = PBXGroup;
 			children = (
 				C1F69DA2AAE438D5964A4A3A /* Feed.swift */,
+				77C431AB7F93B71EC3485216 /* ListChangeSchedule.swift */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -221,6 +229,7 @@
 		642B8AC9D8C96CBEB2B39DFB /* PlayhouseTests */ = {
 			isa = PBXGroup;
 			children = (
+				DEFD1909BCFDB160318868BF /* FeedContractTests.swift */,
 				8483212570BB1330E953787D /* FeedTests.swift */,
 			);
 			path = PlayhouseTests;
@@ -528,6 +537,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B4253BACFFC73EAB143A391E /* Feed.swift in Sources */,
+				40395F0FCBD54E664AE64668 /* ListChangeSchedule.swift in Sources */,
 				F2AF27854886382F7A13E97E /* NextShowtimesWidget.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -538,6 +548,7 @@
 			files = (
 				188F897016A3C144B533969E /* ComplicationGallery.swift in Sources */,
 				4B496EF13A03AE59854C2EAD /* Feed.swift in Sources */,
+				8FCA38D81CC9D4DC81E4D5E8 /* ListChangeSchedule.swift in Sources */,
 				B57E1D9C99A9CDB8ADD137A7 /* NextShowtimeComplicationView.swift in Sources */,
 				15AB53CDC238652B2715C76C /* PlayhouseWatchApp.swift in Sources */,
 				D2FCDA0DBB64685FD32EA1BA /* WatchScheduleView.swift in Sources */,
@@ -549,6 +560,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4667DC31B3FDE1502A4CB7A2 /* FeedContractTests.swift in Sources */,
 				A578D19260E9B79C0770E03A /* FeedTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -566,6 +578,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FB30CEB85B3710703C23E20B /* Feed.swift in Sources */,
+				2C6E5558794BD4416BB634FE /* ListChangeSchedule.swift in Sources */,
 				8BD30DDDFC5190E83140FA9A /* NextShowtimeComplication.swift in Sources */,
 				F984003A2C5E486E1B47139C /* NextShowtimeComplicationView.swift in Sources */,
 			);
@@ -584,6 +597,7 @@
 				88A00DFABB7FC71C41BF1CBA /* FilmRequests.swift in Sources */,
 				6CEF1FF89437C6D5BF397333 /* FilterChips.swift in Sources */,
 				34B3E7CC019D71D8FF1CE6DD /* GoogleCalendar.swift in Sources */,
+				0F38EAC531F17D59C704D2EB /* ListChangeSchedule.swift in Sources */,
 				89D266DAEF14B245D7F92B28 /* Notifications.swift in Sources */,
 				6067B27FBF33D4AECB5167B2 /* PlayhouseApp.swift in Sources */,
 				85F96C6899E96CAD7F4BFA49 /* PlayhouseInfo.swift in Sources */,

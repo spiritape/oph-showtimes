@@ -38,7 +38,15 @@ struct Theater: Codable, Equatable, Sendable {
 
 /// A Film or Live Show: anything that has Showtimes.
 struct Title: Codable, Equatable, Hashable, Identifiable, Sendable {
-    enum Kind: String, Codable, Sendable { case film, liveShow }
+    enum Kind: String, Codable, Sendable {
+        case film, liveShow
+
+        /// A kind added after this app was built reads as a Live Show (a Title that
+        /// isn't a film) instead of failing the whole Feed. Android does the same.
+        init(from decoder: Decoder) throws {
+            self = Kind(rawValue: try decoder.singleValueContainer().decode(String.self)) ?? .liveShow
+        }
+    }
 
     var key: String
     var slug: String

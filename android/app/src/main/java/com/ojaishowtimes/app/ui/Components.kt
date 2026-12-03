@@ -48,6 +48,8 @@ import com.ojaishowtimes.app.R
 import com.ojaishowtimes.app.data.ScheduleFilter
 import com.ojaishowtimes.app.data.Showtime
 import com.ojaishowtimes.app.data.Title
+import com.ojaishowtimes.app.data.Badge
+import com.ojaishowtimes.app.data.badge
 
 /**
  * The filter chips' look for the top bar's Request and Info buttons: footnote semibold on a
@@ -132,9 +134,8 @@ val ScheduleFilter.label: Int
 @Composable
 fun BookingBadge(showtime: Showtime, kind: Title.Kind, short: Boolean = false) {
     val colors = AppTheme.colors
-    val booking = showtime.booking
-    when {
-        showtime.isSoldOut -> Row(
+    when (val badge = showtime.badge(kind)) {
+        Badge.SoldOut -> Row(
             Modifier.background(colors.red.copy(alpha = 0.15f), CircleShape).padding(horizontal = 7.dp, vertical = 2.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(3.dp),
@@ -142,20 +143,21 @@ fun BookingBadge(showtime: Showtime, kind: Title.Kind, short: Boolean = false) {
             Icon(Icons.Filled.ConfirmationNumber, null, tint = colors.red, modifier = Modifier.size(12.dp.scaled()))
             Text(stringResource(R.string.badge_soldOut), style = AppType.caption, fontWeight = FontWeight.SemiBold, color = colors.red, maxLines = 1)
         }
-        booking != null && booking.free -> Text(
-            stringResource(if (kind == Title.Kind.Film) R.string.badge_freeFilm else R.string.badge_freeEvent),
+        Badge.FreeScreening, Badge.FreeEvent -> Text(
+            stringResource(if (badge == Badge.FreeScreening) R.string.badge_freeFilm else R.string.badge_freeEvent),
             style = AppType.caption,
             fontWeight = FontWeight.SemiBold,
             color = colors.softGreen,
             maxLines = 1,
             modifier = Modifier.background(colors.softGreen.copy(alpha = 0.18f), CircleShape).padding(horizontal = 7.dp, vertical = 2.dp),
         )
-        booking != null && !short -> Icon(
+        Badge.Ticketed -> if (!short) Icon(
             Icons.Filled.ConfirmationNumber,
             contentDescription = null,
             tint = colors.accent,
             modifier = Modifier.size(14.dp.scaled()),
         )
+        null -> {}
     }
 }
 

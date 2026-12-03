@@ -15,7 +15,6 @@ import androidx.work.WorkerParameters
 import com.ojaishowtimes.app.data.Feed
 import com.ojaishowtimes.app.data.FeedStore
 import com.ojaishowtimes.app.data.Http
-import com.ojaishowtimes.app.data.Showtime
 import com.ojaishowtimes.app.data.Title
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
@@ -65,7 +64,7 @@ object WidgetUpdates {
      * the widget again (or drawing several widgets) never stacks duplicates.
      */
     fun scheduleNextChange(context: Context, feed: Feed?, now: Instant = Instant.now()) {
-        val next = nextChange(feed, now) ?: return
+        val next = feed?.nextChange(now) ?: return
         val delay = Duration.between(now, next).plusSeconds(5)
         val request = OneTimeWorkRequestBuilder<WidgetUpdateWorker>()
             .setInitialDelay(delay.toMillis(), TimeUnit.MILLISECONDS)
@@ -73,14 +72,6 @@ object WidgetUpdates {
             .build()
         WorkManager.getInstance(context)
             .enqueueUniqueWork("widget-at-${next.epochSecond / 60}", ExistingWorkPolicy.KEEP, request)
-    }
-
-    /** ios/Shared/Feed.swift listChanges(after:within:), taking only the first. */
-    internal fun nextChange(feed: Feed?, now: Instant): Instant? {
-        feed ?: return null
-        val dropOffs = feed.listed(now = now).map { it.showtime.startsAt.plusSeconds(Showtime.LISTED_AFTER_START_SECONDS) }
-        val midnight = now.atZone(feed.zone).toLocalDate().plusDays(1).atStartOfDay(feed.zone).toInstant()
-        return (dropOffs + midnight).filter { it.isAfter(now) }.minOrNull()
     }
 
     /** Saved thumbnails, by URL, for the Titles the widget is about to show. */

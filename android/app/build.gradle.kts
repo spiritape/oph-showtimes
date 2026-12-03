@@ -32,6 +32,17 @@ android {
         compose = true
         buildConfig = true
     }
+
+    testOptions {
+        unitTests.all {
+            // The feed fixtures shared with the website and iOS tests (test/fixtures/feed/README.md).
+            val feedFixtures = rootProject.file("../test/fixtures/feed")
+            it.systemProperty("feedFixtures", feedFixtures.absolutePath)
+            // So editing cases.json (or a new schedule.v1.json) reruns the tests instead of counting them as up to date.
+            it.inputs.dir(feedFixtures).withPathSensitivity(PathSensitivity.RELATIVE)
+            it.systemProperty("strings", file("src/main/res/values/strings.xml").absolutePath)
+        }
+    }
 }
 
 kotlin {
@@ -57,4 +68,5 @@ dependencies {
     implementation(libs.work.runtime)
     debugImplementation(libs.compose.ui.tooling)
     testImplementation(libs.junit)
+    testImplementation(libs.org.json)
 }

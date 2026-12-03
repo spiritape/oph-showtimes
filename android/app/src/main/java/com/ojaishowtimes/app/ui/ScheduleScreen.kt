@@ -80,7 +80,11 @@ import com.ojaishowtimes.app.data.FeedStore
 import com.ojaishowtimes.app.data.ScheduleDay
 import com.ojaishowtimes.app.data.ScheduleFilter
 import com.ojaishowtimes.app.data.ScheduledShowtime
+import com.ojaishowtimes.app.data.isFreeRsvp
+import com.ojaishowtimes.app.data.isTicketed
+import com.ojaishowtimes.app.data.rowLabel
 import com.ojaishowtimes.app.data.matching
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.time.Instant
 
@@ -120,7 +124,7 @@ fun ScheduleScreen(
             ) {
                 when {
                     feed != null -> {
-                        val now = remember(feed, filter, query) { Instant.now() }
+                        val now = rememberListNow(feed)
                         val days = remember(feed, filter, query) { feed.timeline(filter).matching(query) }
                         val searching = query.isNotBlank()
                         // A fresh list for each filter, as on iOS.
@@ -311,6 +315,24 @@ private fun ScheduleList(
     }
 }
 
+/**
+ * The time to draw the schedule at, moved on as each Showtime drops off and at midnight in the
+ * theater's time zone (Feed.nextChange), so a schedule left open never goes stale. Like iOS's
+ * ListChangeSchedule, and the widget's scheduleNextChange.
+ */
+@Composable
+private fun rememberListNow(feed: Feed): Instant {
+    var now by remember(feed) { mutableStateOf(Instant.now()) }
+    LaunchedEffect(feed) {
+        while (true) {
+            val next = feed.nextChange(Instant.now()) ?: break
+            delay(java.time.Duration.between(Instant.now(), next).toMillis().coerceAtLeast(0) + 500)
+            now = Instant.now()
+        }
+    }
+    return now
+}
+
 @Composable
 fun rememberFormats(feed: Feed?): Formats {
     val context = LocalContext.current
@@ -332,13 +354,9 @@ private fun ShowtimeRow(
     val showtime = item.showtime
     val booking = showtime.booking
     val soldOut = showtime.isSoldOut
-    val ticketed = !played && !soldOut && booking != null && !booking.free
-    val freeRsvp = !played && !soldOut && booking?.free == true
-    val openLabel = when {
-        played || soldOut || booking == null -> stringResource(R.string.row_details)
-        booking.free -> stringResource(R.string.row_rsvp)
-        else -> stringResource(R.string.row_tickets)
-    }
+    val ticketed = showtime.isTicketed(played)
+    val freeRsvp = showtime.isFreeRsvp(played)
+    val openLabel = stringResource(showtime.rowLabel(played).text)
     val description = listOfNotNull(
         title.name,
         title.categoryLabel,

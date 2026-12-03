@@ -1,0 +1,119 @@
+{
+  "about": "What the website build, the iOS app and the Android app must all agree on, checked against schedule.v1.json. See README.md.",
+  "rules": {
+    "listedMinutesAfterStart": 30,
+    "unknownKindReadsAs": "liveShow"
+  },
+  "moments": [
+    {
+      "about": "1 PM Tuesday in Ojai: nothing has played yet",
+      "now": "2026-10-13T20:00:00Z",
+      "listed": {
+        "everything": ["d1", "c1", "d2", "f1", "m1", "c2"],
+        "films": ["d1", "d2", "f1"],
+        "liveShows": ["c1", "m1", "c2"],
+        "free": ["f1", "m1"]
+      },
+      "days": [
+        ["2026-10-13", ["d1", "c1"]],
+        ["2026-10-14", ["d2"]],
+        ["2026-10-15", ["f1"]],
+        ["2026-10-16", ["m1"]],
+        ["2026-10-17", ["c2"]]
+      ],
+      "listChangesWithin24h": ["2026-10-14T02:30:00Z", "2026-10-14T03:30:00Z", "2026-10-14T07:00:00Z"],
+      "showtimes": {
+        "d1": { "played": false, "row": "Tickets", "ticketed": true, "freeRsvp": false, "button": "Tickets", "badge": "ticketed" },
+        "c1": { "played": false, "row": "Details", "ticketed": false, "freeRsvp": false, "button": null, "badge": null },
+        "d2": { "played": false, "row": "Details", "ticketed": false, "freeRsvp": false, "button": "Sold Out · Check for Seats", "badge": "soldOut" },
+        "f1": { "played": false, "row": "RSVP", "ticketed": false, "freeRsvp": true, "button": "RSVP · Free", "badge": "freeScreening" },
+        "m1": { "played": false, "row": "RSVP", "ticketed": false, "freeRsvp": true, "button": "RSVP · Free", "badge": "freeEvent" },
+        "c2": { "played": false, "row": "Tickets", "ticketed": true, "freeRsvp": false, "button": "Tickets", "badge": "ticketed" },
+        "p1": { "played": true, "row": "Details", "ticketed": false, "freeRsvp": false, "button": "Tickets", "badge": "ticketed" }
+      }
+    },
+    {
+      "about": "7:31 PM Tuesday: d1 started at 7:00, so it has just dropped off",
+      "now": "2026-10-14T02:31:00Z",
+      "listed": {
+        "everything": ["c1", "d2", "f1", "m1", "c2"],
+        "films": ["d2", "f1"],
+        "liveShows": ["c1", "m1", "c2"],
+        "free": ["f1", "m1"]
+      },
+      "days": [
+        ["2026-10-13", ["c1"]],
+        ["2026-10-14", ["d2"]],
+        ["2026-10-15", ["f1"]],
+        ["2026-10-16", ["m1"]],
+        ["2026-10-17", ["c2"]]
+      ],
+      "listChangesWithin24h": ["2026-10-14T03:30:00Z", "2026-10-14T07:00:00Z"],
+      "showtimes": {
+        "d1": { "played": true, "row": "Details", "ticketed": false, "freeRsvp": false, "button": "Tickets", "badge": "ticketed" },
+        "c1": { "played": false, "row": "Details", "ticketed": false, "freeRsvp": false, "button": null, "badge": null }
+      }
+    },
+    {
+      "about": "12:30 AM Thursday: d2 (11:30 PM Wednesday) has played, and it's a new day",
+      "now": "2026-10-15T07:30:00Z",
+      "listed": {
+        "everything": ["f1", "m1", "c2"],
+        "films": ["f1"],
+        "liveShows": ["m1", "c2"],
+        "free": ["f1", "m1"]
+      },
+      "days": [
+        ["2026-10-15", ["f1"]],
+        ["2026-10-16", ["m1"]],
+        ["2026-10-17", ["c2"]]
+      ],
+      "listChangesWithin24h": ["2026-10-16T02:30:00Z", "2026-10-16T07:00:00Z"],
+      "showtimes": {
+        "d2": { "played": true, "row": "Details", "ticketed": false, "freeRsvp": false, "button": "Sold Out · Check for Seats", "badge": "soldOut" },
+        "f1": { "played": false, "row": "RSVP", "ticketed": false, "freeRsvp": true, "button": "RSVP · Free", "badge": "freeScreening" }
+      }
+    }
+  ],
+  "timeline": {
+    "everything": [
+      ["2026-10-09", ["p1"]],
+      ["2026-10-13", ["d1", "c1"]],
+      ["2026-10-14", ["d2"]],
+      ["2026-10-15", ["f1"]],
+      ["2026-10-16", ["m1"]],
+      ["2026-10-17", ["c2"]]
+    ],
+    "liveShows": [
+      ["2026-10-13", ["c1"]],
+      ["2026-10-16", ["m1"]],
+      ["2026-10-17", ["c2"]]
+    ]
+  },
+  "titleToOpen": [
+    { "key": "digger", "showtimes": ["d1", "d2"] },
+    { "key": "earlier film", "showtimes": [] }
+  ],
+  "search": {
+    "now": "2026-10-13T20:00:00Z",
+    "cases": [
+      { "query": "dig", "ids": ["d1", "d2"] },
+      { "query": "DIGGER movie", "ids": ["d1", "d2"] },
+      { "query": "digger comedy", "ids": [] },
+      { "query": "comédy", "ids": ["c1", "c2"] },
+      { "query": "amelie", "ids": ["f1"] },
+      { "query": "ann director", "ids": ["d1", "d2"] },
+      { "query": "music", "ids": ["m1"] },
+      { "query": "  ", "ids": ["d1", "c1", "d2", "f1", "m1", "c2"] }
+    ]
+  },
+  "prices": [
+    { "price": "$15", "soldOut": null, "isSoldOut": false, "displayPrice": "$15" },
+    { "price": "$20\nSOLD OUT!", "soldOut": null, "isSoldOut": true, "displayPrice": "$20" },
+    { "price": "Sold-out", "soldOut": null, "isSoldOut": true, "displayPrice": null },
+    { "price": "Resold outfits night", "soldOut": null, "isSoldOut": false, "displayPrice": "Resold outfits night" },
+    { "price": "$15", "soldOut": true, "isSoldOut": true, "displayPrice": "$15" },
+    { "price": "$150 + fees\nLIMITED TICKETS AVAILABLE AT THE DOOR", "soldOut": false, "isSoldOut": false, "displayPrice": "$150 + fees · LIMITED TICKETS AVAILABLE AT THE DOOR" },
+    { "price": null, "soldOut": null, "isSoldOut": false, "displayPrice": null }
+  ]
+}

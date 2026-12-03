@@ -50,6 +50,8 @@ import com.ojaishowtimes.app.data.Feed
 import com.ojaishowtimes.app.data.FeedStore
 import com.ojaishowtimes.app.data.ScheduledShowtime
 import com.ojaishowtimes.app.data.Title
+import com.ojaishowtimes.app.data.Badge
+import com.ojaishowtimes.app.data.badge
 import com.ojaishowtimes.app.ui.AppColors
 import com.ojaishowtimes.app.ui.Formats
 import kotlinx.coroutines.Dispatchers
@@ -217,12 +219,11 @@ private fun Thumbnail(bitmap: Bitmap?, modifier: GlanceModifier) {
 @Composable
 private fun Mark(item: ScheduledShowtime, filled: Boolean, modifier: GlanceModifier = GlanceModifier) {
     val context = LocalContext.current
-    val (text, color) = when {
-        item.showtime.isSoldOut -> context.getString(R.string.badge_soldOut) to WidgetColors.soldOut
-        item.showtime.booking?.free == true -> context.getString(
-            if (item.title.kind == Title.Kind.Film) R.string.badge_freeFilm else R.string.badge_freeEvent,
-        ) to WidgetColors.free
-        else -> return
+    val (text, color) = when (item.showtime.badge(item.title.kind)) {
+        Badge.SoldOut -> context.getString(R.string.badge_soldOut) to WidgetColors.soldOut
+        Badge.FreeScreening -> context.getString(R.string.badge_freeFilm) to WidgetColors.free
+        Badge.FreeEvent -> context.getString(R.string.badge_freeEvent) to WidgetColors.free
+        Badge.Ticketed, null -> return
     }
     if (filled) {
         Box(modifier) {

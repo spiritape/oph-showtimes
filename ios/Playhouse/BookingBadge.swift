@@ -10,10 +10,9 @@ struct BookingBadge: View {
     /// the row's Tickets pill says that.
     var short = false
 
-    private var freeLabel: String { kind == .film ? "Free Screening" : "Free Event" }
-
     var body: some View {
-        if showtime.isSoldOut {
+        switch showtime.badge(kind: kind) {
+        case .soldOut:
             Label("Sold out", systemImage: "ticket.fill")
                 .font(.caption.weight(.semibold))
                 .labelStyle(.titleAndIcon)
@@ -23,23 +22,29 @@ struct BookingBadge: View {
                 .background(Color.red.opacity(0.15), in: .capsule)
                 .fixedSize()
                 .accessibilityLabel("Sold out")
-        } else if let booking = showtime.booking {
-            if booking.free {
-                Text(freeLabel)
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(Color.softGreen)
-                    .padding(.horizontal, 7)
-                    .padding(.vertical, 2)
-                    .background(Color.softGreen.opacity(0.18), in: .capsule)
-                    .fixedSize()
-                    .accessibilityLabel(freeLabel)
-                    .accessibilityHint("RSVP required")
-            } else if !booking.free, !short {
-                Image(systemName: "ticket.fill")
-                    .font(.caption)
-                    .foregroundStyle(Color.accentColor)
-                    .accessibilityLabel("Ticketed")
-            }
+        case .freeScreening:
+            free("Free Screening")
+        case .freeEvent:
+            free("Free Event")
+        case .ticketed where !short:
+            Image(systemName: "ticket.fill")
+                .font(.caption)
+                .foregroundStyle(Color.accentColor)
+                .accessibilityLabel("Ticketed")
+        case .ticketed, nil:
+            EmptyView()
         }
+    }
+
+    private func free(_ label: String) -> some View {
+        Text(label)
+            .font(.caption.weight(.semibold))
+            .foregroundStyle(Color.softGreen)
+            .padding(.horizontal, 7)
+            .padding(.vertical, 2)
+            .background(Color.softGreen.opacity(0.18), in: .capsule)
+            .fixedSize()
+            .accessibilityLabel(label)
+            .accessibilityHint("RSVP required")
     }
 }

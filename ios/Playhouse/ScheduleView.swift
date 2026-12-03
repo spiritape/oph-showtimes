@@ -93,15 +93,19 @@ struct ScheduleView: View {
 
     @ViewBuilder private var content: some View {
         if let feed = store.feed {
-            let now = Date.now
-            let days = feed.timeline(filter, now: now).matching(query)
-            let searching = !query.trimmingCharacters(in: .whitespaces).isEmpty
-            // A fresh list for each filter (rather than animating every row from the
-            // old filter to the new one, which drew rows over each other).
-            ScheduleList(feed: feed, days: days, now: now, error: store.error,
-                         emptyText: searching ? "No results for \u{201C}\(query)\u{201D}." : "Nothing scheduled right now.",
-                         query: query, backToToday: backToToday)
-                .id(filter)
+            // Redrawn as each Showtime drops off and at midnight, so a schedule left
+            // open never shows Tickets for a film that's well under way.
+            TimelineView(ListChangeSchedule(feed: feed)) { context in
+                let now = context.date
+                let days = feed.timeline(filter, now: now).matching(query)
+                let searching = !query.trimmingCharacters(in: .whitespaces).isEmpty
+                // A fresh list for each filter (rather than animating every row from the
+                // old filter to the new one, which drew rows over each other).
+                ScheduleList(feed: feed, days: days, now: now, error: store.error,
+                             emptyText: searching ? "No results for \u{201C}\(query)\u{201D}." : "Nothing scheduled right now.",
+                             query: query, backToToday: backToToday)
+                    .id(filter)
+            }
         } else if let error = store.error {
             ContentUnavailableView {
                 Label("No schedule", systemImage: "wifi.slash")

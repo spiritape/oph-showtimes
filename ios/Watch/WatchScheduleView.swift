@@ -39,16 +39,19 @@ struct WatchScheduleView: View {
 
     @ViewBuilder private var content: some View {
         if let feed = store.feed {
-            let now = Date.now
-            let days = feed.days(.everything, now: now)
-            if days.isEmpty {
-                ContentUnavailableView("Nothing scheduled right now", systemImage: "calendar")
-            } else {
-                List {
-                    ForEach(days) { day in
-                        Section(feed.dayLabel(day.showtimes[0].showtime.startsAt, now: now, short: true)) {
-                            ForEach(day.showtimes) { item in
-                                NavigationLink(value: item) { WatchShowtimeRow(item: item, feed: feed) }
+            // Redrawn as each Showtime drops off and at midnight, like the iPhone's schedule.
+            TimelineView(ListChangeSchedule(feed: feed)) { context in
+                let now = context.date
+                let days = feed.days(.everything, now: now)
+                if days.isEmpty {
+                    ContentUnavailableView("Nothing scheduled right now", systemImage: "calendar")
+                } else {
+                    List {
+                        ForEach(days) { day in
+                            Section(feed.dayLabel(day.showtimes[0].showtime.startsAt, now: now, short: true)) {
+                                ForEach(day.showtimes) { item in
+                                    NavigationLink(value: item) { WatchShowtimeRow(item: item, feed: feed) }
+                                }
                             }
                         }
                     }

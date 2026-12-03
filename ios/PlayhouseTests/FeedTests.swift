@@ -2,28 +2,9 @@ import Foundation
 import Testing
 @testable import Playhouse
 
-/// A Feed in the exact shape src/feed.ts writes.
-private let json = """
-{"version":1,"generatedAt":"2026-10-14T04:16:21.872Z",
- "theater":{"name":"Ojai Playhouse","address":"145 E Ojai Ave, Ojai, CA 93023","phone":"(805) 646-1011","timeZone":"America/Los_Angeles"},
- "titles":[
-  {"key":"digger","slug":"digger","name":"Digger","subtitle":null,"kind":"film","categoryLabel":"Movie",
-   "year":"2026","director":null,"runtime":"1hr 30min","rating":null,"starring":"Ann Dowd","synopsis":"A dig.",
-   "about":[{"text":"Q&A with the director","highlight":true},{"text":"A dig.","highlight":false}],
-   "imageUrl":null,"thumbnailUrl":null,"livestreamUrl":null,"url":"https://ojaishowtimes.com/t/digger/",
-   "sourceUrl":"https://www.ojaiplayhouse.com/event/digger",
-   "showtimes":[
-    {"id":"a","startsAt":"2026-10-14T02:00:00Z","endsAt":"2026-10-14T03:30:00.000Z","price":"$15",
-     "booking":{"label":"Tickets","url":"https://tickets.example/a","free":false}},
-    {"id":"b","startsAt":"2026-10-15T06:30:00.000Z","endsAt":"2026-10-15T08:00:00.000Z","price":null,"booking":null}]},
-  {"key":"dr. brown","slug":"dr-brown","name":"Dr. Brown","subtitle":null,"kind":"liveShow","categoryLabel":"Comedy",
-   "year":null,"director":null,"runtime":null,"rating":null,"synopsis":"A clown.",
-   "imageUrl":null,"thumbnailUrl":null,"livestreamUrl":null,"url":"https://ojaishowtimes.com/t/dr-brown/",
-   "showtimes":[{"id":"c","startsAt":"2026-10-14T03:00:00.000Z","endsAt":"2026-10-14T05:00:00.000Z","price":null,"booking":null}],
-   "someFutureField":true}]}
-"""
-
-private let feed = try! Feed.decode(Data(json.utf8))
+/// A Feed from an earlier build (no past, posters or sold-out flags), with a field
+/// this app doesn't know: phones keep Feeds they saved long ago. Shared with Android.
+private let feed = try! Feed.decode(Data(contentsOf: feedFixture("schedule.v1.older.json")))
 private func date(_ s: String) -> Date { try! Date(s, strategy: .iso8601) }
 
 @Test func decodesTheFeedAndIgnoresNewFields() {

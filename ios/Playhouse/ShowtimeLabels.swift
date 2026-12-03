@@ -22,6 +22,20 @@ extension Showtime {
     func isFreeRSVP(played: Bool) -> Bool {
         !played && !isSoldOut && booking?.free == true
     }
+
+    /// The badge beside the time (BookingBadge).
+    enum Badge: String {
+        case soldOut, freeScreening, freeEvent, ticketed
+    }
+
+    /// Sold out wins; free films are a Free Screening and free Live Shows a Free
+    /// Event; anything else with a booking link needs a ticket. No booking: no badge.
+    func badge(kind: Title.Kind) -> Badge? {
+        if isSoldOut { return .soldOut }
+        guard let booking else { return nil }
+        if booking.free { return kind == .film ? .freeScreening : .freeEvent }
+        return .ticketed
+    }
 }
 
 extension Showtime.Booking {
