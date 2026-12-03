@@ -53,6 +53,8 @@ final class Notifications {
     private(set) var pendingUnsubscribes: [String] {
         didSet { system.defaults.set(pendingUnsubscribes, forKey: "pendingUnsubscribes") }
     }
+    /// Waiting for iOS to answer `register` after the person turned notifications on.
+    private var isTurningOn = false
     /// Which turn-on attempt the registration timeout belongs to.
     private var attempt = 0
 
@@ -77,8 +79,9 @@ final class Notifications {
         guard !isBusy else { return }
         if isOn {
             isBusy = true
-            if let token { await unsubscribe(token) }
+            // Off first, so a token refresh arriving meanwhile doesn't subscribe again.
             isOn = false
+            if let token { await unsubscribe(token) }
             isBusy = false
             message = "Notifications are off."
             return
@@ -88,13 +91,14 @@ final class Notifications {
             return
         }
         isBusy = true
+        isTurningOn = true
         attempt += 1
         let thisAttempt = attempt
         system.register()
         // iOS normally answers within seconds; don't leave the switch spinning if it never does.
         Task { [timeout = system.registrationTimeout] in
             try? await Task.sleep(for: timeout)
-            if self.isBusy, self.attempt == thisAttempt { self.didFailToRegister() }
+            if self.isTurningOn, self.attempt == thisAttempt { self.didFailToRegister() }
         }
     }
 
@@ -117,11 +121,21 @@ final class Notifications {
         if let old = self.token, old != token { await unsubscribe(old) }
         self.token = token
         // Either the person just asked to turn on, or a launch is refreshing the token.
-        let turningOn = isBusy
+        let turningOn = isTurningOn
         guard turningOn || isOn else { return }
-        defer { isBusy = false }
+        defer {
+            if turningOn {
+                isTurningOn = false
+                isBusy = false
+            }
+        }
         do {
             try await system.post("/subscribe", ["apns": ["token": token, "environment": Self.environment]])
+            guard isOn || isTurningOn else {
+                // Turned off while this was on its way: make sure the watcher forgets it again.
+                await unsubscribe(token)
+                return
+            }
             // Subscribing again supersedes an unsubscribe that hadn't gone through yet.
             pendingUnsubscribes.removeAll { $0 == token }
             isOn = true
@@ -132,7 +146,8 @@ final class Notifications {
     }
 
     func didFailToRegister() {
-        guard isBusy else { return }
+        guard isTurningOn else { return }
+        isTurningOn = false
         isBusy = false
         message = "Couldn't turn on notifications. Please try again."
     }

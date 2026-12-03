@@ -74,6 +74,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.ojaishowtimes.app.R
 import com.ojaishowtimes.app.data.Feed
 import com.ojaishowtimes.app.data.FeedStore
@@ -319,11 +320,20 @@ private fun ScheduleList(
  * The time to draw the schedule at, moved on as each Showtime drops off and at midnight in the
  * theater's time zone (Feed.nextChange), so a schedule left open never goes stale. Like iOS's
  * ListChangeSchedule, and the widget's scheduleNextChange.
+ *
+ * Starts over each time the app comes back to the front: `delay` doesn't count time the phone
+ * spends asleep, so a wait begun before locking it would end late.
  */
 @Composable
 private fun rememberListNow(feed: Feed): Instant {
     var now by remember(feed) { mutableStateOf(Instant.now()) }
-    LaunchedEffect(feed) {
+    var resumes by remember { mutableIntStateOf(0) }
+    LifecycleResumeEffect(Unit) {
+        resumes++
+        onPauseOrDispose {}
+    }
+    LaunchedEffect(feed, resumes) {
+        now = Instant.now()
         while (true) {
             val next = feed.nextChange(Instant.now()) ?: break
             delay(java.time.Duration.between(Instant.now(), next).toMillis().coerceAtLeast(0) + 500)

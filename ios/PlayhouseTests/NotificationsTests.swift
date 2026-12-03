@@ -10,6 +10,8 @@ private final class FakeSystem {
     var watcherUp = true
     var registerCalls = 0
     var sent: [(path: String, token: String)] = []
+    /// Runs while the watcher is handling a post, to stand in for something happening meanwhile.
+    var whilePosting: ((String) async -> Void)?
     let defaults = UserDefaults(suiteName: "NotificationsTests-\(UUID().uuidString)")!
 
     func system(timeout: Duration = .seconds(30)) -> Notifications.System {
@@ -20,6 +22,10 @@ private final class FakeSystem {
             post: { path, body in
                 guard self.watcherUp else { throw URLError(.notConnectedToInternet) }
                 self.sent.append((path, body["apns"]?["token"] ?? ""))
+                if let whilePosting = self.whilePosting {
+                    self.whilePosting = nil
+                    await whilePosting(path)
+                }
             },
             defaults: defaults,
             registrationTimeout: timeout
@@ -118,4 +124,41 @@ private func turnedOn(_ fake: FakeSystem, token: Data = tokenA) async -> Notific
     try await Task.sleep(for: .milliseconds(300))
     #expect(!notifications.isBusy && !notifications.isOn)
     #expect(notifications.message == "Couldn't turn on notifications. Please try again.")
+}
+
+@MainActor @Test func aTokenRefreshDuringTurningOffDoesntSubscribeAgain() async {
+    let fake = FakeSystem()
+    let notifications = await turnedOn(fake)
+    // A launch asked iOS for the token; it answers while the switch is being turned off.
+    fake.whilePosting = { _ in await notifications.didRegister(deviceToken: tokenA) }
+    await notifications.toggle()
+    #expect(!notifications.isOn && !notifications.isBusy)
+    #expect(fake.sent.map(\.path) == ["/subscribe", "/unsubscribe"])
+}
+
+@MainActor @Test func turningOffWhileATokenRefreshIsSubscribingUnsubscribesAfterIt() async {
+    let fake = FakeSystem()
+    let notifications = await turnedOn(fake)
+    fake.whilePosting = { _ in await notifications.toggle() }
+    await notifications.didRegister(deviceToken: tokenA) // a launch refreshing the token
+    #expect(!notifications.isOn && !notifications.isBusy)
+    #expect(fake.sent.map(\.path) == ["/subscribe", "/subscribe", "/unsubscribe", "/unsubscribe"])
+    #expect(notifications.pendingUnsubscribes.isEmpty)
+}
+
+@MainActor @Test func theTurnOnTimeoutDoesntInterruptTurningOff() async throws {
+    let fake = FakeSystem()
+    let notifications = Notifications(system: fake.system(timeout: .milliseconds(50)))
+    await notifications.toggle()
+    await notifications.didRegister(deviceToken: tokenA)
+    // Turning off is slow; the timeout from turning on passes meanwhile.
+    var stillTurningOff = false
+    fake.whilePosting = { _ in
+        try? await Task.sleep(for: .milliseconds(300))
+        stillTurningOff = notifications.isBusy && notifications.message == nil
+    }
+    notifications.message = nil
+    await notifications.toggle()
+    #expect(stillTurningOff)
+    #expect(notifications.message == "Notifications are off.")
 }

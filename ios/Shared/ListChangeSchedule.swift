@@ -8,7 +8,7 @@ struct ListChangeSchedule: TimelineSchedule {
     let feed: Feed
 
     func entries(from startDate: Date, mode: TimelineScheduleMode) -> UnfoldFirstSequence<Date> {
-        // There's always a midnight within a day, so the sequence never ends.
-        sequence(first: startDate) { feed.listChanges(after: $0, within: 24 * 60 * 60).first }
+        // There's always a next midnight, so the sequence never ends.
+        sequence(first: startDate) { feed.nextChange(after: $0) }
     }
 }

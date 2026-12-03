@@ -6,7 +6,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -84,7 +83,7 @@ fun BarChip(
 fun FilterChips(selection: ScheduleFilter, onSelect: (ScheduleFilter) -> Unit, modifier: Modifier = Modifier) {
     val colors = AppTheme.colors
     val haptics = LocalHapticFeedback.current
-    BoxWithConstraints(modifier.fillMaxWidth().background(colors.background).padding(vertical = 2.dp)) {
+    Box(modifier.fillMaxWidth().background(colors.background).padding(vertical = 2.dp)) {
         Row(
             Modifier
                 .align(Alignment.Center)

@@ -8,7 +8,7 @@ import {
   filmDetails,
   installRequests,
   loadRanking,
-  parseInstall,
+  parseMine,
   parseRequest,
   renderRequestsPage,
   searchFilms,
@@ -168,9 +168,9 @@ export default {
 
     if (path === "/requests/mine") {
       // "Your requests": the apps keep only the films' IDs, so details stay within TMDB's terms here.
-      const installId = parseInstall(body);
-      if (!installId) return json({ error: "Expected { installId }" }, 400);
-      return json({ films: await installRequests(env.WATCHER, env.TMDB_API_KEY, installId) });
+      const mine = parseMine(body);
+      if (!mine) return json({ error: "Expected { installId, tmdbIds }" }, 400);
+      return json({ films: await installRequests(env.WATCHER, env.TMDB_API_KEY, mine.installId, mine.tmdbIds) });
     }
     if (path === "/requests" || path === "/requests/withdraw") {
       const parsed = parseRequest(body);

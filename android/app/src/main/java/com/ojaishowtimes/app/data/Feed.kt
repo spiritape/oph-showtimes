@@ -73,8 +73,11 @@ data class Feed(
         return (dropOffs + midnights).filter { it.isAfter(after) && !it.isAfter(horizon) }.distinct().sorted()
     }
 
-    /** The next moment the list changes. There's always a midnight within a day. */
-    fun nextChange(now: Instant): Instant? = listChanges(now, java.time.Duration.ofDays(1)).firstOrNull()
+    /**
+     * The next moment the list changes. Looks 26 hours ahead: the night the clocks go back, a day
+     * is 25 hours long, and there's always a midnight within that.
+     */
+    fun nextChange(now: Instant): Instant? = listChanges(now, java.time.Duration.ofHours(26)).firstOrNull()
 
     companion object {
         const val URL = "https://ojaishowtimes.com/api/v1/schedule.json"

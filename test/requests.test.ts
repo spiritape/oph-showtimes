@@ -5,7 +5,7 @@ import {
   filmDetails,
   filmFromTmdb,
   installRequests,
-  parseInstall,
+  parseMine,
   parseRequest,
   rankFilms,
   renderRequestsPage,
@@ -163,13 +163,13 @@ describe("installRequests", () => {
     const store = new Map<string, { value: string; metadata?: unknown }>();
     for (const [id, film] of Object.entries(films)) store.set(`film:${id}`, { value: JSON.stringify(film) });
     const kv = {
-      get: async (key: string) => (store.has(key) ? JSON.parse(store.get(key)!.value) : null),
+      // No list: "Your requests" reads only the keys it's asked about.
+      get: async (key: string, type?: string) => {
+        const value = store.get(key)?.value;
+        return value === undefined ? null : type === "json" ? JSON.parse(value) : value;
+      },
       put: async (key: string, value: string, options?: { metadata?: unknown }) => void store.set(key, { value, metadata: options?.metadata }),
       delete: async (key: string) => void store.delete(key),
-      list: async ({ prefix }: { prefix: string }) => ({
-        keys: [...store.entries()].filter(([k]) => k.startsWith(prefix)).map(([name, { metadata }]) => ({ name, metadata })),
-        list_complete: true,
-      }),
     } as unknown as KVNamespace;
     tmdbReplies({}, false); // Stored details only, unless a test says otherwise.
     for (const [install, tmdbId, at] of requests) {
@@ -182,17 +182,18 @@ describe("installRequests", () => {
 
   const stored = (tmdbId: number, title: string) => ({ tmdbId, title, year: "1999", posterUrl: null, imdbId: "tt1", fetchedAt: now.toISOString() });
 
-  it("lists only this install's requests, most recent first, without IMDb IDs", async () => {
+  it("gives details for the films this install requested, in the app's order, without IMDb IDs", async () => {
     const kv = await kvWith({ 1: stored(1, "Alpha"), 2: stored(2, "Beta"), 3: stored(3, "Gamma") }, [
       [installId, 1, "2026-11-01T00:00:00Z"],
       [someoneElse, 2, "2026-11-02T00:00:00Z"],
       [installId, 3, "2026-11-03T00:00:00Z"],
     ]);
-    expect(await installRequests(kv, "key", installId, { now })).toEqual([
+    // Film 2 was someone else's request, so it's left out.
+    expect(await installRequests(kv, "key", installId, [3, 2, 1], { now })).toEqual([
       { tmdbId: 3, title: "Gamma", year: "1999", posterUrl: null },
       { tmdbId: 1, title: "Alpha", year: "1999", posterUrl: null },
     ]);
-    expect(await installRequests(kv, "key", "FFFFFFFF-0000-4000-8000-000000000000", { now })).toEqual([]);
+    expect(await installRequests(kv, "key", "FFFFFFFF-0000-4000-8000-000000000000", [1, 3], { now })).toEqual([]);
   });
 
   it("fetches details again once they're due, so the apps never hold TMDB's data too long", async () => {
@@ -200,11 +201,14 @@ describe("installRequests", () => {
       [installId, 1, "2026-06-01T00:00:00Z"],
     ]);
     tmdbReplies({ id: 1, title: "New title", release_date: "1999-01-01", poster_path: null });
-    expect((await installRequests(kv, "key", installId, { now })).map((f) => f.title)).toEqual(["New title"]);
+    expect((await installRequests(kv, "key", installId, [1], { now })).map((f) => f.title)).toEqual(["New title"]);
   });
 
-  it("reads the install from the body", () => {
-    expect(parseInstall({ installId })).toBe(installId);
-    expect(parseInstall({ installId: "me" })).toBeNull();
+  it("reads the install and its films from the body", () => {
+    expect(parseMine({ installId, tmdbIds: [3, 1, 3] })).toEqual({ installId, tmdbIds: [3, 1] });
+    expect(parseMine({ installId: "me", tmdbIds: [1] })).toBeNull();
+    expect(parseMine({ installId })).toBeNull();
+    expect(parseMine({ installId, tmdbIds: ["1"] })).toBeNull();
+    expect(parseMine({ installId, tmdbIds: Array.from({ length: 201 }, (_, i) => i + 1) })).toBeNull();
   });
 });

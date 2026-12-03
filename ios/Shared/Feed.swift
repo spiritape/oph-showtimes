@@ -328,6 +328,12 @@ extension Feed {
         let midnights = (1...2).compactMap { calendar.date(byAdding: .day, value: $0, to: calendar.startOfDay(for: now)) }
         return Set(dropOffs + midnights).filter { $0 > now && $0 <= horizon }.sorted()
     }
+
+    /// The next moment the list changes. Looks 26 hours ahead: the night the clocks go back,
+    /// a day is 25 hours long, and there's always a midnight within that.
+    func nextChange(after now: Date) -> Date? {
+        listChanges(after: now, within: 26 * 60 * 60).first
+    }
 }
 
 extension Feed {

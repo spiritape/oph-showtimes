@@ -25,8 +25,9 @@ data class Film(val tmdbId: Int, val title: String, val year: String?, val poste
 /**
  * Film Requests (see CONTEXT.md; ios/Playhouse/FilmRequests.swift): searching films and
  * requesting the ones someone would like the Playhouse to show. Only the Playhouse sees
- * what others asked for. "Your requests" comes from the watcher, which keeps TMDB's details
- * within its terms; this install remembers only which films it requested.
+ * what others asked for. This install remembers which films it requested, and that list is the
+ * record; "Your requests" gets their details from the watcher, which keeps TMDB's details within
+ * its terms.
  */
 class FilmRequests(private val context: Context) {
     private val prefs = context.getSharedPreferences("filmRequests", Context.MODE_PRIVATE)
@@ -35,7 +36,7 @@ class FilmRequests(private val context: Context) {
         private set
     var isSearching by mutableStateOf(false)
         private set
-    /** This install's requests, most recent first, as the watcher last sent them. Not saved: TMDB's details stay with the watcher. */
+    /** This install's requests with their details, most recent first. Not saved: TMDB's details stay with the watcher. */
     var mine by mutableStateOf<List<Film>>(emptyList())
         private set
     /** Which films this install requested, most recent first: enough to mark search results. */
@@ -58,8 +59,7 @@ class FilmRequests(private val context: Context) {
     fun isRequested(film: Film) = film.tmdbId in requestedIds
 
     /**
-     * "Your requests" from the watcher, with fresh details (worker/requests.ts installRequests). The
-     * watcher is the record of what this install asked for, so its answer replaces the saved IDs.
+     * "Your requests" with fresh details from the watcher (worker/requests.ts installRequests).
      */
     suspend fun loadMine() {
         // Nothing requested: nothing to ask for.
@@ -69,11 +69,15 @@ class FilmRequests(private val context: Context) {
         }
         isLoadingMine = true
         try {
-            val reply = Http.postJson("$WATCHER/requests/mine", JSONObject().put("installId", installId).toString())
-            mine = JSONObject(reply).getJSONArray("films").objects().map(Film::decode)
-            requestedIds = mine.map { it.tmdbId }
+            val body = JSONObject().put("installId", installId).put("tmdbIds", JSONArray(requestedIds))
+            val reply = Http.postJson("$WATCHER/requests/mine", body.toString())
+            val fetched = JSONObject(reply).getJSONArray("films").objects().map(Film::decode)
+            // The saved IDs decide what's listed, as they stand now: the watcher can take a minute
+            // to see a request or withdrawal, and one may have been made while this loaded. Fresh
+            // details win; a film the watcher left out keeps the details it already had here.
+            val details = (mine + fetched).associateBy { it.tmdbId }
+            mine = requestedIds.mapNotNull { details[it] }
             couldntLoadMine = false
-            save()
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {

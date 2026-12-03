@@ -35,12 +35,14 @@ android {
 
     testOptions {
         unitTests.all {
-            // The feed fixtures shared with the website and iOS tests (test/fixtures/feed/README.md).
+            // The feed fixtures shared with the build (src/) and iOS tests (test/fixtures/feed/README.md).
             val feedFixtures = rootProject.file("../test/fixtures/feed")
             it.systemProperty("feedFixtures", feedFixtures.absolutePath)
             // So editing cases.json (or a new schedule.v1.json) reruns the tests instead of counting them as up to date.
             it.inputs.dir(feedFixtures).withPathSensitivity(PathSensitivity.RELATIVE)
-            it.systemProperty("strings", file("src/main/res/values/strings.xml").absolutePath)
+            val strings = file("src/main/res/values/strings.xml")
+            it.systemProperty("strings", strings.absolutePath)
+            it.inputs.file(strings).withPathSensitivity(PathSensitivity.RELATIVE)
         }
     }
 }

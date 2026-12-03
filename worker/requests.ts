@@ -59,10 +59,14 @@ export async function searchFilms(key: string, query: string): Promise<Film[]> {
 const isTmdbId = (v: unknown): v is number => Number.isInteger(v) && (v as number) > 0;
 const isInstallId = (v: unknown): v is string => typeof v === "string" && /^[0-9A-F-]{36}$/i.test(v);
 
-/** Validates a "Your requests" body: { installId }. */
-export function parseInstall(body: unknown): string | null {
-  const { installId } = (body ?? {}) as { installId?: unknown };
-  return isInstallId(installId) ? installId : null;
+/** The most films one "Your requests" body may ask about. */
+const MAX_MINE = 200;
+
+/** Validates a "Your requests" body: { installId, tmdbIds }, the films this install remembers requesting. */
+export function parseMine(body: unknown): { installId: string; tmdbIds: number[] } | null {
+  const { installId, tmdbIds } = (body ?? {}) as { installId?: unknown; tmdbIds?: unknown };
+  if (!isInstallId(installId) || !Array.isArray(tmdbIds) || tmdbIds.length > MAX_MINE || !tmdbIds.every(isTmdbId)) return null;
+  return { installId, tmdbIds: [...new Set(tmdbIds)] };
 }
 
 /** Validates a request body: { installId, tmdbId }. */
@@ -122,21 +126,23 @@ export async function withdrawRequest(kv: KVNamespace, installId: string, tmdbId
 }
 
 /**
- * One install's requests, most recent first, for "Your requests". Details come through
- * filmDetails, so they're never older than TMDB's terms allow; the apps keep only the IDs.
+ * "Your requests": details for the films an install remembers requesting, in its order, leaving
+ * out any it hasn't requested here. Each is one KV read, so opening "Your requests" doesn't list
+ * every request. Details come through filmDetails, so they're never older than TMDB's terms
+ * allow; the apps keep only the IDs.
  */
 export async function installRequests(
   kv: KVNamespace,
   tmdbKey: string | undefined,
   installId: string,
+  tmdbIds: number[],
   { now = new Date() } = {},
 ): Promise<Film[]> {
-  const suffix = `:${await sha256(installId)}`;
-  const mine = (await listAll<{ at: string }>(kv, "req:"))
-    .filter(({ name }) => name.endsWith(suffix))
-    .map(({ name, metadata }) => ({ tmdbId: Number(name.split(":")[1]), at: metadata?.at ?? "" }))
-    .sort((a, b) => b.at.localeCompare(a.at));
-  const films = await Promise.all(mine.map(({ tmdbId }) => filmDetails(kv, tmdbKey, tmdbId, { now })));
+  const films = await Promise.all(
+    tmdbIds.map(async (tmdbId) =>
+      (await kv.get(await requestKey(tmdbId, installId))) === null ? null : filmDetails(kv, tmdbKey, tmdbId, { now }),
+    ),
+  );
   return films.filter((film): film is Film => film !== null).map(({ imdbId: _, ...film }) => film);
 }
 

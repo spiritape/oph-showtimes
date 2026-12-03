@@ -26,16 +26,17 @@ extension Film {
 
 /// Film Requests (see CONTEXT.md): searching films and requesting the ones
 /// someone would like the Playhouse to show. Only the Playhouse sees what others
-/// asked for. "Your requests" comes from the watcher, which keeps TMDB's details
-/// within its terms; this install remembers only which films it requested.
+/// asked for. This install remembers which films it requested, and that list is
+/// the record; "Your requests" gets their details from the watcher, which keeps
+/// TMDB's details within its terms.
 @MainActor @Observable
 final class FilmRequests {
     static let shared = FilmRequests()
 
     private(set) var results: [Film] = []
     private(set) var isSearching = false
-    /// This install's requests, most recent first, as the watcher last sent them. Not saved:
-    /// TMDB's details stay with the watcher (worker/requests.ts installRequests).
+    /// This install's requests with their details, most recent first. Not saved: TMDB's
+    /// details stay with the watcher (worker/requests.ts installRequests).
     private(set) var mine: [Film] = []
     /// Which films this install requested, most recent first: enough to mark search results.
     private(set) var requestedIds: [Int] {
@@ -65,6 +66,8 @@ final class FilmRequests {
             // Builds before 17 saved the films themselves; keep their IDs and drop TMDB's details.
             let old = defaults.data(forKey: "filmRequests").flatMap { try? JSONDecoder().decode([Film].self, from: $0) } ?? []
             requestedIds = old.map(\.tmdbId)
+            // didSet doesn't run in init, so save them here.
+            defaults.set(requestedIds, forKey: "filmRequestIds")
             defaults.removeObject(forKey: "filmRequests")
             defaults.removeObject(forKey: "filmRequestsFetchedAt")
         }
@@ -72,17 +75,21 @@ final class FilmRequests {
 
     func isRequested(_ film: Film) -> Bool { requestedIds.contains(film.tmdbId) }
 
-    /// "Your requests" from the watcher, with fresh details. The watcher is the record of what
-    /// this install asked for, so its answer replaces the saved IDs.
+    /// "Your requests" with fresh details from the watcher.
     func loadMine() async {
         // Nothing requested: nothing to ask for.
         guard !requestedIds.isEmpty else { mine = []; return }
         isLoadingMine = true
         defer { isLoadingMine = false }
         do {
-            let data = try await Watcher.post("requests/mine", json: JSONEncoder().encode(InstallBody(installId: installId)))
-            mine = try JSONDecoder().decode(SearchResponse.self, from: data).films
-            requestedIds = mine.map(\.tmdbId)
+            let body = MineBody(installId: installId, tmdbIds: requestedIds)
+            let data = try await Watcher.post("requests/mine", json: JSONEncoder().encode(body))
+            let fetched = try JSONDecoder().decode(SearchResponse.self, from: data).films
+            // The saved IDs decide what's listed, as they stand now: the watcher can take a minute
+            // to see a request or withdrawal, and one may have been made while this loaded. Fresh
+            // details win; a film the watcher left out keeps the details it already had here.
+            let details = Dictionary((fetched + mine).map { ($0.tmdbId, $0) }, uniquingKeysWith: { fresh, _ in fresh })
+            mine = requestedIds.compactMap { details[$0] }
             couldntLoadMine = false
         } catch {
             couldntLoadMine = true
@@ -133,7 +140,7 @@ final class FilmRequests {
     }
 
     private struct SearchResponse: Decodable { var films: [Film] }
-    private struct InstallBody: Encodable { var installId: String }
+    private struct MineBody: Encodable { var installId: String; var tmdbIds: [Int] }
     private struct RequestBody: Encodable { var installId: String; var tmdbId: Int }
 
     private func post(_ path: String, _ film: Film) async throws {

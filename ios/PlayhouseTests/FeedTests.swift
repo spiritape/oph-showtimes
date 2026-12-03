@@ -172,3 +172,8 @@ private func date(_ s: String) -> Date { try! Date(s, strategy: .iso8601) }
     #expect(Film(tmdbId: 2, title: "Untitled").shareMessage
         == "I requested that the Ojai Playhouse screens Untitled. Make your requests on the Playhouse App!")
 }
+
+@Test func findsTheNextMidnightTheNightTheClocksGoBack() {
+    // Midnight to midnight on Sunday, November 1, 2026 is 25 hours in Ojai.
+    #expect(feed.nextChange(after: date("2026-11-01T07:00:00Z")) == date("2026-11-02T08:00:00Z"))
+}

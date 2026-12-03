@@ -179,8 +179,9 @@ private struct CompactFilmRow: View {
             }
             .frame(width: 32, height: 48)
             .clipShape(.rect(cornerRadius: 4))
-            (Text(film.title).font(.subheadline.weight(.semibold))
-                + Text(film.year.map { "  \($0)" } ?? "").font(.footnote).foregroundStyle(.secondary))
+            let title = Text(film.title).font(.subheadline.weight(.semibold))
+            let year = Text(film.year.map { "  \($0)" } ?? "").font(.footnote).foregroundStyle(.secondary)
+            Text("\(title)\(year)")
                 .lineLimit(1)
             Spacer(minLength: 6)
             ShareLink(
