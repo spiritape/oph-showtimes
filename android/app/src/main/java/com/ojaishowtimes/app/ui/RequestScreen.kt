@@ -100,8 +100,8 @@ private fun RequestContent(requests: FilmRequests) {
     var confirmingWithdraw by remember { mutableStateOf<Film?>(null) }
     var editing by remember { mutableStateOf(false) }
 
-    // Keeps "Your requests" within TMDB's six months.
-    LaunchedEffect(Unit) { requests.refreshMine() }
+    // "Your requests", fresh from the watcher each time.
+    LaunchedEffect(Unit) { requests.loadMine() }
     LaunchedEffect(query) {
         // Wait for a pause in typing before searching.
         delay(350)
@@ -173,7 +173,7 @@ private fun RequestContent(requests: FilmRequests) {
             })
         }
         when {
-            !searching -> if (requests.mine.isNotEmpty()) {
+            !searching -> if (requests.mine.isNotEmpty() || requests.requestedIds.isNotEmpty()) {
                 item(key = "mine") {
                     GroupedSection(
                         header = {
@@ -184,19 +184,32 @@ private fun RequestContent(requests: FilmRequests) {
                                     color = colors.secondaryLabel,
                                     modifier = Modifier.weight(1f),
                                 )
-                                Text(
-                                    stringResource(if (editing) R.string.android_done else R.string.android_edit),
-                                    style = AppType.subheadline,
-                                    fontWeight = FontWeight.SemiBold,
-                                    color = colors.accent,
-                                    modifier = Modifier
-                                        .clip(RoundedCornerShape(6.dp))
-                                        .clickable(role = Role.Button) { editing = !editing }
-                                        .padding(horizontal = 4.dp, vertical = 2.dp),
-                                )
+                                if (requests.mine.isNotEmpty()) {
+                                    Text(
+                                        stringResource(if (editing) R.string.android_done else R.string.android_edit),
+                                        style = AppType.subheadline,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = colors.accent,
+                                        modifier = Modifier
+                                            .clip(RoundedCornerShape(6.dp))
+                                            .clickable(role = Role.Button) { editing = !editing }
+                                            .padding(horizontal = 4.dp, vertical = 2.dp),
+                                    )
+                                }
                             }
                         },
-                        rows = requests.mine.map { film ->
+                        // Coming from the watcher, which keeps TMDB's details.
+                        rows = if (requests.mine.isEmpty()) listOf {
+                            GroupedRow {
+                                if (requests.isLoadingMine || !requests.couldntLoadMine) {
+                                    Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                                        CircularProgressIndicator(color = colors.accent, modifier = Modifier.size(22.dp), strokeWidth = 2.dp)
+                                    }
+                                } else {
+                                    Text(stringResource(R.string.request_mineError), style = AppType.body, color = colors.secondaryLabel)
+                                }
+                            }
+                        } else requests.mine.map { film ->
                             {
                                 CompactFilmRow(
                                     film = film,

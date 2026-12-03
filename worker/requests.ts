@@ -9,6 +9,7 @@
 //   req:<tmdbId>:<hash of install> one install's request, with { at } as metadata
 
 import type { KVNamespace } from "@cloudflare/workers-types";
+import { sha256 } from "./hash.ts";
 
 const TMDB = "https://api.themoviedb.org/3";
 export const POSTER = "https://image.tmdb.org/t/p/w185";
@@ -58,15 +59,16 @@ export async function searchFilms(key: string, query: string): Promise<Film[]> {
 const isTmdbId = (v: unknown): v is number => Number.isInteger(v) && (v as number) > 0;
 const isInstallId = (v: unknown): v is string => typeof v === "string" && /^[0-9A-F-]{36}$/i.test(v);
 
+/** Validates a "Your requests" body: { installId }. */
+export function parseInstall(body: unknown): string | null {
+  const { installId } = (body ?? {}) as { installId?: unknown };
+  return isInstallId(installId) ? installId : null;
+}
+
 /** Validates a request body: { installId, tmdbId }. */
 export function parseRequest(body: unknown): { installId: string; tmdbId: number } | null {
   const { installId, tmdbId } = (body ?? {}) as { installId?: unknown; tmdbId?: unknown };
   return isInstallId(installId) && isTmdbId(tmdbId) ? { installId, tmdbId } : null;
-}
-
-async function sha256(text: string): Promise<string> {
-  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 const requestKey = async (tmdbId: number, installId: string) => `req:${tmdbId}:${await sha256(installId)}`;
@@ -117,6 +119,25 @@ export async function addRequest(kv: KVNamespace, tmdbKey: string, installId: st
 
 export async function withdrawRequest(kv: KVNamespace, installId: string, tmdbId: number) {
   await kv.delete(await requestKey(tmdbId, installId));
+}
+
+/**
+ * One install's requests, most recent first, for "Your requests". Details come through
+ * filmDetails, so they're never older than TMDB's terms allow; the apps keep only the IDs.
+ */
+export async function installRequests(
+  kv: KVNamespace,
+  tmdbKey: string | undefined,
+  installId: string,
+  { now = new Date() } = {},
+): Promise<Film[]> {
+  const suffix = `:${await sha256(installId)}`;
+  const mine = (await listAll<{ at: string }>(kv, "req:"))
+    .filter(({ name }) => name.endsWith(suffix))
+    .map(({ name, metadata }) => ({ tmdbId: Number(name.split(":")[1]), at: metadata?.at ?? "" }))
+    .sort((a, b) => b.at.localeCompare(a.at));
+  const films = await Promise.all(mine.map(({ tmdbId }) => filmDetails(kv, tmdbKey, tmdbId, { now })));
+  return films.filter((film): film is Film => film !== null).map(({ imdbId: _, ...film }) => film);
 }
 
 export type RankedFilm = Film & { requests: number; lastAt: string };

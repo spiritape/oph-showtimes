@@ -72,6 +72,7 @@
     <string name="request.intro">Search for a film and request it. The Playhouse sees how many people asked for each film.</string>
     <string name="request.search">Search films</string>
     <string name="request.mine">Your requests</string>
+    <string name="request.mineError">Couldn\'t load your requests right now.</string>
     <string name="request.none">No films found.</string>
     <string name="request.button">Request</string>
     <string name="request.withdrawAsk">Withdraw your request for %1$s?</string>

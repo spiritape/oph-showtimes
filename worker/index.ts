@@ -6,7 +6,9 @@ import type { NewTitleNotification } from "../src/notification.ts";
 import {
   addRequest,
   filmDetails,
+  installRequests,
   loadRanking,
+  parseInstall,
   parseRequest,
   renderRequestsPage,
   searchFilms,
@@ -15,7 +17,17 @@ import {
   withdrawRequest,
 } from "./requests.ts";
 import { parsePosterFilms, posters } from "./posters.ts";
-import { apnsToken, isAppSubscription, sendToApp, type ApnsConfig, type AppSubscription } from "./apns.ts";
+import { apnsToken, sendToApp, type ApnsConfig } from "./apns.ts";
+import { sha256 } from "./hash.ts";
+import {
+  addSubscriber,
+  parseSubscriber,
+  parseUnsubscribe,
+  removeSubscriber,
+  sendPage,
+  type BrowserSubscription,
+  type Transports,
+} from "./subscribers.ts";
 import { fetchSource, readSource } from "../src/source.ts";
 
 export interface Env {
@@ -42,19 +54,8 @@ export interface Env {
 }
 
 const SCHEDULE_HASH_KEY = "schedule-hash";
-const SUBSCRIBER_PREFIX = "sub:";
-/** Workers' free plan allows 50 outbound requests per invocation. */
-const SUBSCRIBERS_PER_PAGE = 40;
 
-type Subscription = { endpoint: string; keys: { p256dh: string; auth: string } };
-/** What's stored for each Subscriber: a browser's push subscription, or an app install's token. */
-type SubscriberMetadata = Subscription | { apns: AppSubscription };
 type PushTarget = Parameters<typeof buildPushHTTPRequest>[0]["subscription"];
-
-async function sha256(text: string): Promise<string> {
-  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
-}
 
 async function watch(env: Env): Promise<void> {
   const showtimes = readSource(await fetchSource(env.CONTACT_EMAIL));
@@ -81,27 +82,12 @@ async function watch(env: Env): Promise<void> {
   console.log("Schedule changed; started the build.");
 }
 
-function isSubscription(value: unknown): value is Subscription {
-  const s = value as Subscription;
-  return (
-    typeof s?.endpoint === "string" &&
-    s.endpoint.startsWith("https://") &&
-    s.endpoint.length < 1000 &&
-    typeof s.keys?.p256dh === "string" &&
-    typeof s.keys?.auth === "string"
-  );
-}
-
-/** Browsers are keyed by their endpoint, app installs by their token. */
-const subscriberKey = async (s: Subscription | { apns: AppSubscription }) =>
-  SUBSCRIBER_PREFIX + (await sha256("apns" in s ? `apns:${s.apns.token}` : s.endpoint));
-
 function apnsConfig(env: Env): ApnsConfig | null {
   const { APNS_KEY: key, APNS_KEY_ID: keyId, APNS_TEAM_ID: teamId, APNS_TOPIC: topic } = env;
   return key && keyId && teamId ? { key, keyId, teamId, topic } : null;
 }
 
-async function sendToBrowser(env: Env, subscription: Subscription, notification: NewTitleNotification) {
+async function sendToBrowser(env: Env, subscription: BrowserSubscription, notification: NewTitleNotification) {
   const request = await buildPushHTTPRequest({
     privateJWK: env.VAPID_PRIVATE_JWK,
     subscription: subscription as unknown as PushTarget,
@@ -118,39 +104,15 @@ async function sendToBrowser(env: Env, subscription: Subscription, notification:
 /** "app" sends only to app installs, for testing app builds without bothering browser Subscribers. */
 type Audience = "everyone" | "app";
 
-async function notify(env: Env, notification: NewTitleNotification, cursor: string | null, audience: Audience) {
+/** How to reach each kind of Subscriber for this notification (worker/subscribers.ts). */
+async function transports(env: Env, notification: NewTitleNotification, audience: Audience): Promise<Transports> {
   const apns = apnsConfig(env);
   const token = apns && (await apnsToken(apns, Math.floor(Date.now() / 1000)));
-  const page = await env.WATCHER.list<SubscriberMetadata>({
-    prefix: SUBSCRIBER_PREFIX,
-    limit: SUBSCRIBERS_PER_PAGE,
-    cursor: cursor ?? undefined,
-  });
-  let sent = 0;
-  let removed = 0;
-  let failed = 0;
-  await Promise.all(
-    page.keys.map(async ({ name, metadata }) => {
-      if (!metadata) return;
-      let result: "sent" | "gone" | "failed";
-      if ("apns" in metadata) {
-        if (!apns || !token) return;
-        result = await sendToApp(metadata.apns, notification, apns, token);
-      } else {
-        if (audience === "app") return;
-        result = await sendToBrowser(env, metadata, notification);
-      }
-      if (result === "gone") {
-        await env.WATCHER.delete(name);
-        removed++;
-      } else if (result === "sent") {
-        sent++;
-      } else {
-        failed++;
-      }
-    }),
-  );
-  return { sent, removed, failed, cursor: page.list_complete ? null : page.cursor };
+  return {
+    // Until the APNs key is set, app installs are skipped.
+    app: apns && token ? (s) => sendToApp(s, notification, apns, token) : undefined,
+    browser: audience === "everyone" ? (s) => sendToBrowser(env, s, notification) : undefined,
+  };
 }
 
 export default {
@@ -182,7 +144,8 @@ export default {
       }
       const filmId = path.match(/^\/films\/(\d{1,10})$/)?.[1];
       if (filmId) {
-        // Refreshed details for a requested film, so the app can keep "Your requests" within TMDB's six months.
+        // Refreshed details for a requested film. Apps from before /requests/mine use this to keep
+        // "Your requests" within TMDB's six months; keep it for them.
         const film = await filmDetails(env.WATCHER, env.TMDB_API_KEY, Number(filmId), { onlyIfStored: true });
         return film ? json({ film }) : json({ error: "Not found" }, 404);
       }
@@ -203,6 +166,12 @@ export default {
 
     const body = await request.json().catch(() => null);
 
+    if (path === "/requests/mine") {
+      // "Your requests": the apps keep only the films' IDs, so details stay within TMDB's terms here.
+      const installId = parseInstall(body);
+      if (!installId) return json({ error: "Expected { installId }" }, 400);
+      return json({ films: await installRequests(env.WATCHER, env.TMDB_API_KEY, installId) });
+    }
     if (path === "/requests" || path === "/requests/withdraw") {
       const parsed = parseRequest(body);
       if (!parsed) return json({ error: "Expected { installId, tmdbId }" }, 400);
@@ -215,24 +184,15 @@ export default {
     }
 
     if (path === "/subscribe") {
-      // The app sends { apns: { token, environment } }; browsers send their push subscription.
-      const app = (body as { apns?: unknown })?.apns;
-      let metadata: SubscriberMetadata;
-      if (isAppSubscription(app)) metadata = { apns: { token: app.token, environment: app.environment } };
-      else if (isSubscription(body)) metadata = { endpoint: body.endpoint, keys: body.keys };
-      else return json({ error: "Not a push subscription" }, 400);
-      await env.WATCHER.put(await subscriberKey(metadata), "", { metadata });
+      const subscriber = parseSubscriber(body);
+      if (!subscriber) return json({ error: "Not a push subscription" }, 400);
+      await addSubscriber(env.WATCHER, subscriber);
       return json({ ok: true });
     }
     if (path === "/unsubscribe") {
-      const { endpoint, apns } = (body ?? {}) as { endpoint?: unknown; apns?: { token?: unknown } };
-      if (typeof apns?.token === "string") {
-        await env.WATCHER.delete(await subscriberKey({ apns: { token: apns.token, environment: "production" } }));
-      } else if (typeof endpoint === "string") {
-        await env.WATCHER.delete(SUBSCRIBER_PREFIX + (await sha256(endpoint)));
-      } else {
-        return json({ error: "Missing endpoint or token" }, 400);
-      }
+      const who = parseUnsubscribe(body);
+      if (!who) return json({ error: "Missing endpoint or token" }, 400);
+      await removeSubscriber(env.WATCHER, who);
       return json({ ok: true });
     }
     if (path === "/posters") {
@@ -256,7 +216,8 @@ export default {
         audience?: Audience;
       };
       if (!notification?.title || !notification.url) return json({ error: "Missing notification" }, 400);
-      return json(await notify(env, notification, cursor ?? null, audience === "app" ? "app" : "everyone"));
+      const send = await transports(env, notification, audience === "app" ? "app" : "everyone");
+      return json(await sendPage(env.WATCHER, send, cursor ?? null));
     }
     return json({ error: "Not found" }, 404);
   },

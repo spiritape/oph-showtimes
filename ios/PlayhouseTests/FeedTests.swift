@@ -56,6 +56,13 @@ private func date(_ s: String) -> Date { try! Date(s, strategy: .iso8601) }
     ])
 }
 
+@Test func widgetTimelinesStartNowAndFollowTheListChanges() {
+    let now = date("2026-10-13T20:00:00Z")
+    #expect(FeedCache.timelineDates(feed, now: now) == [now] + feed.listChanges(after: now, within: 24 * 60 * 60))
+    #expect(FeedCache.timelineDates(nil, now: now) == [now])
+    #expect(FeedCache.reloadAfter(now) == date("2026-10-13T21:00:00Z"))
+}
+
 @Test func readsTitleLinks() {
     #expect(AppLink.titleSlug(AppLink.title(feed.titles[1])) == "dr-brown")
     #expect(AppLink.titleSlug(URL(string: "https://ojaishowtimes.com/t/dr-brown/")!) == nil)

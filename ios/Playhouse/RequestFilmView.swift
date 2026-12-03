@@ -20,8 +20,16 @@ struct RequestFilmView: View {
                     if !searchFocused && query.isEmpty { intro }
                     Section { searchField }
                     if query.trimmingCharacters(in: .whitespaces).count < 2 {
-                        if !requests.mine.isEmpty {
+                        if !requests.mine.isEmpty || !requests.requestedIds.isEmpty {
                             Section {
+                                if requests.mine.isEmpty {
+                                    // Coming from the watcher, which keeps TMDB's details.
+                                    if requests.isLoadingMine {
+                                        ProgressView().frame(maxWidth: .infinity)
+                                    } else if requests.couldntLoadMine {
+                                        Text("Couldn't load your requests right now.").foregroundStyle(.secondary)
+                                    }
+                                }
                                 ForEach(requests.mine) { film in
                                     CompactFilmRow(film: film) { confirmingWithdraw = film }
                                 }
@@ -34,11 +42,13 @@ struct RequestFilmView: View {
                                 HStack {
                                     Text("Your requests")
                                     Spacer()
-                                    Button(editMode.isEditing ? "Done" : "Edit") {
-                                        withAnimation { editMode = editMode.isEditing ? .inactive : .active }
+                                    if !requests.mine.isEmpty {
+                                        Button(editMode.isEditing ? "Done" : "Edit") {
+                                            withAnimation { editMode = editMode.isEditing ? .inactive : .active }
+                                        }
+                                        .font(.subheadline.weight(.semibold))
+                                        .textCase(nil)
                                     }
-                                    .font(.subheadline.weight(.semibold))
-                                    .textCase(nil)
                                 }
                             }
                         }
@@ -67,8 +77,8 @@ struct RequestFilmView: View {
             .appGroupedBackground()
             .scrollDismissesKeyboard(.immediately)
             .animation(.default, value: searchFocused)
-            // Keeps "Your requests" within TMDB's six months.
-            .task { await requests.refreshMine() }
+            // "Your requests", fresh from the watcher each time.
+            .task { await requests.loadMine() }
             .task(id: query) {
                 // Wait for a pause in typing before searching.
                 try? await Task.sleep(for: .milliseconds(350))

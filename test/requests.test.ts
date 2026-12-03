@@ -1,6 +1,17 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { KVNamespace } from "@cloudflare/workers-types";
-import { filmDetails, filmFromTmdb, parseRequest, rankFilms, renderRequestsPage, topFilms, type Film } from "../worker/requests.ts";
+import {
+  addRequest,
+  filmDetails,
+  filmFromTmdb,
+  installRequests,
+  parseInstall,
+  parseRequest,
+  rankFilms,
+  renderRequestsPage,
+  topFilms,
+  type Film,
+} from "../worker/requests.ts";
 
 describe("filmFromTmdb", () => {
   it("keeps what the app shows, with a sized poster", () => {
@@ -138,5 +149,62 @@ describe("filmDetails", () => {
     const fetch = tmdbReplies({});
     expect(await filmDetails(fakeKv().kv, "key", 603, { now, onlyIfStored: true })).toBeNull();
     expect(fetch).not.toHaveBeenCalled();
+  });
+});
+
+describe("installRequests", () => {
+  const now = new Date("2026-11-20T12:00:00Z");
+  const installId = "0F8D5A4E-3C2B-4A1D-9E8F-7A6B5C4D3E2F";
+  const someoneElse = "1A2B3C4D-0000-4000-8000-000000000000";
+  afterEach(() => vi.restoreAllMocks());
+
+  /** KV with film details, and requests made through addRequest's own key scheme. */
+  async function kvWith(films: Record<number, unknown>, requests: [string, number, string][]) {
+    const store = new Map<string, { value: string; metadata?: unknown }>();
+    for (const [id, film] of Object.entries(films)) store.set(`film:${id}`, { value: JSON.stringify(film) });
+    const kv = {
+      get: async (key: string) => (store.has(key) ? JSON.parse(store.get(key)!.value) : null),
+      put: async (key: string, value: string, options?: { metadata?: unknown }) => void store.set(key, { value, metadata: options?.metadata }),
+      delete: async (key: string) => void store.delete(key),
+      list: async ({ prefix }: { prefix: string }) => ({
+        keys: [...store.entries()].filter(([k]) => k.startsWith(prefix)).map(([name, { metadata }]) => ({ name, metadata })),
+        list_complete: true,
+      }),
+    } as unknown as KVNamespace;
+    tmdbReplies({}, false); // Stored details only, unless a test says otherwise.
+    for (const [install, tmdbId, at] of requests) {
+      vi.useFakeTimers({ now: new Date(at), toFake: ["Date"] });
+      await addRequest(kv, "key", install, tmdbId);
+      vi.useRealTimers();
+    }
+    return kv;
+  }
+
+  const stored = (tmdbId: number, title: string) => ({ tmdbId, title, year: "1999", posterUrl: null, imdbId: "tt1", fetchedAt: now.toISOString() });
+
+  it("lists only this install's requests, most recent first, without IMDb IDs", async () => {
+    const kv = await kvWith({ 1: stored(1, "Alpha"), 2: stored(2, "Beta"), 3: stored(3, "Gamma") }, [
+      [installId, 1, "2026-11-01T00:00:00Z"],
+      [someoneElse, 2, "2026-11-02T00:00:00Z"],
+      [installId, 3, "2026-11-03T00:00:00Z"],
+    ]);
+    expect(await installRequests(kv, "key", installId, { now })).toEqual([
+      { tmdbId: 3, title: "Gamma", year: "1999", posterUrl: null },
+      { tmdbId: 1, title: "Alpha", year: "1999", posterUrl: null },
+    ]);
+    expect(await installRequests(kv, "key", "FFFFFFFF-0000-4000-8000-000000000000", { now })).toEqual([]);
+  });
+
+  it("fetches details again once they're due, so the apps never hold TMDB's data too long", async () => {
+    const kv = await kvWith({ 1: { ...stored(1, "Old title"), fetchedAt: "2026-06-01T00:00:00Z" } }, [
+      [installId, 1, "2026-06-01T00:00:00Z"],
+    ]);
+    tmdbReplies({ id: 1, title: "New title", release_date: "1999-01-01", poster_path: null });
+    expect((await installRequests(kv, "key", installId, { now })).map((f) => f.title)).toEqual(["New title"]);
+  });
+
+  it("reads the install from the body", () => {
+    expect(parseInstall({ installId })).toBe(installId);
+    expect(parseInstall({ installId: "me" })).toBeNull();
   });
 });

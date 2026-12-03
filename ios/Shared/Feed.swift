@@ -263,6 +263,23 @@ enum FeedCache {
         try? data.write(to: file, options: .atomic)
     }
 
+    /// For a widget or complication timeline: the saved Feed, replaced (and saved)
+    /// by the latest one if the site can be reached.
+    static func refreshed() async -> Feed? {
+        guard let (latest, data) = try? await fetch() else { return load() }
+        save(data)
+        return latest
+    }
+
+    /// The moments a widget or complication redraws: now, then each time what's
+    /// listed changes over the next day. WidgetKit asks for a new timeline after
+    /// `reloadAfter(now)`, which picks up a new Feed.
+    static func timelineDates(_ feed: Feed?, now: Date) -> [Date] {
+        [now] + (feed?.listChanges(after: now, within: 24 * 60 * 60) ?? [])
+    }
+
+    static func reloadAfter(_ now: Date) -> Date { now.addingTimeInterval(60 * 60) }
+
     /// Fetches the latest Feed, returning it with the raw data to save.
     static func fetch(session: URLSession = .shared) async throws -> (Feed, Data) {
         var url = Feed.url

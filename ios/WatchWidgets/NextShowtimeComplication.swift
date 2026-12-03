@@ -33,16 +33,10 @@ struct NextShowtimeProvider: TimelineProvider {
     func getTimeline(in context: Context, completion: @escaping @Sendable (Timeline<NextShowtimeEntry>) -> Void) {
         Task {
             let now = Date.now
-            // The watch's saved Feed, refreshed if the site can be reached.
-            var feed = FeedCache.load()
-            if let (latest, data) = try? await FeedCache.fetch() {
-                feed = latest
-                FeedCache.save(data)
-            }
-            // A new entry each time the next Showtime drops off the list, or the day changes.
-            let dates = [now] + (feed?.listChanges(after: now, within: 24 * 60 * 60) ?? [])
-            let entries = dates.map { NextShowtimeEntry(date: $0, feed: feed) }
-            completion(Timeline(entries: entries, policy: .after(now.addingTimeInterval(60 * 60))))
+            // The watch's own saved Feed (docs/adr/0004), the same recipe as the iPhone widget.
+            let feed = await FeedCache.refreshed()
+            let entries = FeedCache.timelineDates(feed, now: now).map { NextShowtimeEntry(date: $0, feed: feed) }
+            completion(Timeline(entries: entries, policy: .after(FeedCache.reloadAfter(now))))
         }
     }
 }

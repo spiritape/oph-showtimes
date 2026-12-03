@@ -26,22 +26,24 @@ extension Film {
 
 /// Film Requests (see CONTEXT.md): searching films and requesting the ones
 /// someone would like the Playhouse to show. Only the Playhouse sees what others
-/// asked for; this install remembers its own requests to show in "Your requests".
+/// asked for. "Your requests" comes from the watcher, which keeps TMDB's details
+/// within its terms; this install remembers only which films it requested.
 @MainActor @Observable
 final class FilmRequests {
     static let shared = FilmRequests()
 
     private(set) var results: [Film] = []
     private(set) var isSearching = false
-    /// This install's requests, most recent first.
-    private(set) var mine: [Film] {
-        didSet { UserDefaults.standard.set(try? JSONEncoder().encode(mine), forKey: "filmRequests") }
+    /// This install's requests, most recent first, as the watcher last sent them. Not saved:
+    /// TMDB's details stay with the watcher (worker/requests.ts installRequests).
+    private(set) var mine: [Film] = []
+    /// Which films this install requested, most recent first: enough to mark search results.
+    private(set) var requestedIds: [Int] {
+        didSet { UserDefaults.standard.set(requestedIds, forKey: "filmRequestIds") }
     }
-    /// When each of "Your requests" last came from TMDB. Its terms allow keeping its data
-    /// six months at most, so they're fetched again after five.
-    private var fetchedAt: [Int: Date] {
-        didSet { UserDefaults.standard.set(try? JSONEncoder().encode(fetchedAt), forKey: "filmRequestsFetchedAt") }
-    }
+    private(set) var isLoadingMine = false
+    /// The last try at loading "Your requests" didn't reach the watcher.
+    private(set) var couldntLoadMine = false
     /// Films with a request or withdrawal on its way to the watcher.
     private(set) var pending: Set<Int> = []
     var message: String?
@@ -57,25 +59,33 @@ final class FilmRequests {
             installId = UUID().uuidString
             defaults.set(installId, forKey: "installId")
         }
-        mine = defaults.data(forKey: "filmRequests").flatMap { try? JSONDecoder().decode([Film].self, from: $0) } ?? []
-        fetchedAt = defaults.data(forKey: "filmRequestsFetchedAt").flatMap { try? JSONDecoder().decode([Int: Date].self, from: $0) } ?? [:]
+        if let saved = defaults.array(forKey: "filmRequestIds") as? [Int] {
+            requestedIds = saved
+        } else {
+            // Builds before 17 saved the films themselves; keep their IDs and drop TMDB's details.
+            let old = defaults.data(forKey: "filmRequests").flatMap { try? JSONDecoder().decode([Film].self, from: $0) } ?? []
+            requestedIds = old.map(\.tmdbId)
+            defaults.removeObject(forKey: "filmRequests")
+            defaults.removeObject(forKey: "filmRequestsFetchedAt")
+        }
     }
 
-    func isRequested(_ film: Film) -> Bool { mine.contains { $0.tmdbId == film.tmdbId } }
+    func isRequested(_ film: Film) -> Bool { requestedIds.contains(film.tmdbId) }
 
-    /// Fetches "Your requests" again once they're five months old (or of unknown age), so this
-    /// install never keeps TMDB's data longer than the six months its terms allow.
-    func refreshMine() async {
-        let due = Date.now.addingTimeInterval(-150 * 86_400)
-        for film in mine where (fetchedAt[film.tmdbId] ?? .distantPast) < due {
-            let url = Watcher.url.appending(path: "films/\(film.tmdbId)")
-            guard let (data, response) = try? await URLSession.shared.data(from: url),
-                  (response as? HTTPURLResponse)?.statusCode == 200,
-                  let fresh = try? JSONDecoder().decode(FilmResponse.self, from: data).film,
-                  let index = mine.firstIndex(where: { $0.tmdbId == film.tmdbId })
-            else { continue } // Try again next time.
-            mine[index] = fresh
-            fetchedAt[film.tmdbId] = .now
+    /// "Your requests" from the watcher, with fresh details. The watcher is the record of what
+    /// this install asked for, so its answer replaces the saved IDs.
+    func loadMine() async {
+        // Nothing requested: nothing to ask for.
+        guard !requestedIds.isEmpty else { mine = []; return }
+        isLoadingMine = true
+        defer { isLoadingMine = false }
+        do {
+            let data = try await Watcher.post("requests/mine", json: JSONEncoder().encode(InstallBody(installId: installId)))
+            mine = try JSONDecoder().decode(SearchResponse.self, from: data).films
+            requestedIds = mine.map(\.tmdbId)
+            couldntLoadMine = false
+        } catch {
+            couldntLoadMine = true
         }
     }
 
@@ -104,7 +114,7 @@ final class FilmRequests {
         do {
             try await post("requests", film)
             mine.insert(film, at: 0)
-            fetchedAt[film.tmdbId] = .now
+            requestedIds.insert(film.tmdbId, at: 0)
         } catch {
             message = "Couldn't send your request. Please try again."
         }
@@ -116,14 +126,14 @@ final class FilmRequests {
         do {
             try await post("requests/withdraw", film)
             mine.removeAll { $0.tmdbId == film.tmdbId }
-            fetchedAt[film.tmdbId] = nil
+            requestedIds.removeAll { $0 == film.tmdbId }
         } catch {
             message = "Couldn't withdraw your request. Please try again."
         }
     }
 
     private struct SearchResponse: Decodable { var films: [Film] }
-    private struct FilmResponse: Decodable { var film: Film }
+    private struct InstallBody: Encodable { var installId: String }
     private struct RequestBody: Encodable { var installId: String; var tmdbId: Int }
 
     private func post(_ path: String, _ film: Film) async throws {

@@ -50,18 +50,13 @@ struct NextShowtimesProvider: TimelineProvider {
     }
 
     static func timeline(now: Date, includeImages: Bool) async -> Timeline<NextShowtimesEntry> {
-        var feed = FeedCache.load()
-        if let (latest, data) = try? await FeedCache.fetch() {
-            feed = latest
-            FeedCache.save(data)
-        }
+        let feed = await FeedCache.refreshed()
         var thumbnails: [String: Data] = [:]
         if includeImages, let feed {
             thumbnails = await downloadThumbnails(for: feed.listed(now: now).prefix(shown + 2).map(\.title))
         }
-        let dates = [now] + (feed?.listChanges(after: now, within: 24 * 60 * 60) ?? [])
-        let entries = dates.map { NextShowtimesEntry(date: $0, feed: feed, thumbnails: thumbnails) }
-        return Timeline(entries: entries, policy: .after(now.addingTimeInterval(60 * 60)))
+        let entries = FeedCache.timelineDates(feed, now: now).map { NextShowtimesEntry(date: $0, feed: feed, thumbnails: thumbnails) }
+        return Timeline(entries: entries, policy: .after(FeedCache.reloadAfter(now)))
     }
 
     private static func downloadThumbnails(for titles: [Title]) async -> [String: Data] {
