@@ -52,13 +52,14 @@ struct ScheduleView: View {
                             // Not a Label: the bar would show only its icon.
                             HStack(spacing: 5) {
                                 Image(systemName: "info.circle")
-                                Text("Info")
+                                Text("More")
                             }
                             .padding(.horizontal, 13)
                             .chip()
                         }
                         .buttonStyle(.plain)
-                        .accessibilityLabel("Info and Settings")
+                        .accessibilityLabel("More")
+                        .accessibilityHint("Info and settings")
                     }
                     .sharedBackgroundVisibility(.hidden)
                     // The search field sits at the bottom of the screen, within thumb's reach.

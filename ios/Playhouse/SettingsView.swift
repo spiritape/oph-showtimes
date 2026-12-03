@@ -17,7 +17,7 @@ struct SettingsView: View {
                                 .frame(width: 44)
                                 .foregroundStyle(Color.accentColor)
                             Wordmark().frame(height: 14)
-                            Text("145 E Ojai Ave, Ojai · next to Libbey Park")
+                            Text("145 E Ojai Ave, Ojai")
                                 .font(.footnote)
                                 .foregroundStyle(.secondary)
                                 .multilineTextAlignment(.center)

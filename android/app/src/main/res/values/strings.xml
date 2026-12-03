@@ -10,7 +10,7 @@
     <!-- Schedule -->
     <string name="schedule.title">Schedule</string>
     <string name="schedule.request">Request</string>
-    <string name="schedule.info">Info</string>
+    <string name="schedule.info">More</string>
     <string name="schedule.search">Search films and shows</string>
     <string name="filter.all">All</string>
     <string name="filter.movies">Movies</string>
@@ -33,7 +33,7 @@
     <string name="android.tomorrow">Tomorrow</string>
     <string name="android.logoDescription">Ojai Playhouse. Scrolls back to today.</string>
     <string name="android.requestDescription">Request a Movie</string>
-    <string name="android.infoDescription">Info and Settings</string>
+    <string name="android.infoDescription">More: info and settings</string>
     <string name="android.clearSearch">Clear search</string>
     <string name="android.closeSearch">Close search</string>
     <string name="android.directedBy">Directed by %1$s</string>
@@ -91,7 +91,7 @@
 
     <!-- Info -->
     <string name="info.title">Settings</string>
-    <string name="info.address">145 E Ojai Ave, Ojai · next to Libbey Park</string>
+    <string name="info.address">145 E Ojai Ave, Ojai</string>
     <string name="info.visiting">Visiting the Playhouse</string>
     <string name="info.directions">Directions</string>
     <!-- iOS offers Apple Maps here; Android hands a geo: link to whichever maps app the phone has. -->
