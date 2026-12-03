@@ -2,7 +2,7 @@
  "lastReadCount": 62,
  "lastPublish": {
   "scheduleHash": "22910b1559f667803a8d7e1a0e844c22946d20fbd8d955ee47db7bbb33ab0394",
-  "publishedAt": "2026-12-03T01:09:31.917Z"
+  "publishedAt": "2026-12-03T05:15:20.157Z"
  },
  "seen": {
   "titles": {
@@ -339,47 +339,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/digger"
       }
      ]
-    }
-   },
-   "melissa villaseñor - live!": {
-    "lastShowtime": "2026-10-04T03:00:00.000Z",
-    "title": {
-     "key": "melissa villaseñor - live!",
-     "slug": "melissa-villasenor-live",
-     "name": "Melissa Villaseñor - Live!",
-     "subtitle": null,
-     "category": "comedy",
-     "isFilm": false,
-     "year": null,
-     "director": null,
-     "runtime": null,
-     "rating": null,
-     "synopsis": "DOORS 7PM - SHOW 8PM",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsor6qmp3gcs07loa3y3sfow",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmsos2sh23oyl07n3dm82p726",
-       "title": "Melissa Villaseñor - Live!",
-       "subtitle": null,
-       "startsAt": "2026-10-04T03:00:00.000Z",
-       "category": "comedy",
-       "ticketUrl": "https://www.ticketweb.com/event/melissa-villaseor-ojai-playhouse-tickets/15029293",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$35\nDOORS 7PM - SHOW 8PM",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsor6qmp3gcs07loa3y3sfow",
-       "infoHtml": "<p> DOORS 7PM - SHOW 8PM</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "DOORS 7PM - SHOW 8PM",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "pecker": {
