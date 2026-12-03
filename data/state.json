@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "7f6bc4b1aa52258702040cccbe77aa823cfd4bfb91be9034288d4cf40343f0e9",
-  "publishedAt": "2026-12-02T23:11:17.101Z"
+  "scheduleHash": "0171406ced2f12f6d4d5591c05a3384b92092bd9e76a339740adb7bad6e60579",
+  "publishedAt": "2026-12-03T00:15:27.149Z"
  },
  "seen": {
   "titles": {
@@ -7229,6 +7229,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/e02TKrlnQpCJstEuB8Mg",
        "infoHtml": "<p>Year: 1975<br>Director: Stanley Kubrick<br>Starring: Ryan O’Neil, Marissa Berenson, Patrick Magee<br>Running Time: 3hr 5min</p><p>Rated: PG</p><p>An Irish rogue wins the heart of a rich widow and assumes her dead husband&#39;s aristocratic position in 18th-century England.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/barry-lyndon-4k-restored"
+      }
+     ]
+    }
+   },
+   "in bruges": {
+    "lastShowtime": "2026-12-24T00:15:00.000Z",
+    "title": {
+     "key": "in bruges",
+     "slug": "in-bruges",
+     "name": "In Bruges",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2008",
+     "director": "Martin McDonagh",
+     "starring": "Colin Farrell, Brenden Gleeson, Ralph Fiennes",
+     "runtime": "1hr 47min",
+     "rating": "R",
+     "synopsis": "After a job gone wrong, hitman Ray and his partner await orders from their ruthless boss in Bruges, Belgium, the last place in the world Ray wants to be.",
+     "about": [
+      {
+       "text": "After a job gone wrong, hitman Ray and his partner await orders from their ruthless boss in Bruges, Belgium, the last place in the world Ray wants to be.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv5hf2y807n4x7oc0x4h",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/in-bruges",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx6swtvsqtjr07n4bdmndfix",
+       "title": "In Bruges",
+       "subtitle": null,
+       "startsAt": "2026-12-24T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1317?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv5hf2y807n4x7oc0x4h",
+       "infoHtml": "<p>Year: 2008<br>Director: Martin McDonagh <br>Starring: Colin Farrell, Brenden Gleeson, Ralph Fiennes<br>Running Time: 1hr 47min</p><p>Rated: R</p><p>After a job gone wrong, hitman Ray and his partner await orders from their ruthless boss in Bruges, Belgium, the last place in the world Ray wants to be.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/in-bruges"
       }
      ]
     }
