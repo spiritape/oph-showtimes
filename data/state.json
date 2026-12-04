@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 65,
  "lastPublish": {
-  "scheduleHash": "04588662010c13612235aec328da0ccf7ab8c997b0acebf4f9a6ab3722c36413",
-  "publishedAt": "2026-12-04T16:52:58.072Z"
+  "scheduleHash": "8d834642b1014f20207a2be03cfe780de21928fe187fd4b9d77e11f741ffa31a",
+  "publishedAt": "2026-12-04T23:48:35.771Z"
  },
  "seen": {
   "titles": {
@@ -4635,20 +4635,28 @@
     }
    },
    "ink": {
-    "lastShowtime": "2026-11-16T00:30:00.000Z",
+    "lastShowtime": "2026-12-14T00:15:00.000Z",
     "title": {
      "key": "ink",
      "slug": "ink",
      "name": "Ink",
      "subtitle": null,
-     "category": null,
+     "category": "film",
      "isFilm": true,
      "year": "2026",
      "director": "Danny Boyle",
+     "starring": "Jack O’Connell, Guy Pearce, Claire Foy",
      "runtime": "1hr 56min",
      "rating": "R",
-     "synopsis": "In 1969, as a rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnu95u6we07mx0u4953xn",
+     "synopsis": "In 1969, as rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
+     "about": [
+      {
+       "text": "In 1969, as rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfof705nb07n1n33ibrjp",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/ink",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -4663,16 +4671,22 @@
        "price": "$15/$13.50 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnu95u6we07mx0u4953xn",
        "infoHtml": "<p>Year: 2026<br>Director: Danny Boyle<br>Starring: Jack O’Connell, Guy Pearce, Georgie Henley, Claire Foy<br>Running Time: 1hr 56min</p><p>Rated: R</p><p>In 1969, as a rising media tycoon acquires the daily newspaper &quot;The Sun,&quot; his partnership with editor Larry Lamb turns the paper into Britain&#39;s most influential tabloid.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "In 1969, as a rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
-       "highlight": false
+       "id": "cmx9d0l3g0rf007n0wwee7mdd",
+       "title": "Ink",
+       "subtitle": null,
+       "startsAt": "2026-12-14T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1331?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfof705nb07n1n33ibrjp",
+       "infoHtml": "<p>Year: 2026<br>Director: Danny Boyle<br>Starring: Jack O’Connell, Guy Pearce, Claire Foy<br>Running Time: 1hr 56min<br>Rated: R</p><p>In 1969, as rising media tycoon acquires the daily newspaper &quot;The Sun,&quot; his partnership with editor Larry Lamb turns the paper into Britain&#39;s most influential tabloid.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/ink"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "elsinore": {
@@ -6261,10 +6275,10 @@
        "subtitle": null,
        "startsAt": "2026-12-06T05:15:00.000Z",
        "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1304?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2005988190678?aff=oddtdtcreator",
        "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
+       "price": "REGISTRATION REQUIRED",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ul4lpt8rv07n4plme43ci",
        "infoHtml": "<p>Year: 1985<br>Director: Martin Scorsese<br>Starring: Griffin Dunne, Rosanna Arquette, Teri Garr, Linda Fiorentino, John Heard, Tommy Chong, Cheech Marin, Catherine O’Hara<br>Running Time: 1hr 37min</p><p>Rated: R</p><p>Ordinary word processor Paul Hackett experiences the worst night of his life after he agrees to visit Marcy, a Soho resident that he met that evening at a coffee shop.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/after-hours"
@@ -7302,6 +7316,94 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx7t5k30qv4i07ljvrjr2dzn",
        "infoHtml": "<p>Year: 1974<br>Director: Francis Ford Coppola<br>Starring: Al Pacino, Robert De Niro, Robert Duvall, Diane Keaton, John Cazale<br>Running Time: 3hr 22min</p><p>Rated: R</p><p>The compelling sequel to “The Godfather,” contrasting the life of Corleone father and son. Traces the problems of Michael Corleone (Al Pacino) in 1958 and that of a young immigrant Vito Corleone (Robert De Niro) in 1917’s Hell’s Kitchen. Michael survives many misfortunes and Vito is introduced to a life of crime.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-godfather-part-ii"
+      }
+     ]
+    }
+   },
+   "the further mis-adventures of cliff booth": {
+    "lastShowtime": "2026-12-15T03:00:00.000Z",
+    "title": {
+     "key": "the further mis-adventures of cliff booth",
+     "slug": "the-further-mis-adventures-of-cliff-booth",
+     "name": "The Further Mis-Adventures of Cliff Booth",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "David Fincher",
+     "starring": "Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II",
+     "runtime": "2hr 4min",
+     "rating": null,
+     "synopsis": "Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+     "about": [
+      {
+       "text": "Writer: Quentin Tarantino",
+       "highlight": false
+      },
+      {
+       "text": "Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfo3tzygr07n0drgemgmw",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmx9co4i209nw07n0i6suwsqz",
+       "title": "The Further Mis-Adventures of Cliff Booth",
+       "subtitle": null,
+       "startsAt": "2026-12-12T03:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1332?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfo3tzygr07n0drgemgmw",
+       "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 4min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth"
+      },
+      {
+       "id": "cmx9cqhet0k8r07n1p3pbzbrt",
+       "title": "The Further Mis-Adventures of Cliff Booth",
+       "subtitle": null,
+       "startsAt": "2026-12-13T03:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1333?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfo7w05mx07n1ma2v6njc",
+       "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 4min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth2"
+      },
+      {
+       "id": "cmx9cs5qi0o8507n1hltu5kbw",
+       "title": "The Further Mis-Adventures of Cliff Booth",
+       "subtitle": null,
+       "startsAt": "2026-12-14T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1334?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfoaazyh007n0gayjgchl",
+       "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 4min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth3"
+      },
+      {
+       "id": "cmx9cuasm0jmz07n0rty0gdj5",
+       "title": "The Further Mis-Adventures of Cliff Booth",
+       "subtitle": null,
+       "startsAt": "2026-12-15T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1335?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfoc205n407n1oj6gul1i",
+       "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 4min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth4"
       }
      ]
     }
