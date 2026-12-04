@@ -1,8 +1,8 @@
 {
  "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "626f7affb1b127778b732aec808380b8fba1f3f1592275d587305e3a9cb9fdc5",
-  "publishedAt": "2026-12-03T21:09:18.527Z"
+  "scheduleHash": "04588662010c13612235aec328da0ccf7ab8c997b0acebf4f9a6ab3722c36413",
+  "publishedAt": "2026-12-04T00:42:20.353Z"
  },
  "seen": {
   "titles": {
@@ -258,19 +258,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/digger",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmu78pwpi4ud707lqahdf5i71",
-       "title": "Digger",
-       "subtitle": null,
-       "startsAt": "2026-10-04T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1133?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu787gcw45b807mztsfd8mug",
-       "infoHtml": "<p>Year: 2026<br>Director: Alejandro G. Iñárritu<br>Starring: Tom Cruise, Riz Ahmed, John Goodman, Sandra Huller<br>Running Time: 2hr 8min</p><p>The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything.</p>"
-      },
       {
        "id": "cmu78r9tr5knn07mztybvpx22",
        "title": "Digger",
@@ -4987,7 +4974,7 @@
     }
    },
    "behemoth!": {
-    "lastShowtime": "2026-12-04T00:30:00.000Z",
+    "lastShowtime": "2026-12-09T03:00:00.000Z",
     "title": {
      "key": "behemoth!",
      "slug": "behemoth",
@@ -5008,7 +4995,7 @@
       }
      ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth2",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -5037,6 +5024,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
        "infoHtml": "<p>Year: 2026<br>Director: Tony Gilroy<br>Starring: Pedro Pascal, Olivia Wilde, Eva Victor<br>Running Time: 2hr 4min</p><p>A gifted cellist returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, swells into an adventure that will change him forever.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth"
+      },
+      {
+       "id": "cmx88xv95v75x07n47rsde3xm",
+       "title": "Behemoth!",
+       "subtitle": null,
+       "startsAt": "2026-12-09T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1330?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
+       "infoHtml": "<p>Year: 2026<br>Director: Tony Gilroy<br>Starring: Pedro Pascal, Olivia Wilde, Eva Victor<br>Running Time: 2hr 4min</p><p>A gifted cellist returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, swells into an adventure that will change him forever.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth2"
       }
      ]
     }
