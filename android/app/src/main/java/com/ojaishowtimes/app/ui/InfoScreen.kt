@@ -139,7 +139,6 @@ private fun SettingsContent(settings: Settings, onVisiting: () -> Unit) {
                 }
             },
             { LinkRow(Icons.Outlined.Email, stringResource(R.string.android_email)) { Links.open(context, PlayhouseInfo.EMAIL_URL) } },
-            { DirectionsRow() },
         ))
 
         // Appearance: Dark (the default), Light, or the phone's own setting.
@@ -313,7 +312,7 @@ private fun settingsScale(): Float = androidx.compose.ui.platform.LocalDensity.c
 private fun VisitingContent() {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(top = 12.dp)) {
         VisitSection(R.string.android_visitBoxOffice, Icons.Outlined.ConfirmationNumber, R.string.visit_boxOffice1, R.string.visit_boxOffice2)
-        VisitSection(R.string.android_visitAbout, Icons.Outlined.AccountBalance, R.string.visit_about)
+        VisitSection(R.string.android_visitAbout, Icons.Outlined.AccountBalance, R.string.visit_about, extra = { DirectionsRow() })
         VisitSection(R.string.android_visitParking, Icons.Outlined.DirectionsCar, R.string.visit_parking1, R.string.visit_parking2)
         VisitSection(R.string.android_visitFood, Icons.Outlined.LocalCafe, R.string.visit_food)
         VisitSection(R.string.android_visitAccess, Icons.AutoMirrored.Outlined.Accessible, R.string.visit_access)
@@ -330,7 +329,7 @@ private fun VisitingContent() {
 }
 
 @Composable
-private fun VisitSection(@StringRes title: Int, icon: ImageVector, vararg lines: Int) {
+private fun VisitSection(@StringRes title: Int, icon: ImageVector, vararg lines: Int, extra: (@Composable () -> Unit)? = null) {
     val colors = AppTheme.colors
     GroupedSection(
         header = {
@@ -340,6 +339,6 @@ private fun VisitSection(@StringRes title: Int, icon: ImageVector, vararg lines:
                 Text(stringResource(title).uppercase(), style = AppType.footnote, fontWeight = FontWeight.Medium, color = colors.secondaryLabel)
             }
         },
-        rows = lines.map { line -> { GroupedRow { Text(stringResource(line), style = AppType.body, color = colors.label) } } },
+        rows = lines.map { line -> @Composable { GroupedRow { Text(stringResource(line), style = AppType.body, color = colors.label) } } } + listOfNotNull(extra),
     )
 }

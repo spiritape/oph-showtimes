@@ -39,16 +39,6 @@ struct SettingsView: View {
                         Link(destination: PlayhouseInfo.emailURL) {
                             Label(PlayhouseInfo.email, systemImage: "envelope")
                         }
-                        Menu {
-                            Link(destination: PlayhouseInfo.directionsURL) {
-                                Label("Apple Maps", systemImage: "map")
-                            }
-                            Link(destination: PlayhouseInfo.googleDirectionsURL) {
-                                Label("Google Maps", systemImage: "globe")
-                            }
-                        } label: {
-                            Label("Directions", systemImage: "map")
-                        }
                     }
 
                     Section {

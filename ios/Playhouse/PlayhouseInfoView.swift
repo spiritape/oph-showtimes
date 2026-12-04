@@ -11,6 +11,16 @@ struct PlayhouseInfoView: View {
                 }
                 section("About the Playhouse", systemImage: "building.columns") {
                     Text("Opened in 1914, the Ojai Playhouse is a historic 200-seat, single-screen movie theater at 145 E. Ojai Ave, next to Libbey Park. It screens digital and 35mm films, and curates music, comedy, variety and more.")
+                    Menu {
+                        Link(destination: PlayhouseInfo.directionsURL) {
+                            Label("Apple Maps", systemImage: "map")
+                        }
+                        Link(destination: PlayhouseInfo.googleDirectionsURL) {
+                            Label("Google Maps", systemImage: "globe")
+                        }
+                    } label: {
+                        Label("Directions", systemImage: "map")
+                    }
                 }
                 section("Parking", systemImage: "car") {
                     Text("On Ojai city streets, north and south of E. Ojai Avenue.")
