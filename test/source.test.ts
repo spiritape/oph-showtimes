@@ -34,6 +34,29 @@ describe("readSource", () => {
     expect(comedy).toMatchObject({ category: "comedy", price: "$35" });
   });
 
+  /** A Source page with one Showtime whose subtitle is `subtitle`, serialized as Nuxt does (devalue). */
+  function pageWithSubtitle(subtitle: unknown) {
+    const table: unknown[] = [{ data: 1 }, { home: 2 }, { events: 3 }, [4]];
+    table.push({ __typename: 5, id: 6, title: 7, eventDate: 8, subtitle: 9 }, "Event", "e1", "Behemoth!", "2026-12-05T00:30:00Z");
+    if (subtitle && typeof subtitle === "object") table.push({ __typename: 10, html: 11 }, "RichText", (subtitle as { html: string }).html);
+    else table.push(subtitle);
+    return `<script type="application/json" id="__NUXT_DATA__">${JSON.stringify(table)}</script>`;
+  }
+
+  it("reads a subtitle written as plain text or as rich text", () => {
+    expect(readSource(pageWithSubtitle("  With a live score  "))[0]!.subtitle).toBe("With a live score");
+    expect(readSource(pageWithSubtitle({ html: "<p>With a live score &amp; Q&amp;A</p>" }))[0]!.subtitle).toBe("With a live score & Q&A");
+    expect(readSource(pageWithSubtitle(null))[0]!.subtitle).toBeNull();
+  });
+
+  it("leaves out a subtitle that's really a film's write-up, rather than failing", () => {
+    const writeUp = {
+      html: "<p>Year: 2026<br>Director: Tony Gilroy<br>Running Time: 2hr 4min</p><p>A gifted cellist returns home.</p>",
+    };
+    expect(readSource(pageWithSubtitle(writeUp))[0]!.subtitle).toBeNull();
+    expect(readSource(pageWithSubtitle({ html: `<p>${"A very long line. ".repeat(10)}</p>` }))[0]!.subtitle).toBeNull();
+  });
+
   it("throws when the page has no schedule data", () => {
     expect(() => readSource("<html><body>Maintenance</body></html>")).toThrow(/schedule data/);
   });

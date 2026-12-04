@@ -69,7 +69,7 @@ function toShowtime(e: SourceRecord): Showtime {
   return {
     id: String(e.id),
     title: e.title.trim(),
-    subtitle: e.subtitle?.trim() || null,
+    subtitle: subtitleText(e.subtitle),
     startsAt: startsAt.toISOString(),
     category: e.eventCategory?.slug ?? null,
     ticketUrl: e.buyTicketsLink || null,
@@ -81,4 +81,17 @@ function toShowtime(e: SourceRecord): Showtime {
     infoHtml: [e.eventInformation?.html, e.performerInformation?.html].filter(Boolean).join("") || null,
     sourceUrl: typeof e.slug === "string" && e.slug ? new URL(`event/${encodeURIComponent(e.slug)}`, SOURCE_URL).href : null,
   };
+}
+
+/** The longest subtitle shown: it's one line under the title. */
+const SUBTITLE_MAX = 120;
+
+/**
+ * A Showtime's subtitle: plain text, or (since December 2026) the CMS's rich text. It's one short
+ * line under the title, so anything longer is left out: the Source's editors have put a film's
+ * whole write-up here (year, director, cast and synopsis), which the apps show from elsewhere.
+ */
+function subtitleText(value: unknown): string | null {
+  const text = typeof value === "string" ? value.trim() : htmlToText((value as { html?: unknown })?.html as string | undefined);
+  return text && !text.includes("\n") && text.length <= SUBTITLE_MAX ? text : null;
 }
