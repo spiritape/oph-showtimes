@@ -2,7 +2,7 @@
  "lastReadCount": 61,
  "lastPublish": {
   "scheduleHash": "efa8a1883881f41e240c78ec2a1e88072cdaa75768029ced4ef448ed6a4adb9f",
-  "publishedAt": "2026-12-05T23:07:35.806Z"
+  "publishedAt": "2026-12-06T07:16:02.448Z"
  },
  "seen": {
   "titles": {
@@ -300,88 +300,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/digger"
       }
      ]
-    }
-   },
-   "pecker": {
-    "lastShowtime": "2026-10-07T01:00:00.000Z",
-    "title": {
-     "key": "pecker",
-     "slug": "pecker",
-     "name": "Pecker",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1998",
-     "director": "John Waters",
-     "runtime": "1hr 27min",
-     "rating": "R",
-     "synopsis": "A talented young photographer, who enjoys snapping photos of his satirical, perverted Baltimore neighborhood and his wacky family, gets dragged into a world of pretentious artists from New York City and finds newfound fame.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsuls1xdp61207lo1rnr67rd",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmsum5xg3p9c207lox6vwfy28",
-       "title": "Pecker",
-       "subtitle": null,
-       "startsAt": "2026-10-07T01:00:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/1998106548474?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsuls1xdp61207lo1rnr67rd",
-       "infoHtml": "<p>Year: 1998<br>Director: John Waters<br>Starring: Edward Furlong, Christina Ricci, Bess Armstrong, Martha Plimpton<br>Running Time: 1hr 27min</p><p>Rated: R</p><p>A talented young photographer, who enjoys snapping photos of his satirical, perverted Baltimore neighborhood and his wacky family, gets dragged into a world of pretentious artists from New York City and finds newfound fame.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p><p><br></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "A talented young photographer, who enjoys snapping photos of his satirical, perverted Baltimore neighborhood and his wacky family, gets dragged into a world of pretentious artists from New York City and finds newfound fame.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "serial mom": {
-    "lastShowtime": "2026-10-07T02:30:00.000Z",
-    "title": {
-     "key": "serial mom",
-     "slug": "serial-mom",
-     "name": "Serial Mom",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1994",
-     "director": "John Waters",
-     "runtime": "1hr 35min",
-     "rating": "R",
-     "synopsis": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsuls20qp0p307mxyuvxnran",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmsum2s8vp8pc07lo3edk1m0z",
-       "title": "Serial Mom",
-       "subtitle": null,
-       "startsAt": "2026-10-07T02:30:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/1998106591603?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsuls20qp0p307mxyuvxnran",
-       "infoHtml": "<p>Year: 1994<br>Director: John Waters<br>Starring: Kathleen Turner, Sam Waterston, Ricki Lake, Matthew Lillard<br>Running Time: 1hr 35min</p><p>Rated: R</p><p>She&#39;s the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who&#39;ll literally kill to keep her children happy.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "john waters - let's take over the world": {
