@@ -1,8 +1,8 @@
 {
- "lastReadCount": 56,
+ "lastReadCount": 57,
  "lastPublish": {
-  "scheduleHash": "a57c3c0093ac1cc3da9b235c5f67bdf5b068d5f3f44287d28c6d6c6fac534848",
-  "publishedAt": "2026-12-07T07:50:10.991Z"
+  "scheduleHash": "758b2b4dc37ec78d75c9b47fbbfc597984a65e2e1104f4e69f73e8c38dc49543",
+  "publishedAt": "2026-12-07T21:44:15.114Z"
  },
  "seen": {
   "titles": {
@@ -2855,7 +2855,7 @@
     }
    },
    "wild horse nine": {
-    "lastShowtime": "2026-12-05T22:15:00.000Z",
+    "lastShowtime": "2026-12-10T00:30:00.000Z",
     "title": {
      "key": "wild horse nine",
      "slug": "wild-horse-nine",
@@ -2999,6 +2999,20 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtlukx34iz8q07n3ftan7gia",
        "infoHtml": "<p>Year: 2026<br>Director: Martin McDonagh<br>Starring: John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailin Salas, Tom Waits, Parker Posey<br>Running Time: 1hr 58min</p><p>Rated: R</p><p>Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their bureau chief, MJ (Steve Buscemi). Amongst the Island&#39;s iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris&#39;s newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/wild-horse-nine"
+      },
+      {
+       "id": "cmxdqcszlhbkh07lopu9kjirl",
+       "title": "Wild Horse Nine",
+       "subtitle": null,
+       "startsAt": "2026-12-10T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1336?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtlukx34iz8q07n3ftan7gia",
+       "infoHtml": "<p>Year: 2026<br>Director: Martin McDonagh<br>Starring: John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailin Salas, Tom Waits, Parker Posey<br>Running Time: 1hr 58min<br>Rated: R</p><p>Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their bureau chief, MJ (Steve Buscemi). Amongst the Island&#39;s iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris&#39;s newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/wild-horse-nine"
       }
      ]
@@ -3806,7 +3820,7 @@
     }
    },
    "i play rocky": {
-    "lastShowtime": "2026-12-06T22:00:00.000Z",
+    "lastShowtime": "2026-12-11T21:45:00.000Z",
     "title": {
      "key": "i play rocky",
      "slug": "i-play-rocky",
@@ -3826,8 +3840,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfmaaxc6l07ll3ia0cvt3",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky3",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfnfkxrmn07lprb56oyjj",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -3940,6 +3954,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfmaaxc6l07ll3ia0cvt3",
        "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min</p><p>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky3"
+      },
+      {
+       "id": "cmxdqkh72hse707n4rouwmv9t",
+       "title": "I Play Rocky",
+       "subtitle": null,
+       "startsAt": "2026-12-11T21:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1338?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjzfnfkxrmn07lprb56oyjj",
+       "infoHtml": "<p>Year: 2026<br>Director: Peter Farrelly<br>Starring: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne<br>Running Time: 2hr 8min<br>Rated: PG-13</p><p>Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/i-play-rocky"
       }
      ]
     }
@@ -4165,7 +4193,7 @@
     }
    },
    "ray gunn": {
-    "lastShowtime": "2026-12-05T20:00:00.000Z",
+    "lastShowtime": "2026-12-12T20:00:00.000Z",
     "title": {
      "key": "ray gunn",
      "slug": "ray-gunn",
@@ -4185,7 +4213,7 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpgdrp81r3h07n3gppdy7zb",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxdr50gijnvk07lom3y95nv1",
      "sourceUrl": "https://www.ojaiplayhouse.com/event/ray-gunn",
      "livestreamUrl": null,
      "showtimes": [
@@ -4214,6 +4242,20 @@
        "price": "$13.50",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpgdrp81r3h07n3gppdy7zb",
        "infoHtml": "<p>Year: 2026<br>Director: Brad Bird<br>Starring: Sam Rockwell, Scarlett Johansson, Tom Waits<br>Running Time: 1hr 59min</p><p>Rated: PG</p><p>In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/ray-gunn"
+      },
+      {
+       "id": "cmxdqzg49iy7w07n4w2njikjl",
+       "title": "Ray Gunn",
+       "subtitle": null,
+       "startsAt": "2026-12-12T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1339?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxdr50gijnvk07lom3y95nv1",
+       "infoHtml": "<p>Year: 2026<br>Director: Brad Bird<br>Starring: Sam Rockwell, Scarlett Johansson, Tom Waits<br>Running Time: 1hr 59min<br>Rated: PG</p><p>In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/ray-gunn"
       }
      ]
@@ -4302,7 +4344,7 @@
     }
    },
    "club kid": {
-    "lastShowtime": "2026-12-07T00:15:00.000Z",
+    "lastShowtime": "2026-12-11T00:30:00.000Z",
     "title": {
      "key": "club kid",
      "slug": "club-kid",
@@ -4314,20 +4356,16 @@
      "director": "Jordan Firstman",
      "starring": "Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste",
      "runtime": "2hr 2min",
-     "rating": null,
+     "rating": "R",
      "synopsis": "In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
      "about": [
-      {
-       "text": "Rated R",
-       "highlight": false
-      },
       {
        "text": "In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjy02kzw6ri07llvo7a90gc",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid2",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwtts8hq90vo07n1olyifg1l",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -4412,6 +4450,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjy02kzw6ri07llvo7a90gc",
        "infoHtml": "<p>Year: 2026<br>Director: Jordan Firstman<br>Starring: Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste<br>Running Time: 2hr 2min</p><p>Rated R</p><p>In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid2"
+      },
+      {
+       "id": "cmxdqgi9jhn5w07lomxp8sucq",
+       "title": "Club Kid",
+       "subtitle": null,
+       "startsAt": "2026-12-11T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1337?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwtts8hq90vo07n1olyifg1l",
+       "infoHtml": "<p>Year: 2026<br>Director: Jordan Firstman<br>Starring: Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste<br>Running Time: 2hr 2min<br>Rated: R</p><p>In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid"
       }
      ]
     }
@@ -4595,7 +4647,7 @@
     }
    },
    "elsinore": {
-    "lastShowtime": "2026-12-07T02:45:00.000Z",
+    "lastShowtime": "2026-12-12T00:15:00.000Z",
     "title": {
      "key": "elsinore",
      "slug": "elsinore",
@@ -4605,7 +4657,7 @@
      "isFilm": true,
      "year": "2026",
      "director": "Simon Stone",
-     "starring": "Andrew Scott, Olivia Coleman, Billie Piper",
+     "starring": "Andrew Scott, Olivia Colman, Billie Piper",
      "runtime": "1hr 51min",
      "rating": "R",
      "synopsis": "A powerful, deeply moving and inspiring story of the actor Ian Charleson who faced incredible odds while preparing to give the performance of his life in Hamlet at the National Theatre in London.",
@@ -4615,8 +4667,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpdahozqlp807n3h7n7qbce",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/elsinore3",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxdr50dfjjd807n4aichluxn",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/elsinore",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -4673,6 +4725,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwpdahozqlp807n3h7n7qbce",
        "infoHtml": "<p>Year: 2026<br>Director: Simon Stone<br>Starring: Andrew Scott, Olivia Coleman, Billie Piper<br>Running Time: 1hr 51min</p><p>Rated: R</p><p>A powerful, deeply moving and inspiring story of the actor Ian Charleson who faced incredible odds while preparing to give the performance of his life in Hamlet at the National Theatre in London.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/elsinore3"
+      },
+      {
+       "id": "cmxdqv9neiuy007lopx2mri9d",
+       "title": "Elsinore",
+       "subtitle": null,
+       "startsAt": "2026-12-12T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1340?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxdr50dfjjd807n4aichluxn",
+       "infoHtml": "<p>Year: 2026<br>Director: Simon Stone<br>Starring: Andrew Scott, Olivia Colman, Billie Piper<br>Running Time: 1hr 51min<br>Rated: R</p><p>A powerful, deeply moving and inspiring story of the actor Ian Charleson who faced incredible odds while preparing to give the performance of his life in Hamlet at the National Theatre in London.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/elsinore"
       }
      ]
     }
