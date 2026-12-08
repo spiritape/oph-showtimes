@@ -34,7 +34,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Cancel
-import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.WifiOff
 import androidx.compose.material3.CircularProgressIndicator
@@ -192,7 +192,7 @@ private fun Header(onLogo: () -> Unit, onRequest: () -> Unit, onInfo: () -> Unit
         )
         BarChip(
             text = stringResource(R.string.schedule_info),
-            icon = { Icon(Icons.Outlined.Info, null, tint = colors.label, modifier = Modifier.size(16.dp.scaled())) },
+            icon = { Icon(Icons.Outlined.Add, null, tint = colors.label, modifier = Modifier.size(16.dp.scaled())) },
             contentDescription = stringResource(R.string.android_infoDescription),
             onClick = onInfo,
             modifier = Modifier.align(Alignment.CenterEnd),

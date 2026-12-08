@@ -51,7 +51,7 @@ struct ScheduleView: View {
                         Button { showsSettings = true } label: {
                             // Not a Label: the bar would show only its icon.
                             HStack(spacing: 5) {
-                                Image(systemName: "info.circle")
+                                Image(systemName: "plus")
                                 Text("More")
                             }
                             .padding(.horizontal, 13)
