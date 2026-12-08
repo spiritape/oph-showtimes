@@ -69,9 +69,9 @@ fun BarChip(
             .clickable(onClickLabel = contentDescription, role = Role.Button, onClick = onClick)
             .background(colors.fill2, CircleShape)
             .heightIn(min = 28.dp.scaled())
-            .padding(horizontal = 13.dp),
+            .padding(horizontal = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(5.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         icon()
         Text(text, style = AppType.footnote, fontWeight = FontWeight.SemiBold, color = colors.label, maxLines = 1)
@@ -83,7 +83,8 @@ fun BarChip(
 fun FilterChips(selection: ScheduleFilter, onSelect: (ScheduleFilter) -> Unit, modifier: Modifier = Modifier) {
     val colors = AppTheme.colors
     val haptics = LocalHapticFeedback.current
-    Box(modifier.fillMaxWidth().background(colors.background).padding(vertical = 2.dp)) {
+    // Clear of the logo above and the first day below; the chips' own tap margins add the rest.
+    Box(modifier.fillMaxWidth().background(colors.background).padding(top = 8.dp, bottom = 6.dp)) {
         Row(
             Modifier
                 .align(Alignment.Center)
@@ -100,9 +101,9 @@ fun FilterChips(selection: ScheduleFilter, onSelect: (ScheduleFilter) -> Unit, m
                             onSelect(filter)
                         }
                         // A tap a little outside the chip still counts.
-                        .padding(horizontal = 3.dp, vertical = 4.dp)
+                        .padding(horizontal = 5.dp, vertical = 4.dp)
                         .background(fill, CircleShape)
-                        .padding(horizontal = 13.dp, vertical = 7.dp),
+                        .padding(horizontal = 16.dp, vertical = 7.dp),
                 ) {
                     Text(
                         stringResource(filter.label),

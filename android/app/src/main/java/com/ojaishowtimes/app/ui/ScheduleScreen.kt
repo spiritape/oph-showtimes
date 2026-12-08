@@ -34,7 +34,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Cancel
-import androidx.compose.material.icons.outlined.Add
+import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.WifiOff
 import androidx.compose.material3.CircularProgressIndicator
@@ -159,7 +159,7 @@ fun ScheduleScreen(
     }
 }
 
-/** The Playhouse's stacked logo in the middle, as tall as the bar allows, with Request and Info drawn like the filter chips. */
+/** The Playhouse's stacked logo in the middle, nearly as tall as the bar, with Request and Info drawn like the filter chips. */
 @Composable
 private fun Header(onLogo: () -> Unit, onRequest: () -> Unit, onInfo: () -> Unit) {
     val colors = AppTheme.colors
@@ -186,13 +186,13 @@ private fun Header(onLogo: () -> Unit, onRequest: () -> Unit, onInfo: () -> Unit
             contentScale = ContentScale.Fit,
             modifier = Modifier
                 .align(Alignment.Center)
-                .height(44.dp)
+                .height(50.dp)
                 .clickable(role = Role.Button, onClick = onLogo)
                 .semantics { contentDescription = logoDescription },
         )
         BarChip(
             text = stringResource(R.string.schedule_info),
-            icon = { Icon(Icons.Outlined.Add, null, tint = colors.label, modifier = Modifier.size(16.dp.scaled())) },
+            icon = { Icon(Icons.Outlined.Settings, null, tint = colors.label, modifier = Modifier.size(16.dp.scaled())) },
             contentDescription = stringResource(R.string.android_infoDescription),
             onClick = onInfo,
             modifier = Modifier.align(Alignment.CenterEnd),

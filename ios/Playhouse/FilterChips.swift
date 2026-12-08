@@ -15,8 +15,8 @@ struct FilterChips: View {
                 chips.padding(.horizontal, 24)
             }
         }
-        // The chips' own tap margins add the rest of the space above and below.
-        .padding(.vertical, 2)
+        // Clear of the logo above and the first day below; the chips' own tap margins add the rest.
+        .padding(.top, 8).padding(.bottom, 6)
         .background(Color.appBackground)
         .sensoryFeedback(.selection, trigger: selection)
     }
@@ -31,7 +31,7 @@ struct FilterChips: View {
                     Text(filter.label)
                         .font(.footnote.weight(.semibold))
                         // As tall as the Tickets pills on the rows.
-                        .padding(.horizontal, 13)
+                        .padding(.horizontal, 16)
                         .padding(.vertical, 7)
                         .foregroundStyle(selected ? Color.white : Color.primary)
                         .background {
@@ -42,7 +42,7 @@ struct FilterChips: View {
                             }
                         }
                         // A tap a little outside the chip still counts.
-                        .padding(.horizontal, 3)
+                        .padding(.horizontal, 5)
                         .padding(.vertical, 4)
                         .contentShape(.rect)
                 }

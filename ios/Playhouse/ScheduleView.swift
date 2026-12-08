@@ -20,13 +20,13 @@ struct ScheduleView: View {
                 .navigationDestination(for: Title.self) { TitleView(title: $0) }
                 .toolbar {
                     ToolbarItem(placement: .principal) {
-                        // The Playhouse's stacked logo, trimmed to its edges and as tall as the bar allows.
+                        // The Playhouse's stacked logo, trimmed to its edges and a little taller than the bar.
                         Button { backToToday += 1 } label: {
                             Image("Logo")
                                 .resizable()
                                 .scaledToFit()
                                 .foregroundStyle(Color.accentColor)
-                                .frame(height: 44)
+                                .frame(height: 50)
                         }
                         .buttonStyle(.plain)
                         .accessibilityLabel("Ojai Playhouse")
@@ -36,11 +36,11 @@ struct ScheduleView: View {
                     ToolbarItem(placement: .topBarLeading) {
                         Button { showsRequests = true } label: {
                             // Not a Label: the bar would show only its icon.
-                            HStack(spacing: 5) {
+                            HStack(spacing: 6) {
                                 Image(systemName: "popcorn")
                                 Text("Request")
                             }
-                            .padding(.horizontal, 13)
+                            .padding(.horizontal, 16)
                                 .chip()
                         }
                         .buttonStyle(.plain)
@@ -50,11 +50,11 @@ struct ScheduleView: View {
                     ToolbarItem(placement: .topBarTrailing) {
                         Button { showsSettings = true } label: {
                             // Not a Label: the bar would show only its icon.
-                            HStack(spacing: 5) {
-                                Image(systemName: "plus")
+                            HStack(spacing: 6) {
+                                Image(systemName: "gearshape")
                                 Text("More")
                             }
-                            .padding(.horizontal, 13)
+                            .padding(.horizontal, 16)
                             .chip()
                         }
                         .buttonStyle(.plain)
