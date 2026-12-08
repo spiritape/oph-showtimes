@@ -1,8 +1,8 @@
 {
- "lastReadCount": 57,
+ "lastReadCount": 60,
  "lastPublish": {
-  "scheduleHash": "758b2b4dc37ec78d75c9b47fbbfc597984a65e2e1104f4e69f73e8c38dc49543",
-  "publishedAt": "2026-12-08T07:34:05.042Z"
+  "scheduleHash": "b570df3d90e9efad928f5779070e937e6f0ab985a850dbfd764d86e2d70b1f6c",
+  "publishedAt": "2026-12-08T20:15:56.643Z"
  },
  "seen": {
   "titles": {
@@ -2231,7 +2231,7 @@
     }
    },
    "fjord": {
-    "lastShowtime": "2026-11-04T00:00:00.000Z",
+    "lastShowtime": "2026-12-16T00:30:00.000Z",
     "title": {
      "key": "fjord",
      "slug": "fjord",
@@ -2241,10 +2241,30 @@
      "isFilm": true,
      "year": "2026",
      "director": "Cristian Mungiu",
+     "starring": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
      "runtime": "2hr 26min",
      "rating": null,
      "synopsis": "From two⁠ time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close⁠ knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice.",
+     "about": [
+      {
+       "text": "Winner",
+       "highlight": true
+      },
+      {
+       "text": "Palme d’Or",
+       "highlight": true
+      },
+      {
+       "text": "Cannes Film Festival 2026",
+       "highlight": true
+      },
+      {
+       "text": "From two⁠ time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close⁠ knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice.",
+       "highlight": false
+      }
+     ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmut0zyi4dcll07lhixf7hr9n",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/fjord",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -2298,16 +2318,22 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmut0zyi4dcll07lhixf7hr9n",
        "infoHtml": "<p>Year: 2026<br>Director: Cristian Mungiu<br>Starring: Sebastian Stan, Renate Reinsve, Lisa Carlehed<br>Running Time: 2hr 26min </p><p><strong>Winner</strong></p><p><strong>Palme d’Or </strong></p><p><strong>Cannes Film Festival 2026</strong></p><p>From two⁠ time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close⁠ knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "From two⁠ time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close⁠ knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice.",
-       "highlight": false
+       "id": "cmxf0wb8nr5wx07lihi21y8s9",
+       "title": "Fjord",
+       "subtitle": null,
+       "startsAt": "2026-12-16T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1342?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmut0zyi4dcll07lhixf7hr9n",
+       "infoHtml": "<p>Year: 2026<br>Director: Cristian Mungiu<br>Starring: Sebastian Stan, Renate Reinsve, Lisa Carlehed<br>Running Time: 2hr 26min</p><p><strong>Winner</strong></p><p><strong>Palme d’Or </strong></p><p><strong>Cannes Film Festival 2026</strong></p><p>From two⁠ time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close⁠ knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/fjord"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "sense and sensibility": {
@@ -4014,7 +4040,7 @@
     }
    },
    "paper tiger": {
-    "lastShowtime": "2026-12-10T00:30:00.000Z",
+    "lastShowtime": "2026-12-15T00:30:00.000Z",
     "title": {
      "key": "paper tiger",
      "slug": "paper-tiger",
@@ -4097,14 +4123,14 @@
        "id": "cmx4zvt9uqi7s06lqzkdgmluu",
        "title": "Paper Tiger",
        "subtitle": null,
-       "startsAt": "2026-12-10T00:30:00.000Z",
+       "startsAt": "2026-12-15T00:30:00.000Z",
        "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1306?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1341?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwjyw394wuuw07llre5e1qxo",
-       "infoHtml": "<p>Year: 2026<br>Director: James Gray<br>Starring: Adam Driver, Scarlett Johansson, Miles Teller<br>Running Time: 1hr 55min </p><p>Rated: R</p><p>Two brothers pursuing the American Dream in 1980s New York City get entangled in a dangerous Russian mafia scheme that terrorizes their family and tests the limits of their bond before betrayal becomes inevitable.</p><p> </p>",
+       "infoHtml": "<p>Year: 2026<br>Director: James Gray<br>Starring: Adam Driver, Scarlett Johansson, Miles Teller<br>Running Time: 1hr 55min<br>Rated: R</p><p>Two brothers pursuing the American Dream in 1980s New York City get entangled in a dangerous Russian mafia scheme that terrorizes their family and tests the limits of their bond before betrayal becomes inevitable.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/paper-tiger2"
       }
      ]
@@ -5981,7 +6007,7 @@
        "id": "cmwzba6zdvu8707myws1tm80e",
        "title": "Avengers: Doomsday",
        "subtitle": null,
-       "startsAt": "2026-12-20T02:45:00.000Z",
+       "startsAt": "2026-12-20T02:30:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1291?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
@@ -7334,6 +7360,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfoc205n407n1oj6gul1i",
        "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 4min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth4"
+      }
+     ]
+    }
+   },
+   "mulholland drive": {
+    "lastShowtime": "2026-12-20T05:30:00.000Z",
+    "title": {
+     "key": "mulholland drive",
+     "slug": "mulholland-drive",
+     "name": "Mulholland Drive",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2001",
+     "director": "David Lynch",
+     "starring": "Naomi Watts, Laura Harring, Justin Theroux",
+     "runtime": "2hr 27min",
+     "rating": "R",
+     "synopsis": "After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.",
+     "about": [
+      {
+       "text": "After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxf2ir09v66w07lnknkxamui",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/mulholland-drive",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxf2qqt5vt5n07lizuziqqyu",
+       "title": "Mulholland Drive",
+       "subtitle": null,
+       "startsAt": "2026-12-20T05:30:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2006146459063?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxf2ir09v66w07lnknkxamui",
+       "infoHtml": "<p>Year: 2001<br>Director: David Lynch<br>Starring: Naomi Watts, Laura Harring, Justin Theroux<br>Running Time: 2hr 27min<br>Rated: R</p><p>After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/mulholland-drive"
       }
      ]
     }
