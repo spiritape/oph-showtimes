@@ -1,8 +1,8 @@
 {
- "lastReadCount": 69,
+ "lastReadCount": 72,
  "lastPublish": {
-  "scheduleHash": "9bf2be71ae55a833572479a0541cce8b63fc76801f4097220b4e4b71bfa997df",
-  "publishedAt": "2026-12-09T05:32:53.183Z"
+  "scheduleHash": "37a6bc6b94bbd58e1920c63c70e6ec8e772e27c6086fcbed1ef74f5bf899b5e8",
+  "publishedAt": "2026-12-09T20:37:24.799Z"
  },
  "seen": {
   "titles": {
@@ -443,47 +443,6 @@
      "about": [
       {
        "text": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "avatar aang: the last airbender": {
-    "lastShowtime": "2026-10-10T20:00:00.000Z",
-    "title": {
-     "key": "avatar aang: the last airbender",
-     "slug": "avatar-aang-the-last-airbender",
-     "name": "Avatar Aang: The Last Airbender",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Lauren Montgomery, Steve Ahn, William Mata",
-     "runtime": "1hr 39min",
-     "rating": "PG",
-     "synopsis": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu4nr1ul11ih07lqemdslepx",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmu4o84t616zu07lvc27v9opn",
-       "title": "Avatar Aang: The Last Airbender",
-       "subtitle": null,
-       "startsAt": "2026-10-10T20:00:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2001268870063?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu4nr1ul11ih07lqemdslepx",
-       "infoHtml": "<p>Year: 2026<br>Director: Lauren Montgomery, Steve Ahn, William Mata<br>Starring: Eric Nam, Dave Bautista, Jessica Matten<br>Running Time: 1hr 39min</p><p>Rated: PG</p><p><strong>Post screening Q&amp;A with director Lauren Montgomery</strong></p><p>Avatar Aang, the world&#39;s last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands.",
        "highlight": false
       }
      ],
@@ -3464,7 +3423,7 @@
     }
    },
    "the debut": {
-    "lastShowtime": "2026-11-10T03:15:00.000Z",
+    "lastShowtime": "2026-12-28T03:15:00.000Z",
     "title": {
      "key": "the debut",
      "slug": "the-debut",
@@ -3474,10 +3433,18 @@
      "isFilm": true,
      "year": "2026",
      "director": "Jesse Eisenberg",
+     "starring": "Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters",
      "runtime": "1hr 45min",
      "rating": "R",
      "synopsis": "When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnuu6u6xm07mx0im09psu",
+     "about": [
+      {
+       "text": "When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzt6498u08n293h6lsrj",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -3492,16 +3459,36 @@
        "price": "$15/$13.50 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnuu6u6xm07mx0im09psu",
        "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min</p><p>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.",
-       "highlight": false
+       "id": "cmxgd53oq4gm907n01iy2stn4",
+       "title": "The Debut",
+       "subtitle": null,
+       "startsAt": "2026-12-27T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1356?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzt6498u08n293h6lsrj",
+       "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut"
+      },
+      {
+       "id": "cmxgdbnjh4rr707n09t1dwuyx",
+       "title": "The Debut",
+       "subtitle": null,
+       "startsAt": "2026-12-28T03:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1357?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzvg499408n2w0fgkp3h",
+       "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut2"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "everytime": {
@@ -7840,6 +7827,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtj48liabqjz07mwsqjmxaey",
        "infoHtml": "<p>Year: 1958<br>Director: Alfred Hitchcock <br>Starring: James Stewart, Kim Novak<br>Running Time: 2hr 8min<br></p><p>A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.</p><p> $13.50/$12 (senior 60+)</p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/vertigo"
+      }
+     ]
+    }
+   },
+   "jane elliot against the world": {
+    "lastShowtime": "2027-01-07T00:30:00.000Z",
+    "title": {
+     "key": "jane elliot against the world",
+     "slug": "jane-elliot-against-the-world",
+     "name": "Jane Elliot Against the World",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Judd Ehrlich",
+     "starring": "Jane Elliot",
+     "runtime": "1hr 34min",
+     "rating": null,
+     "synopsis": "In 1968, Jane Elliott divided her all-white Iowa classroom by eye color, creating a lesson in discrimination that made her a national icon and lightning rod in the fight against racism. Now, nearing 90, she takes on a new battle over censorship in schools while reckoning with the cost of a lifetime spent refusing to back down.",
+     "about": [
+      {
+       "text": "In 1968, Jane Elliott divided her all-white Iowa classroom by eye color, creating a lesson in discrimination that made her a national icon and lightning rod in the fight against racism. Now, nearing 90, she takes on a new battle over censorship in schools while reckoning with the cost of a lifetime spent refusing to back down.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzpy498n08n2b2kjc2na",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/jane-elliot-against-the-world",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxgdecnq505x08n2v2d85kg2",
+       "title": "Jane Elliot Against the World",
+       "subtitle": null,
+       "startsAt": "2027-01-07T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1355?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzpy498n08n2b2kjc2na",
+       "infoHtml": "<p>Year: 2026<br>Director: Judd Ehrlich<br>Starring: Jane Elliot<br>Running Time: 1hr 34min<br></p><p>In 1968, Jane Elliott divided her all-white Iowa classroom by eye color, creating a lesson in discrimination that made her a national icon and lightning rod in the fight against racism. Now, nearing 90, she takes on a new battle over censorship in schools while reckoning with the cost of a lifetime spent refusing to back down.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/jane-elliot-against-the-world"
       }
      ]
     }
