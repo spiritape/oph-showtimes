@@ -1,8 +1,8 @@
 {
- "lastReadCount": 60,
+ "lastReadCount": 69,
  "lastPublish": {
-  "scheduleHash": "b570df3d90e9efad928f5779070e937e6f0ab985a850dbfd764d86e2d70b1f6c",
-  "publishedAt": "2026-12-08T20:15:56.643Z"
+  "scheduleHash": "9bf2be71ae55a833572479a0541cce8b63fc76801f4097220b4e4b71bfa997df",
+  "publishedAt": "2026-12-09T05:32:53.183Z"
  },
  "seen": {
   "titles": {
@@ -1616,7 +1616,7 @@
     }
    },
    "you can see everything": {
-    "lastShowtime": "2026-12-04T02:45:00.000Z",
+    "lastShowtime": "2027-01-04T03:15:00.000Z",
     "title": {
      "key": "you can see everything",
      "slug": "you-can-see-everything",
@@ -1811,6 +1811,20 @@
        "price": "$15/$13.50 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmva2x05vprqe07mwbvyzprbs",
        "infoHtml": "<p>Year: 2026<br>Director: Nathan Fielder, Lance Oppenheim<br>Starring: Nathan Fielder, Elizabeth Holmes<br>Running Time: 2hr 54min</p><p>Rated: R</p><p>In a seemingly endless parade of documentaries, dramatizations, and exposés, Elizabeth Holmes, the inventor of a purported “miracle” medical device at her company Theranos, and sentenced to prison for fraud, has been the face of Silicon Valley hucksterism. Yet in this astounding new film from Nathan Fielder (The Rehearsal and The Curse, NYFF61) and Lance Oppenheim (Primetime), created in secret over the past four years, Holmes becomes an entirely different kind of camera subject. Inviting Fielder into their home to live with them and start recording their lives just 34 days before her incarceration, Holmes and her romantic partner, William “Billy” Evans, profess her innocence on their own, intimate terms. Is this all an elaborate ruse? Or is something even stranger afoot? Fielder and Oppenheim have created a fascinating portrait of a relationship, decimating notions of objectivity in documentary while also interrogating the limits of fiction. This blistering, head-spinning - and frequently hilarious - high-wire act of self-reflexivity keeps changing shape and uncovering surprises as it swerves headlong into the unknowable. An A24 release.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/you-can-see-everything"
+      },
+      {
+       "id": "cmxfd5kamow2007lnrpkgq1lo",
+       "title": "You Can See Everything",
+       "subtitle": null,
+       "startsAt": "2027-01-04T03:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1351?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmva2x05vprqe07mwbvyzprbs",
+       "infoHtml": "<p>Year: 2026<br>Director: Nathan Fielder, Lance Oppenheim<br>Starring: Nathan Fielder, Elizabeth Holmes<br>Running Time: 2hr 54min<br>Rated: R</p><p>In a seemingly endless parade of documentaries, dramatizations, and exposés, Elizabeth Holmes, the inventor of a purported “miracle” medical device at her company Theranos, and sentenced to prison for fraud, has been the face of Silicon Valley hucksterism. Yet in this astounding new film from Nathan Fielder (The Rehearsal and The Curse, NYFF61) and Lance Oppenheim (Primetime), created in secret over the past four years, Holmes becomes an entirely different kind of camera subject. Inviting Fielder into their home to live with them and start recording their lives just 34 days before her incarceration, Holmes and her romantic partner, William “Billy” Evans, profess her innocence on their own, intimate terms. Is this all an elaborate ruse? Or is something even stranger afoot? Fielder and Oppenheim have created a fascinating portrait of a relationship, decimating notions of objectivity in documentary while also interrogating the limits of fiction. This blistering, head-spinning - and frequently hilarious - high-wire act of self-reflexivity keeps changing shape and uncovering surprises as it swerves headlong into the unknowable. An A24 release.</p><p>  </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/you-can-see-everything"
       }
      ]
@@ -4931,7 +4945,7 @@
     }
    },
    "behemoth!": {
-    "lastShowtime": "2026-12-09T03:00:00.000Z",
+    "lastShowtime": "2026-12-13T22:00:00.000Z",
     "title": {
      "key": "behemoth!",
      "slug": "behemoth",
@@ -4986,12 +5000,12 @@
        "id": "cmx88xv95v75x07n47rsde3xm",
        "title": "Behemoth!",
        "subtitle": null,
-       "startsAt": "2026-12-09T03:00:00.000Z",
+       "startsAt": "2026-12-13T22:00:00.000Z",
        "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1330?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1354?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
+       "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
        "infoHtml": "<p>Year: 2026<br>Director: Tony Gilroy<br>Starring: Pedro Pascal, Olivia Wilde, Eva Victor<br>Running Time: 2hr 4min</p><p>A gifted cellist returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, swells into an adventure that will change him forever.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth2"
@@ -5670,7 +5684,7 @@
     }
    },
    "minotaur": {
-    "lastShowtime": "2026-12-18T00:30:00.000Z",
+    "lastShowtime": "2026-12-29T00:00:00.000Z",
     "title": {
      "key": "minotaur",
      "slug": "minotaur",
@@ -5695,22 +5709,22 @@
       }
      ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwnpu9f5yseu07lneww7oiil",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/minotaur",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/minotaur2",
      "livestreamUrl": null,
      "showtimes": [
       {
-       "id": "cmwnpyaylxdw407n0cbo2q3ub",
+       "id": "cmxf6tacz73gv07lixh4qd04u",
        "title": "Minotaur",
        "subtitle": null,
-       "startsAt": "2026-12-18T00:30:00.000Z",
+       "startsAt": "2026-12-29T00:00:00.000Z",
        "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1270?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1343?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwnpu9f5yseu07lneww7oiil",
        "infoHtml": "<p>Year: 2026<br>Director: Andrey Zvyagintsev<br>Starring: Dmitriy Mazurov, Iris Lebedeva, Boris Kudrin, Varvara Shmykova<br>Running Time: 2hr 15min</p><p><strong>Cannes Film Festival Grand Prix winner 2026</strong></p><p>A high-powered executive&#39;s meticulously controlled existence unravels when professional crises, global chaos, and marital betrayal converge, pushing him toward a dangerous breaking point.</p><p> </p>",
-       "sourceUrl": "https://www.ojaiplayhouse.com/event/minotaur"
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/minotaur2"
       }
      ]
     }
@@ -7402,6 +7416,430 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxf2ir09v66w07lnknkxamui",
        "infoHtml": "<p>Year: 2001<br>Director: David Lynch<br>Starring: Naomi Watts, Laura Harring, Justin Theroux<br>Running Time: 2hr 27min<br>Rated: R</p><p>After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/mulholland-drive"
+      }
+     ]
+    }
+   },
+   "close-up": {
+    "lastShowtime": "2027-01-02T20:00:00.000Z",
+    "title": {
+     "key": "close-up",
+     "slug": "close-up",
+     "name": "Close-Up",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1990",
+     "director": "Abbas Kiarostami",
+     "starring": "Hossain Sabzian, Mohsen Makhmalbaf, Abolfazi Ahankhah",
+     "runtime": "1hr 38min",
+     "rating": null,
+     "synopsis": "The true story of Hossain Sabzian, a cinephile who impersonated the director Mohsen Makhmalbaf to convince a family they would star in his so-called new film.",
+     "about": [
+      {
+       "text": "The true story of Hossain Sabzian, a cinephile who impersonated the director Mohsen Makhmalbaf to convince a family they would star in his so-called new film.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9v5li16s07liwoy7oh3c",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/close-up",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfadkyphuql07lnulf118w1",
+       "title": "Close-Up",
+       "subtitle": null,
+       "startsAt": "2027-01-02T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1344?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9v5li16s07liwoy7oh3c",
+       "infoHtml": "<p>Year: 1990<br>Director: Abbas Kiarostami<br>Starring: Hossain Sabzian, Mohsen Makhmalbaf, Abolfazi Ahankhah<br>Running Time: 1hr 38min</p><p>The true story of Hossain Sabzian, a cinephile who impersonated the director Mohsen Makhmalbaf to convince a family they would star in his so-called new film.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/close-up"
+      }
+     ]
+    }
+   },
+   "the thin blue line": {
+    "lastShowtime": "2027-01-02T22:00:00.000Z",
+    "title": {
+     "key": "the thin blue line",
+     "slug": "the-thin-blue-line",
+     "name": "The Thin Blue Line",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1988",
+     "director": "Errol Morris",
+     "starring": "Randall Adams, David Harris, Gus Rose",
+     "runtime": "1hr 41min",
+     "rating": null,
+     "synopsis": "A film that successfully argued that a man was wrongly convicted for murder by a corrupt justice system in Dallas County, Texas.",
+     "about": [
+      {
+       "text": "A film that successfully argued that a man was wrongly convicted for murder by a corrupt justice system in Dallas County, Texas.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9vdyhpej07lnvbyq2rv0",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-thin-blue-line",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfame8eip7t07li8jyhxhm2",
+       "title": "The Thin Blue Line",
+       "subtitle": null,
+       "startsAt": "2027-01-02T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1345?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": null,
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9vdyhpej07lnvbyq2rv0",
+       "infoHtml": "<p>Year: 1988<br>Director: Errol Morris<br>Starring: Randall Adams, David Harris, Gus Rose<br>Running Time: 1hr 41min</p><p>A film that successfully argued that a man was wrongly convicted for murder by a corrupt justice system in Dallas County, Texas.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-thin-blue-line"
+      }
+     ]
+    }
+   },
+   "the conversation": {
+    "lastShowtime": "2027-01-03T00:15:00.000Z",
+    "title": {
+     "key": "the conversation",
+     "slug": "the-conversation",
+     "name": "The Conversation",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1974",
+     "director": "Francis Ford Coppola",
+     "starring": "Gene Hackman, John Cazale, Allen Garfield",
+     "runtime": "1hr 53min",
+     "rating": "PG",
+     "synopsis": "A paranoid, secretive surveillance expert has a crisis of conscience when he suspects that the couple he is spying on will be murdered.",
+     "about": [
+      {
+       "text": "A paranoid, secretive surveillance expert has a crisis of conscience when he suspects that the couple he is spying on will be murdered.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9vbvhpec07lnfr08xpj8",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-conversation",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfatetyj0m407lieteehy7m",
+       "title": "The Conversation",
+       "subtitle": null,
+       "startsAt": "2027-01-03T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1346?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9vbvhpec07lnfr08xpj8",
+       "infoHtml": "<p>Year: 1974<br>Director: Francis Ford Coppola<br>Starring: Gene Hackman, John Cazale, Allen Garfield<br>Running Time: 1hr 53min<br>Rated: PG</p><p>A paranoid, secretive surveillance expert has a crisis of conscience when he suspects that the couple he is spying on will be murdered.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-conversation"
+      }
+     ]
+    }
+   },
+   "american movie": {
+    "lastShowtime": "2027-01-03T03:00:00.000Z",
+    "title": {
+     "key": "american movie",
+     "slug": "american-movie",
+     "name": "American Movie",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1999",
+     "director": "Chris Smith",
+     "starring": "Mark Borchardt, Mike Schank, Tom Schimmels",
+     "runtime": "1hr 47min",
+     "rating": "R",
+     "synopsis": "Aspiring filmmaker Mark Borchardt attempts to finance his dream project by finally completing Coven, a micro-budget horror film he abandoned years before.",
+     "about": [
+      {
+       "text": "Aspiring filmmaker Mark Borchardt attempts to finance his dream project by finally completing Coven, a micro-budget horror film he abandoned years before.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9v3wi16l07likkw6ilt5",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/american-movie",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfbniq4lry207lnufcgx4a5",
+       "title": "American Movie",
+       "subtitle": null,
+       "startsAt": "2027-01-03T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1347?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9v3wi16l07likkw6ilt5",
+       "infoHtml": "<p>Year: 1999<br>Director: Chris Smith<br>Starring: Mark Borchardt, Mike Schank, Tom Schimmels<br>Running Time: 1hr 47min<br>Rated: R</p><p>Aspiring filmmaker Mark Borchardt attempts to finance his dream project by finally completing Coven, a micro-budget horror film he abandoned years before.</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/american-movie"
+      }
+     ]
+    }
+   },
+   "overnight": {
+    "lastShowtime": "2027-01-03T05:00:00.000Z",
+    "title": {
+     "key": "overnight",
+     "slug": "overnight",
+     "name": "Overnight",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2003",
+     "director": "Tony Montana, Mark Brian Smith",
+     "starring": "Troy Duffy, Jeffrey Baxter, Emmanuelle Beart",
+     "runtime": "1hr 22min",
+     "rating": "R",
+     "synopsis": "A documentary on the rise and stumble of Troy Duffy, the bartender-cum-filmmaker who was swept up by Miramax's Harvey Weinstein to turn his script for The Boondock Saints into a feature film.",
+     "about": [
+      {
+       "text": "A documentary on the rise and stumble of Troy Duffy, the bartender-cum-filmmaker who was swept up by Miramax's Harvey Weinstein to turn his script for The Boondock Saints into a feature film.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfe1b04r6sa07li7s9bahc0",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/overnight",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfd942vpi2b07li0yv32oku",
+       "title": "Overnight",
+       "subtitle": null,
+       "startsAt": "2027-01-03T05:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2006231557595?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfe1b04r6sa07li7s9bahc0",
+       "infoHtml": "<p>Year: 2003<br>Director: Tony Montana, Mark Brian Smith<br>Starring: Troy Duffy, Jeffrey Baxter, Emmanuelle Beart<br>Running Time: 1hr 22min<br>Rated: R</p><p>A documentary on the rise and stumble of Troy Duffy, the bartender-cum-filmmaker who was swept up by Miramax&#39;s Harvey Weinstein to turn his script for The Boondock Saints into a feature film.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/overnight"
+      }
+     ]
+    }
+   },
+   "symbiopsychotaxiplasm: take one": {
+    "lastShowtime": "2027-01-03T20:00:00.000Z",
+    "title": {
+     "key": "symbiopsychotaxiplasm: take one",
+     "slug": "symbiopsychotaxiplasm-take-one",
+     "name": "Symbiopsychotaxiplasm: Take One",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1968",
+     "director": "William Greaves",
+     "starring": "Patricia Ree Gilbert, Don Fellows, Jonathan Gordon",
+     "runtime": "1hr 22min",
+     "rating": "R",
+     "synopsis": "Filmmaker William Greaves auditioned acting students for a fictional drama, while simultaneously shooting the behind-the-scenes drama taking place.",
+     "about": [
+      {
+       "text": "Filmmaker William Greaves auditioned acting students for a fictional drama, while simultaneously shooting the behind-the-scenes drama taking place.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9v9chpe507lndgwijrce",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/symbiopsychotaxiplasm-take-one",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfbs2cim4fc07ln3ry9li1n",
+       "title": "Symbiopsychotaxiplasm: Take One",
+       "subtitle": null,
+       "startsAt": "2027-01-03T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1348?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfa9v9chpe507lndgwijrce",
+       "infoHtml": "<p>Year: 1968<br>Director: William Greaves<br>Starring: Patricia Ree Gilbert, Don Fellows, Jonathan Gordon<br>Running Time: 1hr 22min<br>Rated: R</p><p>Filmmaker William Greaves auditioned acting students for a fictional drama, while simultaneously shooting the behind-the-scenes drama taking place.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/symbiopsychotaxiplasm-take-one"
+      }
+     ]
+    }
+   },
+   "the five obstructions": {
+    "lastShowtime": "2027-01-03T22:00:00.000Z",
+    "title": {
+     "key": "the five obstructions",
+     "slug": "the-five-obstructions",
+     "name": "The Five Obstructions",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2003",
+     "director": "Lars Von Trier, Jørgen Leth",
+     "starring": "Lars Von Trier, Jørgen Leth",
+     "runtime": "1hr 30min",
+     "rating": null,
+     "synopsis": "Filmmaker Lars Von Trier challenges Jørgen Leth, the filmmaker behind The Perfect Human, to remake his classic short under circumstances of increasing constraint.",
+     "about": [
+      {
+       "text": "Filmmaker Lars Von Trier challenges Jørgen Leth, the filmmaker behind The Perfect Human, to remake his classic short under circumstances of increasing constraint.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfdrdz2q8tv07ln5uj4zyn6",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-five-obstructions",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfdnuzpq47e07lnc6fzzlct",
+       "title": "The Five Obstructions",
+       "subtitle": null,
+       "startsAt": "2027-01-03T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1349?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfdrdz2q8tv07ln5uj4zyn6",
+       "infoHtml": "<p>Year: 2003<br>Director: Lars Von Trier, Jørgen Leth<br>Starring: Lars Von Trier, Jørgen Leth<br>Running Time: 1hr 30min</p><p>Filmmaker Lars Von Trier challenges Jørgen Leth, the filmmaker behind The Perfect Human, to remake his classic short under circumstances of increasing constraint.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-five-obstructions"
+      }
+     ]
+    }
+   },
+   "sherman’s march": {
+    "lastShowtime": "2027-01-04T00:00:00.000Z",
+    "title": {
+     "key": "sherman’s march",
+     "slug": "shermans-march",
+     "name": "Sherman’s March",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1985",
+     "director": "Ross McElwee",
+     "starring": "Ross McElwee, Dede McElwee, Ross McElwee Jr.",
+     "runtime": "2hr 37min",
+     "rating": null,
+     "synopsis": "Documentary filmmaker Ross McElwee sets out to make a movie about Union General Sherman's March to the Sea towards the end of the American Civil War, but keeps getting sidetracked by his own love life.",
+     "about": [
+      {
+       "text": "Documentary filmmaker Ross McElwee sets out to make a movie about Union General Sherman's March to the Sea towards the end of the American Civil War, but keeps getting sidetracked by his own love life.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfcu8diohir07liuomw73aw",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/shermans-march",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfcn0pqnrnr07lndt7kmdyx",
+       "title": "Sherman’s March",
+       "subtitle": null,
+       "startsAt": "2027-01-04T00:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1350?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfcu8diohir07liuomw73aw",
+       "infoHtml": "<p>Year: 1985<br>Director: Ross McElwee<br>Starring: Ross McElwee, Dede McElwee, Ross McElwee Jr.<br>Running Time: 2hr 37min</p><p>Documentary filmmaker Ross McElwee sets out to make a movie about Union General Sherman&#39;s March to the Sea towards the end of the American Civil War, but keeps getting sidetracked by his own love life.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/shermans-march"
+      }
+     ]
+    }
+   },
+   "f for fake": {
+    "lastShowtime": "2027-01-05T00:30:00.000Z",
+    "title": {
+     "key": "f for fake",
+     "slug": "f-for-fake",
+     "name": "F for Fake",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1973",
+     "director": "Orson Welles",
+     "starring": "Orson Welles, Oja Kodar, François Reichenbach",
+     "runtime": "1hr 29min",
+     "rating": "PG",
+     "synopsis": "A documentary about fraud and fakery",
+     "about": [
+      {
+       "text": "A documentary about fraud and fakery",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfcu8agohik07livxt9aso6",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/f-for-fake",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfd1jbwp1lq07li1r7bypy5",
+       "title": "F for Fake",
+       "subtitle": null,
+       "startsAt": "2027-01-05T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1352?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxfcu8agohik07livxt9aso6",
+       "infoHtml": "<p>Year: 1973<br>Director: Orson Welles<br>Starring: Orson Welles, Oja Kodar, François Reichenbach<br>Running Time: 1hr 29min<br>Rated: PG</p><p>A documentary about fraud and fakery</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/f-for-fake"
+      }
+     ]
+    }
+   },
+   "vertigo": {
+    "lastShowtime": "2027-01-05T03:00:00.000Z",
+    "title": {
+     "key": "vertigo",
+     "slug": "vertigo",
+     "name": "Vertigo",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1958",
+     "director": "Alfred Hitchcock",
+     "starring": "James Stewart, Kim Novak",
+     "runtime": "2hr 8min",
+     "rating": null,
+     "synopsis": "A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.",
+     "about": [
+      {
+       "text": "A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.",
+       "highlight": false
+      },
+      {
+       "text": "$13.50/$12 (senior 60+)",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtj48liabqjz07mwsqjmxaey",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/vertigo",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxfcem71ndee07ln7nylu9w8",
+       "title": "Vertigo",
+       "subtitle": null,
+       "startsAt": "2027-01-05T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1353?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": null,
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtj48liabqjz07mwsqjmxaey",
+       "infoHtml": "<p>Year: 1958<br>Director: Alfred Hitchcock <br>Starring: James Stewart, Kim Novak<br>Running Time: 2hr 8min<br></p><p>A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.</p><p> $13.50/$12 (senior 60+)</p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/vertigo"
       }
      ]
     }
