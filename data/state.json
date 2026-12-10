@@ -1,8 +1,8 @@
 {
- "lastReadCount": 72,
+ "lastReadCount": 73,
  "lastPublish": {
-  "scheduleHash": "37a6bc6b94bbd58e1920c63c70e6ec8e772e27c6086fcbed1ef74f5bf899b5e8",
-  "publishedAt": "2026-12-09T20:37:24.799Z"
+  "scheduleHash": "629c61114ec55f898057a7c4022be17742a84d2af49acefaec6bd5bd47a82d4e",
+  "publishedAt": "2026-12-10T09:24:22.187Z"
  },
  "seen": {
   "titles": {
@@ -258,19 +258,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/digger",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmucy4layo24807lst2ntq5nt",
-       "title": "Digger",
-       "subtitle": null,
-       "startsAt": "2026-10-10T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1142?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmucxu1gzngas07lsi1mfuyat",
-       "infoHtml": "<p>Year: 2026<br>Director: Alejandro G. Iñárritu<br>Starring: Tom Cruise, Riz Ahmed, John Goodman, Sandra Huller<br>Running Time: 2hr 8min</p><p>The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything. </p>"
-      },
       {
        "id": "cmwjucftarpqh07lltqah7ydk",
        "title": "Digger",
@@ -2143,60 +2130,6 @@
      "about": [
       {
        "text": "The early life of the famous musician Michael Jackson known as the King of Pop.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "other mommy": {
-    "lastShowtime": "2026-10-11T04:15:00.000Z",
-    "title": {
-     "key": "other mommy",
-     "slug": "other-mommy",
-     "name": "Other Mommy",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Rob Savage",
-     "runtime": "1hr 33min",
-     "rating": "R",
-     "synopsis": "Bela, an 8-year-old girl living in a home with marital problems, confronts a sinister entity which comes out of her closet. The presence, whom she calls \"Other Mommy,\" becomes increasingly threatening to her and her family.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmurlrt5ndscb07lhwzrs2t4r",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmurlvfs9dv3f07lhydgbv5zz",
-       "title": "Other Mommy",
-       "subtitle": null,
-       "startsAt": "2026-10-10T04:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1167?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmurlrt89d57507n3trwtjcqv",
-       "infoHtml": "<p>Year: 2026<br>Director: Rob Savage<br>Starring: Jessica Chastain, Dichen Lachman, Karen Allen, Jay Duplass<br>Running Time: 1hr 33min </p><p>Rated: R</p><p>Bela, an 8-year-old girl living in a home with marital problems, confronts a sinister entity which comes out of her closet. The presence, whom she calls &quot;Other Mommy,&quot; becomes increasingly threatening to her and her family.</p>"
-      },
-      {
-       "id": "cmurlx9gad91m07n37py5uaqe",
-       "title": "Other Mommy",
-       "subtitle": null,
-       "startsAt": "2026-10-11T04:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1168?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmurlrt5ndscb07lhwzrs2t4r",
-       "infoHtml": "<p>Year: 2026<br>Director: Rob Savage<br>Starring: Jessica Chastain, Dichen Lachman, Karen Allen, Jay Duplass<br>Running Time: 1hr 33min </p><p>Rated: R</p><p>Bela, an 8-year-old girl living in a home with marital problems, confronts a sinister entity which comes out of her closet. The presence, whom she calls &quot;Other Mommy,&quot; becomes increasingly threatening to her and her family.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Bela, an 8-year-old girl living in a home with marital problems, confronts a sinister entity which comes out of her closet. The presence, whom she calls \"Other Mommy,\" becomes increasingly threatening to her and her family.",
        "highlight": false
       }
      ],
@@ -7869,6 +7802,52 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzpy498n08n2b2kjc2na",
        "infoHtml": "<p>Year: 2026<br>Director: Judd Ehrlich<br>Starring: Jane Elliot<br>Running Time: 1hr 34min<br></p><p>In 1968, Jane Elliott divided her all-white Iowa classroom by eye color, creating a lesson in discrimination that made her a national icon and lightning rod in the fight against racism. Now, nearing 90, she takes on a new battle over censorship in schools while reckoning with the cost of a lifetime spent refusing to back down.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/jane-elliot-against-the-world"
+      }
+     ]
+    }
+   },
+   "american theater": {
+    "lastShowtime": "2027-01-20T03:00:00.000Z",
+    "title": {
+     "key": "american theater",
+     "slug": "american-theater",
+     "name": "American Theater",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2024",
+     "director": "Nicholas Clark, Dylan Frederick",
+     "starring": "Brian Clowdus",
+     "runtime": "1hr 23min",
+     "rating": null,
+     "synopsis": "A \"canceled\" theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.",
+     "about": [
+      {
+       "text": "Special Q&A with director Dylan Frederick",
+       "highlight": true
+      },
+      {
+       "text": "A \"canceled\" theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxglxdp3nzwu07n0wncw5zpp",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/american-theater",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxglzoeiohlu08n2a994icpw",
+       "title": "American Theater",
+       "subtitle": null,
+       "startsAt": "2027-01-20T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1358?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxglxdp3nzwu07n0wncw5zpp",
+       "infoHtml": "<p>Year: 2024<br>Director: Nicholas Clark, Dylan Frederick<br>Starring: Brian Clowdus<br>Running Time: 1hr 23min</p><p><strong>Special Q&amp;A with director Dylan Frederick</strong></p><p>A &quot;canceled&quot; theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/american-theater"
       }
      ]
     }
