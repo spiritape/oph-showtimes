@@ -1,8 +1,8 @@
 {
- "lastReadCount": 70,
+ "lastReadCount": 66,
  "lastPublish": {
-  "scheduleHash": "53030d5eedfd427b449e6c1d3e45a83dfd052a51e43c23fbe07311727680e843",
-  "publishedAt": "2026-12-12T10:58:02.725Z"
+  "scheduleHash": "c6da4ec768ea7f65ffe0b91efe086ae9fe93e23fef9cac81854d566b5752eae4",
+  "publishedAt": "2026-12-13T02:44:24.773Z"
  },
  "seen": {
   "titles": {
@@ -5897,6 +5897,20 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday4"
       },
       {
+       "id": "cmxkps834t7x807k9h0kb3vcy",
+       "title": "Avengers: Doomsday",
+       "subtitle": null,
+       "startsAt": "2026-12-19T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1361?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxkpvmevtcbl07k9ynf8ev5d",
+       "infoHtml": "<p>Year: 2026<br>Director: Anthony Russo, Joe Russo<br>Starring: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan<br>Running Time: 2hr 40min</p><p>Rated: PG-13</p><p>Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios&#39; Avengers: Doomsday. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything they&#39;ve ever encountered. This epic film will lay the foundation for the future of the Marvel Cinematic Universe. See it in Infinity Vision, the way it&#39;s meant to be seen, on bigger, brighter and more immersive screens.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday9"
+      },
+      {
        "id": "cmwzb8dyhvofl08n1he2u2kex",
        "title": "Avengers: Doomsday",
        "subtitle": null,
@@ -7208,8 +7222,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfo3tzygr07n0drgemgmw",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfo7w05mx07n1ma2v6njc",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth2",
      "livestreamUrl": null,
      "showtimes": [
       {
