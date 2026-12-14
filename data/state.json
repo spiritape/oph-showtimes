@@ -1,8 +1,8 @@
 {
- "lastReadCount": 60,
+ "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "97cc7e7b19e44e9d12cf5cf4e75e7a96a1887dda3a4adc10cd593f503f5cc428",
-  "publishedAt": "2026-12-14T22:07:27.458Z"
+  "scheduleHash": "965a8f3ae95b5924cb2ed7f1c06de24024ede84249bd7fa28c00190303f4890e",
+  "publishedAt": "2026-12-14T22:11:23.091Z"
  },
  "seen": {
   "titles": {
@@ -7863,6 +7863,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/oI2cqVUQ4iqBiSIlOIjd",
        "infoHtml": "<p>Year: 1974<br>Director: Roman Polanski<br>Starring: Jack Nicholson, Faye Dunaway, John Huston<br>Running Time: 2hr 10min<br>Rated: R</p><p>A private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/chinatown"
+      }
+     ]
+    }
+   },
+   "eyes wide shut": {
+    "lastShowtime": "2026-12-26T05:15:00.000Z",
+    "title": {
+     "key": "eyes wide shut",
+     "slug": "eyes-wide-shut",
+     "name": "Eyes Wide Shut",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1999",
+     "director": "Stanley Kubrick",
+     "starring": "Tom Cruise, Nicole Kidman, Sydney Pollack, Todd Field",
+     "runtime": "2hr 39min",
+     "rating": "R",
+     "synopsis": "A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing.",
+     "about": [
+      {
+       "text": "A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rg6953k07naapgea8zi",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/eyes-wide-shut",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxnttis59nxn07n3hjsl6091",
+       "title": "Eyes Wide Shut",
+       "subtitle": null,
+       "startsAt": "2026-12-26T05:15:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2006797690915?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rg6953k07naapgea8zi",
+       "infoHtml": "<p>Year: 1999<br>Director: Stanley Kubrick<br>Starring: Tom Cruise, Nicole Kidman, Sydney Pollack, Todd Field<br>Running Time: 2hr 39min<br>Rated: R</p><p>A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife&#39;s admission of unfulfilled longing.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/eyes-wide-shut"
       }
      ]
     }
