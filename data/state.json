@@ -1,8 +1,8 @@
 {
- "lastReadCount": 64,
+ "lastReadCount": 65,
  "lastPublish": {
-  "scheduleHash": "e42b9f9ae88dd96a8818329c73877dd321cb6648922c089c96658560076a3906",
-  "publishedAt": "2026-12-14T22:29:16.877Z"
+  "scheduleHash": "e19efd536b0d20dea0fe087900108674495044b0c3b9f10ffe16b71b1473798a",
+  "publishedAt": "2026-12-14T22:31:19.342Z"
  },
  "seen": {
   "titles": {
@@ -4852,7 +4852,7 @@
     }
    },
    "behemoth!": {
-    "lastShowtime": "2026-12-13T22:00:00.000Z",
+    "lastShowtime": "2026-12-21T00:45:00.000Z",
     "title": {
      "key": "behemoth!",
      "slug": "behemoth",
@@ -4873,7 +4873,7 @@
       }
      ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth2",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -4916,6 +4916,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
        "infoHtml": "<p>Year: 2026<br>Director: Tony Gilroy<br>Starring: Pedro Pascal, Olivia Wilde, Eva Victor<br>Running Time: 2hr 4min</p><p>A gifted cellist returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, swells into an adventure that will change him forever.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth2"
+      },
+      {
+       "id": "cmxnuibw5an9q07n3olzg3ktj",
+       "title": "Behemoth!",
+       "subtitle": null,
+       "startsAt": "2026-12-21T00:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1365?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvu02xb9ftiv07mytpt0tgbj",
+       "infoHtml": "<p>Year: 2026<br>Director: Tony Gilroy<br>Starring: Pedro Pascal, Olivia Wilde, Eva Victor<br>Running Time: 2hr 4min </p><p>A gifted cellist returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, swells into an adventure that will change him forever.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/behemoth"
       }
      ]
     }
