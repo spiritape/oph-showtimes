@@ -1,8 +1,8 @@
 {
- "lastReadCount": 63,
+ "lastReadCount": 64,
  "lastPublish": {
-  "scheduleHash": "30ee8a474fcad6ed32ae226555fb8d475c375cca6c45d973961b896d47131fc4",
-  "publishedAt": "2026-12-14T22:25:21.562Z"
+  "scheduleHash": "e42b9f9ae88dd96a8818329c73877dd321cb6648922c089c96658560076a3906",
+  "publishedAt": "2026-12-14T22:29:16.877Z"
  },
  "seen": {
   "titles": {
@@ -7198,7 +7198,7 @@
     }
    },
    "the further mis-adventures of cliff booth": {
-    "lastShowtime": "2026-12-15T03:00:00.000Z",
+    "lastShowtime": "2026-12-21T03:15:00.000Z",
     "title": {
      "key": "the further mis-adventures of cliff booth",
      "slug": "the-further-mis-adventures-of-cliff-booth",
@@ -7281,6 +7281,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfoc205n407n1oj6gul1i",
        "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 40min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth4"
+      },
+      {
+       "id": "cmxnufun5akrt07n81z3kxsqk",
+       "title": "The Further Mis-Adventures of Cliff Booth",
+       "subtitle": null,
+       "startsAt": "2026-12-21T03:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1363?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx9cfo3tzygr07n0drgemgmw",
+       "infoHtml": "<p>Year: 2026<br>Director: David Fincher<br>Writer: Quentin Tarantino<br>Starring: Brad Pitt, Elizabeth Debicki, Scott Cann, Carla Gugino, Yahya Abdul-Mateen II<br>Running Time: 2hr 40min</p><p>Eight years after the events of Once Upon a Time in… Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-further-mis-adventures-of-cliff-booth"
       }
      ]
     }
