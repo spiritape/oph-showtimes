@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "965a8f3ae95b5924cb2ed7f1c06de24024ede84249bd7fa28c00190303f4890e",
-  "publishedAt": "2026-12-14T22:11:23.091Z"
+  "scheduleHash": "bea1c103842fc074553068c38c7ed6df9a7cea91f9cd5fcca54f37559f3d3dab",
+  "publishedAt": "2026-12-14T22:21:23.438Z"
  },
  "seen": {
   "titles": {
@@ -7905,6 +7905,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmifd9rg6953k07naapgea8zi",
        "infoHtml": "<p>Year: 1999<br>Director: Stanley Kubrick<br>Starring: Tom Cruise, Nicole Kidman, Sydney Pollack, Todd Field<br>Running Time: 2hr 39min<br>Rated: R</p><p>A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife&#39;s admission of unfulfilled longing.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/eyes-wide-shut"
+      }
+     ]
+    }
+   },
+   "george michael: the faith tour": {
+    "lastShowtime": "2026-12-19T05:15:00.000Z",
+    "title": {
+     "key": "george michael: the faith tour",
+     "slug": "george-michael-the-faith-tour",
+     "name": "George Michael: The Faith Tour",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "David Austin, Andrew Morahan",
+     "starring": "George Michael",
+     "runtime": "1hr 53min",
+     "rating": null,
+     "synopsis": "Restored concert film featuring George Michael's 1988 Faith Tour performances at Palais Omnisports de Paris-Bercy, captured on 35mm over two nights during the European leg of the tour.",
+     "about": [
+      {
+       "text": "Restored concert film featuring George Michael's 1988 Faith Tour performances at Palais Omnisports de Paris-Bercy, captured on 35mm over two nights during the European leg of the tour.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxnu3d1g9zy107n3xqjr8ml7",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/george-michael-the-faith-tour",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxnu64c5a4ej07n3il3dqwjp",
+       "title": "George Michael: The Faith Tour",
+       "subtitle": null,
+       "startsAt": "2026-12-19T05:15:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1362?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxnu3d1g9zy107n3xqjr8ml7",
+       "infoHtml": "<p>Year: 2026<br>Director: David Austin, Andrew Morahan<br>Starring: George Michael<br>Running Time: 1hr 53min</p><p>Restored concert film featuring George Michael&#39;s 1988 Faith Tour performances at Palais Omnisports de Paris-Bercy, captured on 35mm over two nights during the European leg of the tour.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/george-michael-the-faith-tour"
       }
      ]
     }
