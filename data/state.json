@@ -1,8 +1,8 @@
 {
- "lastReadCount": 62,
+ "lastReadCount": 63,
  "lastPublish": {
-  "scheduleHash": "bea1c103842fc074553068c38c7ed6df9a7cea91f9cd5fcca54f37559f3d3dab",
-  "publishedAt": "2026-12-14T22:21:23.438Z"
+  "scheduleHash": "30ee8a474fcad6ed32ae226555fb8d475c375cca6c45d973961b896d47131fc4",
+  "publishedAt": "2026-12-14T22:25:21.562Z"
  },
  "seen": {
   "titles": {
@@ -4236,7 +4236,7 @@
     }
    },
    "club kid": {
-    "lastShowtime": "2026-12-11T00:30:00.000Z",
+    "lastShowtime": "2026-12-20T02:45:00.000Z",
     "title": {
      "key": "club kid",
      "slug": "club-kid",
@@ -4350,6 +4350,20 @@
        "startsAt": "2026-12-11T00:30:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1337?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwtts8hq90vo07n1olyifg1l",
+       "infoHtml": "<p>Year: 2026<br>Director: Jordan Firstman<br>Starring: Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste<br>Running Time: 2hr 2min<br>Rated: R</p><p>In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid"
+      },
+      {
+       "id": "cmxnublrbabkz07n3rx76pl78",
+       "title": "Club Kid",
+       "subtitle": null,
+       "startsAt": "2026-12-20T02:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1364?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50/$12 (senior 60+)",
