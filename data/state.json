@@ -1,8 +1,8 @@
 {
- "lastReadCount": 65,
+ "lastReadCount": 66,
  "lastPublish": {
-  "scheduleHash": "e19efd536b0d20dea0fe087900108674495044b0c3b9f10ffe16b71b1473798a",
-  "publishedAt": "2026-12-14T22:31:19.342Z"
+  "scheduleHash": "60719b7d29cac095d15d7aec0aaf1d569629d1120217f4189d2c572c2bef0fe5",
+  "publishedAt": "2026-12-14T22:35:18.830Z"
  },
  "seen": {
   "titles": {
@@ -4553,7 +4553,7 @@
     }
    },
    "elsinore": {
-    "lastShowtime": "2026-12-12T00:15:00.000Z",
+    "lastShowtime": "2026-12-20T23:00:00.000Z",
     "title": {
      "key": "elsinore",
      "slug": "elsinore",
@@ -4563,7 +4563,7 @@
      "isFilm": true,
      "year": "2026",
      "director": "Simon Stone",
-     "starring": "Andrew Scott, Olivia Colman, Billie Piper",
+     "starring": "Andrew Scott, Olivia Coleman, Billie Piper",
      "runtime": "1hr 51min",
      "rating": "R",
      "synopsis": "A powerful, deeply moving and inspiring story of the actor Ian Charleson who faced incredible odds while preparing to give the performance of his life in Hamlet at the National Theatre in London.",
@@ -4644,6 +4644,20 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxdr50dfjjd807n4aichluxn",
        "infoHtml": "<p>Year: 2026<br>Director: Simon Stone<br>Starring: Andrew Scott, Olivia Colman, Billie Piper<br>Running Time: 1hr 51min<br>Rated: R</p><p>A powerful, deeply moving and inspiring story of the actor Ian Charleson who faced incredible odds while preparing to give the performance of his life in Hamlet at the National Theatre in London.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/elsinore"
+      },
+      {
+       "id": "cmxnuo51bazsw07n8msmx89hg",
+       "title": "Elsinore",
+       "subtitle": null,
+       "startsAt": "2026-12-20T23:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1366?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxdr50dfjjd807n4aichluxn",
+       "infoHtml": "<p>Year: 2026<br>Director: Simon Stone<br>Starring: Andrew Scott, Olivia Coleman, Billie Piper<br>Running Time: 1hr 51min<br>Rated: R</p><p>A powerful, deeply moving and inspiring story of the actor Ian Charleson who faced incredible odds while preparing to give the performance of his life in Hamlet at the National Theatre in London.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/elsinore"
       }
      ]
