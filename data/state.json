@@ -1,8 +1,8 @@
 {
  "lastReadCount": 60,
  "lastPublish": {
-  "scheduleHash": "082f116a0799d3b53a292d3a6d0b076e78e4b737eed5756716ec2878b4a91f31",
-  "publishedAt": "2026-12-14T20:41:19.710Z"
+  "scheduleHash": "7c85f301499fef328ea38e91580e0119f5c7c26ab4c32c5967a8769a81921b1f",
+  "publishedAt": "2026-12-14T20:49:19.975Z"
  },
  "seen": {
   "titles": {
@@ -5886,7 +5886,7 @@
        "id": "cmwzb2vttvnv907myxumdx8t2",
        "title": "Avengers: Doomsday",
        "subtitle": null,
-       "startsAt": "2026-12-19T02:45:00.000Z",
+       "startsAt": "2026-12-19T02:15:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1289?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
