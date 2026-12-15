@@ -1,8 +1,8 @@
 {
  "lastReadCount": 63,
  "lastPublish": {
-  "scheduleHash": "ec78d7be4ec4114dbabe928e838f24f98b023f1215ba1c9f63445bd40bb37f7f",
-  "publishedAt": "2026-12-15T17:07:20.003Z"
+  "scheduleHash": "33a748b6007ca8e9392664be9ab7c8163f85576762c159a31bfc8a7338b012a4",
+  "publishedAt": "2026-12-15T23:43:23.386Z"
  },
  "seen": {
   "titles": {
@@ -67,60 +67,6 @@
      "about": [
       {
        "text": "A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "if i go will they miss me": {
-    "lastShowtime": "2026-10-16T23:30:00.000Z",
-    "title": {
-     "key": "if i go will they miss me",
-     "slug": "if-i-go-will-they-miss-me",
-     "name": "If I Go Will They Miss Me",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Walter Thompson-Hernandez",
-     "runtime": "1hr 31min",
-     "rating": null,
-     "synopsis": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufxhju6nq8v07lnhs0zrq19",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmufycjp9p1dx07lncjoaqgpy",
-       "title": "If I Go Will They Miss Me",
-       "subtitle": null,
-       "startsAt": "2026-09-30T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1145?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufxhju6nq8v07lnhs0zrq19",
-       "infoHtml": "<p>Year: 2026<br>Director: Walter Thompson-Hernandez<br>Starring: J.Alphonse Nicholson, Danielle Brooks, Bodhi Dell<br>Running Time: 1hr 31min</p><p>In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.</p>"
-      },
-      {
-       "id": "cmuvkhr1zmtos07n1ovgtcn48",
-       "title": "If I Go Will They Miss Me",
-       "subtitle": null,
-       "startsAt": "2026-10-16T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1175?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufxhju6nq8v07lnhs0zrq19",
-       "infoHtml": "<p>Year: 2026<br>Director: Walter Thompson-Hernandez<br>Starring: J.Alphonse Nicholson, Danielle Brooks, Bodhi Dell<br>Running Time: 1hr 31min</p><p>In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
        "highlight": false
       }
      ],
@@ -6424,7 +6370,7 @@
      "isFilm": true,
      "year": "2003",
      "director": "Jon Favreau",
-     "starring": "Will Ferrel, James Caan, Bob Newhart, Mary Steenburgen, Zooey Deschanel",
+     "starring": "Will Ferrell, James Caan, Bob Newhart, Mary Steenburgen, Zooey Deschanel",
      "runtime": "1hr 37min",
      "rating": "PG",
      "synopsis": "Raised as an oversized elf, Buddy travels from the North Pole to New York City to meet his biological father, Walter Hobbs, who doesn't know he exists and is in desperate need of some Christmas spirit.",
@@ -6449,7 +6395,7 @@
        "livestreamUrl": null,
        "price": "$13.50",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ulzvyt9xg07n4spunepe2",
-       "infoHtml": "<p>Year: 2003<br>Director: Jon Favreau<br>Starring: Will Ferrel, James Caan, Bob Newhart, Mary Steenburgen, Zooey Deschanel<br>Running Time: 1hr 37min</p><p>Rated: PG</p><p>Raised as an oversized elf, Buddy travels from the North Pole to New York City to meet his biological father, Walter Hobbs, who doesn&#39;t know he exists and is in desperate need of some Christmas spirit.</p><p> </p>",
+       "infoHtml": "<p>Year: 2003<br>Director: Jon Favreau<br>Starring: Will Ferrell, James Caan, Bob Newhart, Mary Steenburgen, Zooey Deschanel<br>Running Time: 1hr 37min</p><p>Rated: PG</p><p>Raised as an oversized elf, Buddy travels from the North Pole to New York City to meet his biological father, Walter Hobbs, who doesn&#39;t know he exists and is in desperate need of some Christmas spirit.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/elf"
       }
      ]
