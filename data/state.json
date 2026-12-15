@@ -2,7 +2,7 @@
  "lastReadCount": 65,
  "lastPublish": {
   "scheduleHash": "911c2f91bc4c604f317e4d8219bda74b1d893a673d45696eb3fce91b30cecc35",
-  "publishedAt": "2026-12-14T23:19:20.513Z"
+  "publishedAt": "2026-12-15T04:56:02.718Z"
  },
  "seen": {
   "titles": {
@@ -289,73 +289,6 @@
      ]
     }
    },
-   "naza": {
-    "lastShowtime": "2026-10-15T23:30:00.000Z",
-    "title": {
-     "key": "naza",
-     "slug": "naza",
-     "name": "NAZA",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Yuval Abraham and Rachel Szor",
-     "runtime": "1hr 20min",
-     "rating": null,
-     "synopsis": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu7eo09hkslh07mzwe5dri5u",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmu7fi6fjlcit07lqdtu3g1cx",
-       "title": "NAZA",
-       "subtitle": null,
-       "startsAt": "2026-10-09T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1138?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu7eo09hkslh07mzwe5dri5u",
-       "infoHtml": "<p>Year: 2026<br>Director: Yuval Abraham and Rachel Szor<br>Starring: Yuval Abraham<br>Running Time: 1hr 20min</p><p><strong>Winner, Special Jury Prize - 2026 Venice Film Festival </strong></p><p>In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.</p>"
-      },
-      {
-       "id": "cmu7fjkv4m7sp07mzm77rtn75",
-       "title": "NAZA",
-       "subtitle": null,
-       "startsAt": "2026-10-11T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1139?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu7eo077ksla07mzbkuf1npw",
-       "infoHtml": "<p>Year: 2026<br>Director: Yuval Abraham and Rachel Szor<br>Starring: Yuval Abraham<br>Running Time: 1hr 20min</p><p><strong>Winner, Special Jury Prize - 2026 Venice Film Festival </strong></p><p>In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.</p>"
-      },
-      {
-       "id": "cmv5j8uqgcjtb07k6s5d8smgn",
-       "title": "NAZA",
-       "subtitle": null,
-       "startsAt": "2026-10-15T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1181?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmu7eo09hkslh07mzwe5dri5u",
-       "infoHtml": "<p>Year: 2026<br>Director: Yuval Abraham and Rachel Szor<br>Starring: Yuval Abraham<br>Running Time: 1hr 20min</p><p><strong>Winner, Special Jury Prize - 2026 Venice Film Festival </strong></p><p>In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
    "primetime": {
     "lastShowtime": "2026-10-21T02:00:00.000Z",
     "title": {
@@ -495,47 +428,6 @@
      ],
      "starring": null,
      "about": [],
-     "sourceUrl": null
-    }
-   },
-   "the disciple: a wu-tang fable": {
-    "lastShowtime": "2026-10-16T02:15:00.000Z",
-    "title": {
-     "key": "the disciple: a wu-tang fable",
-     "slug": "the-disciple-a-wu-tang-fable",
-     "name": "The Disciple: A Wu-Tang Fable",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Joanna Natasegara",
-     "runtime": "1hr 45min",
-     "rating": null,
-     "synopsis": "A driven outsider penetrates Wu-Tang Clan's inner circle, channeling his ambition and creativity into an album that's about to spark worldwide controversy.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuhf2pnr64ft07n3f1ghd40r",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmuhf50fq51w207lnml92o87o",
-       "title": "The Disciple: A Wu-Tang Fable",
-       "subtitle": null,
-       "startsAt": "2026-10-16T02:15:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2002599516061?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuhf2pnr64ft07n3f1ghd40r",
-       "infoHtml": "<p>Year: 2026<br>Director: Joanna Natasegara<br>Starring: Cilvaringz, The RZA<br>Running Time: 1hr 45min</p><p><strong>Theatrical sneak peek!</strong></p><p>A driven outsider penetrates Wu-Tang Clan&#39;s inner circle, channeling his ambition and creativity into an album that&#39;s about to spark worldwide controversy.</p><p>Wu-Tang Clan’s seventh studio album, Once Upon a Time in Shaolin, was recorded in secret over six years, sealed in an ornate silver case, and first sold at a 2015 auction for a reported $2 million, under terms barring any commercial release until 2103. </p><p>In the years since, the record - and the story of how it came to be - has become the stuff of legend for hip-hop fans. Now, a new documentary on the album’s unlikely origins and controversial reception sets out to tell that story. After making its world premiere at the 2026 Sundance Film Festival, The Disciple: A Wu-Tang Fable, from Academy Award–winning filmmaker Joanna Natasegara, will arrive on Netflix Oct. 16. </p><p>The film follows Tarik Azzougarh - a Dutch-Moroccan Wu-Tang superfan performing as Cilvaringz - who talks his way into Wu-Tang Clan&#39;s inner circle and becomes the driving force behind the record at the center of the saga. What the MC and Wu-Tang set out to make was less an album than a provocation: a single, inimitable work of art conceived as a rebuke to a streaming era that had reduced music to disposable content - and built with full knowledge that it would court global controversy. Driving the project were two very different impulses: an appetite for a grand, potentially divisive gesture, and Wu-Tang Clan’s refusal to make anything less than a masterpiece. </p><p>The documentary marks Natasegara’s (The White Helmets, The Edge of Democracy) feature directorial debut. Abigail Anketell-Jones, Lauren Dark, and Vanessa Kirby produce.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "A driven outsider penetrates Wu-Tang Clan's inner circle, channeling his ambition and creativity into an album that's about to spark worldwide controversy.",
-       "highlight": false
-      }
-     ],
      "sourceUrl": null
     }
    },
