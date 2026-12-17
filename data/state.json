@@ -1,8 +1,8 @@
 {
- "lastReadCount": 62,
+ "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "ab9aeaa28a669b779ce552cf3ccf491cc0a4f00bd4356d9db05e8f13e82b893e",
-  "publishedAt": "2026-12-17T21:06:39.086Z"
+  "scheduleHash": "734bbc712c3bcfa0833dbc9ecdad3cb1a94faad2c1e994d697cdda54ffbeb4b9",
+  "publishedAt": "2026-12-17T23:39:22.715Z"
  },
  "seen": {
   "titles": {
@@ -2269,47 +2269,6 @@
      "about": [
       {
        "text": "Three film students vanish after traveling into a Maryland forest to film a documentary on the local Blair Witch legend, leaving only their footage behind.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "unzipped (4k restored)": {
-    "lastShowtime": "2026-10-18T21:30:00.000Z",
-    "title": {
-     "key": "unzipped (4k restored)",
-     "slug": "unzipped-4k-restored",
-     "name": "Unzipped (4k restored)",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1995",
-     "director": "Douglas Keeve",
-     "runtime": "1hr 13min",
-     "rating": null,
-     "synopsis": "Designer Isaac Mizrahi proved a force of nature on the road to his legendary fall 1994 collection, a career-defining triumph that was documented with an effervescent intimacy by Douglas Keeve, Mizrahi’s then-partner. Both a time capsule of the buoyant, raucous 1990s, when pop culture and high art became interchangeable, and a vérité-style, in-the-trenches report on the daily agonies and ecstasies of the creative process, this seminal artistic portrait - sumptuously shot by Ellen Kuras and Robert Leacock- transcends glitz and glamour to offer an extraordinary view of the charisma and force of will inherent to genius, as well as its personal costs.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv5jopz7ch0208myz5lw0qvc",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmv5jruercl7g08myzfvc49bz",
-       "title": "Unzipped (4k restored)",
-       "subtitle": null,
-       "startsAt": "2026-10-18T21:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1183?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv5jopz7ch0208myz5lw0qvc",
-       "infoHtml": "<p>Year: 1995<br>Director: Douglas Keeve<br>Starring: Isaac Mizrahi<br>Running Time: 1hr 13min</p><p>Designer Isaac Mizrahi proved a force of nature on the road to his legendary fall 1994 collection, a career-defining triumph that was documented with an effervescent intimacy by Douglas Keeve, Mizrahi’s then-partner. Both a time capsule of the buoyant, raucous 1990s, when pop culture and high art became interchangeable, and a vérité-style, in-the-trenches report on the daily agonies and ecstasies of the creative process, this seminal artistic portrait - sumptuously shot by Ellen Kuras and Robert Leacock- transcends glitz and glamour to offer an extraordinary view of the charisma and force of will inherent to genius, as well as its personal costs.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Designer Isaac Mizrahi proved a force of nature on the road to his legendary fall 1994 collection, a career-defining triumph that was documented with an effervescent intimacy by Douglas Keeve, Mizrahi’s then-partner. Both a time capsule of the buoyant, raucous 1990s, when pop culture and high art became interchangeable, and a vérité-style, in-the-trenches report on the daily agonies and ecstasies of the creative process, this seminal artistic portrait - sumptuously shot by Ellen Kuras and Robert Leacock- transcends glitz and glamour to offer an extraordinary view of the charisma and force of will inherent to genius, as well as its personal costs.",
        "highlight": false
       }
      ],
@@ -5517,7 +5476,7 @@
      "slug": "avengers-doomsday",
      "name": "Avengers: Doomsday",
      "subtitle": null,
-     "category": "film",
+     "category": null,
      "isFilm": true,
      "year": "2026",
      "director": "Anthony Russo, Joe Russo",
@@ -5531,8 +5490,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwzas01mvese07mych2jxui4",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwzas05uvesl07mya090trhl",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday2",
      "livestreamUrl": null,
      "showtimes": [
       {
