@@ -1,8 +1,8 @@
 {
  "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "31a22f438aec419ddefd8bf2554e47ec106a0017e1f3c38b6418f3d3e0e5561c",
-  "publishedAt": "2026-12-17T16:33:20.614Z"
+  "scheduleHash": "be6aef9067fdec02cad66934ff744b87ea65d42ae3865b4cae74f96b479025e0",
+  "publishedAt": "2026-12-17T16:35:19.007Z"
  },
  "seen": {
   "titles": {
@@ -7747,7 +7747,7 @@
     "title": {
      "key": "best in short: live action & animation",
      "slug": "best-in-short-live-action-and-animation",
-     "name": "BEST IN SHORT:    Live Action & Animation",
+     "name": "BEST IN SHORT: Live Action & Animation",
      "subtitle": null,
      "category": "film",
      "isFilm": true,
@@ -7785,7 +7785,7 @@
      "showtimes": [
       {
        "id": "cmxrq753sjbzy08n3l1f3mx58",
-       "title": "BEST IN SHORT:    Live Action & Animation",
+       "title": "BEST IN SHORT: Live Action & Animation",
        "subtitle": null,
        "startsAt": "2027-01-09T20:00:00.000Z",
        "category": "film",
