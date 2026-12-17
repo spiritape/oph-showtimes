@@ -1,8 +1,8 @@
 {
  "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "a0037e1453bf4dac5f59c1e2d871120e9bffc82efd306a5c4fd2294ceef6f34a",
-  "publishedAt": "2026-12-17T16:37:27.689Z"
+  "scheduleHash": "ecde8624ce85ce6dd2b839a3b224c44e8c411664e1f8c5f6ef7753ab656d87ac",
+  "publishedAt": "2026-12-17T16:59:17.713Z"
  },
  "seen": {
   "titles": {
@@ -7844,6 +7844,122 @@
       {
        "id": "cmxrq90j8jf1e07n2pxm26kzm",
        "title": "BEST IN SHORT: Documentary",
+       "subtitle": null,
+       "startsAt": "2027-01-10T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1368?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$20/$15 (senior 60+)\n12PM - 10PM",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
+       "infoHtml": "<p>LIVE ACTION &amp; ANIMATION: ALL-DAY FILM FESTIVAL PASS</p><p>BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.</p><p>Saturday, January 9, will spotlight  live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-documentary"
+      }
+     ]
+    }
+   },
+   "live action & animation: all-day film festival pass": {
+    "lastShowtime": "2027-01-09T20:00:00.000Z",
+    "title": {
+     "key": "live action & animation: all-day film festival pass",
+     "slug": "live-action-and-animation-all-day-film-festival-pass",
+     "name": "LIVE ACTION & ANIMATION: ALL-DAY FILM FESTIVAL PASS",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": null,
+     "director": null,
+     "starring": null,
+     "runtime": null,
+     "rating": null,
+     "synopsis": "BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.",
+     "about": [
+      {
+       "text": "DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS",
+       "highlight": false
+      },
+      {
+       "text": "BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.",
+       "highlight": false
+      },
+      {
+       "text": "Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.",
+       "highlight": false
+      },
+      {
+       "text": "For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.",
+       "highlight": false
+      },
+      {
+       "text": "Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-live-action-and-animation",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxrq753sjbzy08n3l1f3mx58",
+       "title": "LIVE ACTION & ANIMATION: ALL-DAY FILM FESTIVAL PASS",
+       "subtitle": null,
+       "startsAt": "2027-01-09T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1367?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$20/$15 (senior 60+)\n12PM - 10PM",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
+       "infoHtml": "<p>DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS</p><p>BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.</p><p>Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-live-action-and-animation"
+      }
+     ]
+    }
+   },
+   "documentary: all-day film festival pass": {
+    "lastShowtime": "2027-01-10T20:00:00.000Z",
+    "title": {
+     "key": "documentary: all-day film festival pass",
+     "slug": "documentary-all-day-film-festival-pass",
+     "name": "DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": null,
+     "director": null,
+     "starring": null,
+     "runtime": null,
+     "rating": null,
+     "synopsis": "BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.",
+     "about": [
+      {
+       "text": "LIVE ACTION & ANIMATION: ALL-DAY FILM FESTIVAL PASS",
+       "highlight": false
+      },
+      {
+       "text": "BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.",
+       "highlight": false
+      },
+      {
+       "text": "Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.",
+       "highlight": false
+      },
+      {
+       "text": "For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.",
+       "highlight": false
+      },
+      {
+       "text": "Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-documentary",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxrq90j8jf1e07n2pxm26kzm",
+       "title": "DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS",
        "subtitle": null,
        "startsAt": "2027-01-10T20:00:00.000Z",
        "category": "film",
