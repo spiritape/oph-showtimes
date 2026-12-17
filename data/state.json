@@ -2,7 +2,7 @@
  "lastReadCount": 61,
  "lastPublish": {
   "scheduleHash": "9be1ede344b353fb1ff1f17a4712ff0b93f60a2bc82494b8879dc6f492d9e220",
-  "publishedAt": "2026-12-17T02:14:18.374Z"
+  "publishedAt": "2026-12-17T09:36:56.997Z"
  },
  "seen": {
   "titles": {
@@ -312,68 +312,6 @@
        "highlight": false
       }
      ],
-     "sourceUrl": null
-    }
-   },
-   "dr. brown: beturns": {
-    "lastShowtime": "2026-10-18T03:00:00.000Z",
-    "title": {
-     "key": "dr. brown: beturns",
-     "slug": "dr-brown-beturns",
-     "name": "Dr. Brown: Beturns",
-     "subtitle": null,
-     "category": "comedy",
-     "isFilm": false,
-     "year": null,
-     "director": null,
-     "runtime": null,
-     "rating": null,
-     "synopsis": null,
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtaro4a28n1o07lnzfp8cvmp",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmtarxzlp8szp07ln1yo6ryv2",
-       "title": "Dr. Brown: Beturns",
-       "subtitle": null,
-       "startsAt": "2026-10-14T03:00:00.000Z",
-       "category": "comedy",
-       "ticketUrl": "https://www.ticketweb.com/event/dr-brown-beturns-ojai-playhouse-tickets/14289754",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$20",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtby73g19yqt07k5d5gm5jj7",
-       "infoHtml": "<p> </p>"
-      },
-      {
-       "id": "cmtau0dyz9xh407k51hb32m11",
-       "title": "Dr. Brown: Beturns",
-       "subtitle": null,
-       "startsAt": "2026-10-15T03:00:00.000Z",
-       "category": "comedy",
-       "ticketUrl": "https://www.ticketweb.com/event/dr-brown-beturns-ojai-playhouse-tickets/14289824",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$20",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtby73g19yqt07k5d5gm5jj7",
-       "infoHtml": "<p> </p>"
-      },
-      {
-       "id": "cmtau1xtn9y5v07k5p2wh8ye3",
-       "title": "Dr. Brown: Beturns",
-       "subtitle": null,
-       "startsAt": "2026-10-18T03:00:00.000Z",
-       "category": "comedy",
-       "ticketUrl": "https://www.ticketweb.com/event/dr-brown-beturns-ojai-playhouse-tickets/14289834",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$20",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtaro4a28n1o07lnzfp8cvmp",
-       "infoHtml": "<p> </p>"
-      }
-     ],
-     "starring": null,
-     "about": [],
      "sourceUrl": null
     }
    },
@@ -2167,47 +2105,6 @@
      "about": [
       {
        "text": "A story of two married couples - a laid-off worker and his spouse and a documentary filmmaker and her spouse - crossing paths to film a documentary and facing their different lives and hidden desires.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "cole saleh: where's my son & dr. brown: beturns": {
-    "lastShowtime": "2026-10-18T03:00:00.000Z",
-    "title": {
-     "key": "cole saleh: where's my son & dr. brown: beturns",
-     "slug": "cole-saleh-wheres-my-son-and-dr-brown-beturns",
-     "name": "Cole Saleh: Where's My Son & Dr. Brown: Beturns",
-     "subtitle": null,
-     "category": "comedy",
-     "isFilm": false,
-     "year": null,
-     "director": null,
-     "runtime": null,
-     "rating": null,
-     "synopsis": "8PM - Cole Saleh: Where's My Son",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtaro4a28n1o07lnzfp8cvmp",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmtau1xtn9y5v07k5p2wh8ye3",
-       "title": "Cole Saleh: Where's My Son & Dr. Brown: Beturns",
-       "subtitle": null,
-       "startsAt": "2026-10-18T03:00:00.000Z",
-       "category": "comedy",
-       "ticketUrl": "https://www.ticketweb.com/event/dr-brown-beturns-ojai-playhouse-tickets/14289834",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$20",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtaro4a28n1o07lnzfp8cvmp",
-       "infoHtml": "<p><strong> DOUBLE FEATURE!</strong></p><p>8PM - Cole Saleh: Where&#39;s My Son</p><p>9PM - Dr. Brown: Beturns</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "8PM - Cole Saleh: Where's My Son",
        "highlight": false
       }
      ],
