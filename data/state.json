@@ -1,8 +1,8 @@
 {
  "lastReadCount": 60,
  "lastPublish": {
-  "scheduleHash": "b7db8ed64690a92f88bf5e6ad013e666f7e1eedb43de32bc1b3516acf446ac42",
-  "publishedAt": "2026-12-17T16:23:20.713Z"
+  "scheduleHash": "977a1b00ca879bdbfe7d29f64733c8efe626d041b4130c3fc92aa51ea4691d5d",
+  "publishedAt": "2026-12-17T16:25:31.388Z"
  },
  "seen": {
   "titles": {
@@ -5721,7 +5721,7 @@
        "subtitle": null,
        "startsAt": "2026-12-21T21:00:00.000Z",
        "category": "film",
-       "ticketUrl": null,
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1369?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$15",
