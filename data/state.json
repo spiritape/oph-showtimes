@@ -1,8 +1,8 @@
 {
- "lastReadCount": 59,
+ "lastReadCount": 60,
  "lastPublish": {
-  "scheduleHash": "cbeb7978a8cf7aa3f4ec6a3384e81947be95821e580e4ea4e4bade3873ab13a5",
-  "publishedAt": "2026-12-17T14:57:16.917Z"
+  "scheduleHash": "b7db8ed64690a92f88bf5e6ad013e666f7e1eedb43de32bc1b3516acf446ac42",
+  "publishedAt": "2026-12-17T16:23:20.713Z"
  },
  "seen": {
   "titles": {
@@ -5593,7 +5593,7 @@
     }
    },
    "avengers: doomsday": {
-    "lastShowtime": "2026-12-20T20:00:00.000Z",
+    "lastShowtime": "2026-12-21T21:00:00.000Z",
     "title": {
      "key": "avengers: doomsday",
      "slug": "avengers-doomsday",
@@ -5714,6 +5714,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwzas0g9vet607my5wnuj7bo",
        "infoHtml": "<p>Year: 2026<br>Director: Anthony Russo, Joe Russo<br>Starring: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan<br>Running Time: 2hr 40min</p><p>Rated: PG-13</p><p>Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios&#39; Avengers: Doomsday. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything they&#39;ve ever encountered. This epic film will lay the foundation for the future of the Marvel Cinematic Universe. See it in Infinity Vision, the way it&#39;s meant to be seen, on bigger, brighter and more immersive screens.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday7"
+      },
+      {
+       "id": "cmxrrmes2me0b07n2zns7q9lv",
+       "title": "Avengers: Doomsday",
+       "subtitle": null,
+       "startsAt": "2026-12-21T21:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrrpgx7mlbx08n3b9qybugw",
+       "infoHtml": "<p>Year: 2026<br>Director: Anthony Russo, Joe Russo<br>Starring: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan<br>Running Time: 2hr 40min</p><p>Rated: PG-13</p><p>Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios&#39; Avengers: Doomsday. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything they&#39;ve ever encountered. This epic film will lay the foundation for the future of the Marvel Cinematic Universe. See it in Infinity Vision, the way it&#39;s meant to be seen, on bigger, brighter and more immersive screens.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday10"
       }
      ]
     }
