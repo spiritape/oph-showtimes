@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 60,
  "lastPublish": {
-  "scheduleHash": "734bbc712c3bcfa0833dbc9ecdad3cb1a94faad2c1e994d697cdda54ffbeb4b9",
-  "publishedAt": "2026-12-18T13:44:55.877Z"
+  "scheduleHash": "04cbdaccb9cf96157817dfd60eeffb4626c184f1075ba4ed69c788ec45123159",
+  "publishedAt": "2026-12-18T15:53:21.510Z"
  },
  "seen": {
   "titles": {
@@ -5476,7 +5476,7 @@
      "slug": "avengers-doomsday",
      "name": "Avengers: Doomsday",
      "subtitle": null,
-     "category": null,
+     "category": "film",
      "isFilm": true,
      "year": "2026",
      "director": "Anthony Russo, Joe Russo",
@@ -5490,8 +5490,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwzas05uvesl07mya090trhl",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday2",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwzas08bvadm08n1vj2z2gro",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/avengers-doomsday3",
      "livestreamUrl": null,
      "showtimes": [
       {
