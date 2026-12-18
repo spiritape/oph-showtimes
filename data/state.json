@@ -1,8 +1,8 @@
 {
- "lastReadCount": 63,
+ "lastReadCount": 64,
  "lastPublish": {
-  "scheduleHash": "fcaf9baf9643b600336b5970e01d01f721f158f915dd4b566a25aaf04beef1e8",
-  "publishedAt": "2026-12-18T18:23:41.928Z"
+  "scheduleHash": "a045f6fa5b3c63de5aca5c3e124ddada6e2a80d69069985551175d952ca85109",
+  "publishedAt": "2026-12-18T18:27:33.719Z"
  },
  "seen": {
   "titles": {
@@ -2975,8 +2975,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzt6498u08n293h6lsrj",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxtapbb0crdz07n2zjg1shys",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut3",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -2991,6 +2991,20 @@
        "price": "$15/$13.50 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnuu6u6xm07mx0im09psu",
        "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min</p><p>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p>"
+      },
+      {
+       "id": "cmxtbjs0hcuq708n3a2lvvikj",
+       "title": "The Debut",
+       "subtitle": null,
+       "startsAt": "2026-12-26T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007247073029?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxtapbb0crdz07n2zjg1shys",
+       "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut3"
       },
       {
        "id": "cmxgd53oq4gm907n01iy2stn4",
