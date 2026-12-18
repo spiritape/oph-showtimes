@@ -1,8 +1,8 @@
 {
- "lastReadCount": 62,
+ "lastReadCount": 63,
  "lastPublish": {
-  "scheduleHash": "63c708836b62466d05ef097200781329875f8d9e3654c71d141a8a842d6ab207",
-  "publishedAt": "2026-12-18T18:19:27.588Z"
+  "scheduleHash": "fcaf9baf9643b600336b5970e01d01f721f158f915dd4b566a25aaf04beef1e8",
+  "publishedAt": "2026-12-18T18:23:41.928Z"
  },
  "seen": {
   "titles": {
@@ -7875,6 +7875,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
        "infoHtml": "<p>LIVE ACTION &amp; ANIMATION: ALL-DAY FILM FESTIVAL PASS</p><p>BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.</p><p>Saturday, January 9, will spotlight  live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-documentary"
+      }
+     ]
+    }
+   },
+   "the invite": {
+    "lastShowtime": "2026-12-27T00:15:00.000Z",
+    "title": {
+     "key": "the invite",
+     "slug": "the-invite",
+     "name": "The Invite",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Olivia Wilde",
+     "starring": "Seth Rogan, Olivia Wilde, Penelope Cruz, Edward Norton",
+     "runtime": "1hr 47min",
+     "rating": "R",
+     "synopsis": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+     "about": [
+      {
+       "text": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmr9h6w1bbgzr07mva2gltcnw",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-invite",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxtbf96ycpb808n3k6fg1kkc",
+       "title": "The Invite",
+       "subtitle": null,
+       "startsAt": "2026-12-27T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007246613655?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmr9h6w1bbgzr07mva2gltcnw",
+       "infoHtml": "<p>Year: 2026<br>Director: Olivia Wilde<br>Starring: Seth Rogan, Olivia Wilde, Penelope Cruz, Edward Norton<br>Running Time: 1hr 47min<br>Rated: R</p><p>Joe and Angela&#39;s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-invite"
       }
      ]
     }
