@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "14a9195a8cac29dd064e1998d372b754e9e357e5ad8ab629a2212096d6dfa300",
-  "publishedAt": "2026-12-18T18:17:25.997Z"
+  "scheduleHash": "63c708836b62466d05ef097200781329875f8d9e3654c71d141a8a842d6ab207",
+  "publishedAt": "2026-12-18T18:19:27.588Z"
  },
  "seen": {
   "titles": {
@@ -3862,7 +3862,7 @@
     }
    },
    "club kid": {
-    "lastShowtime": "2026-12-20T02:45:00.000Z",
+    "lastShowtime": "2026-12-30T00:30:00.000Z",
     "title": {
      "key": "club kid",
      "slug": "club-kid",
@@ -3996,6 +3996,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwtts8hq90vo07n1olyifg1l",
        "infoHtml": "<p>Year: 2026<br>Director: Jordan Firstman<br>Starring: Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste<br>Running Time: 2hr 2min<br>Rated: R</p><p>In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid"
+      },
+      {
+       "id": "cmxtb9clxdmhn07n2syti97vk",
+       "title": "Club Kid",
+       "subtitle": null,
+       "startsAt": "2026-12-30T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007246504328?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmwtts8hq90vo07n1olyifg1l",
+       "infoHtml": "<p>Year: 2026<br>Director: Jordan Firstman<br>Starring: Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste<br>Running Time: 2hr 2min<br>Rated: R</p><p>In Jordan Firstman’s critically acclaimed feature debut, a hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/club-kid2"
       }
      ]
     }
