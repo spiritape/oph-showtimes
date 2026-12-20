@@ -2,7 +2,7 @@
  "lastReadCount": 59,
  "lastPublish": {
   "scheduleHash": "5b0f4b13a7b97a5af645f03447335d3e759462424d36337cb785359417c464a0",
-  "publishedAt": "2026-12-20T01:19:20.749Z"
+  "publishedAt": "2026-12-20T06:06:27.189Z"
  },
  "seen": {
   "titles": {
@@ -233,86 +233,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/digger"
       }
      ]
-    }
-   },
-   "primetime": {
-    "lastShowtime": "2026-10-21T02:00:00.000Z",
-    "title": {
-     "key": "primetime",
-     "slug": "primetime",
-     "name": "Primetime",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Lance Oppenheim",
-     "runtime": "1hr 50min",
-     "rating": "R",
-     "synopsis": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtvknwq64yvs07n1gzyziz4j",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmtvkqhk652n307n14x7ui2se",
-       "title": "Primetime",
-       "subtitle": null,
-       "startsAt": "2026-10-10T02:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1119?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtvknwq64yvs07n1gzyziz4j",
-       "infoHtml": "<p>Year: 2026<br>Director: Lance Oppenheim<br>Starring: Robert Pattinson, Merritt Wever, Skyler Gisondo, Phoebe Bridgers, Matthew Maher, Bokeem Woodbine<br>Running Time: 1hr 50min</p><p>Rated: R</p><p>In 2006, To Catch a Predator host Chris Hansen sets out to make television history.</p>"
-      },
-      {
-       "id": "cmtvkv0n358q807n143m6fcfv",
-       "title": "Primetime",
-       "subtitle": null,
-       "startsAt": "2026-10-11T02:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1120?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtvknwmc4yvc07n1r0v35re3",
-       "infoHtml": "<p>Year: 2026<br>Director: Lance Oppenheim<br>Starring: Robert Pattinson, Merritt Wever, Skyler Gisondo, Phoebe Bridgers, Matthew Maher, Bokeem Woodbine<br>Running Time: 1hr 50min</p><p>Rated: R</p><p>In 2006, To Catch a Predator host Chris Hansen sets out to make television history.</p>"
-      },
-      {
-       "id": "cmv5iwv48c2n607k65gmx7i48",
-       "title": "Primetime",
-       "subtitle": null,
-       "startsAt": "2026-10-17T04:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1184?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtvknwq64yvs07n1gzyziz4j",
-       "infoHtml": "<p>Year: 2026<br>Director: Lance Oppenheim<br>Starring: Robert Pattinson, Merritt Wever, Skyler Gisondo, Phoebe Bridgers, Matthew Maher, Bokeem Woodbine<br>Running Time: 1hr 50min</p><p>Rated: R</p><p>In 2006, To Catch a Predator host Chris Hansen sets out to make television history.</p>"
-      },
-      {
-       "id": "cmve77dtkhm9q07mvebbq8x0v",
-       "title": "Primetime",
-       "subtitle": null,
-       "startsAt": "2026-10-21T02:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1197?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtvknwq64yvs07n1gzyziz4j",
-       "infoHtml": "<p>Year: 2026<br>Director: Lance Oppenheim<br>Starring: Robert Pattinson, Merritt Wever, Skyler Gisondo, Phoebe Bridgers, Matthew Maher, Bokeem Woodbine<br>Running Time: 1hr 50min</p><p>Rated: R</p><p>In 2006, To Catch a Predator host Chris Hansen sets out to make television history.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "take me home": {
