@@ -1,8 +1,8 @@
 {
- "lastReadCount": 52,
+ "lastReadCount": 53,
  "lastPublish": {
-  "scheduleHash": "e874ff28c0bd92a59d6b58e897dbb574597a4ead5846a0c659f1f0b860ebe2aa",
-  "publishedAt": "2026-12-21T22:55:29.482Z"
+  "scheduleHash": "edb1bd511c4836260df1c8b41b137f4eeaabc391d208977f1c6dde37779ee826",
+  "publishedAt": "2026-12-21T23:13:34.194Z"
  },
  "seen": {
   "titles": {
@@ -971,7 +971,7 @@
     }
    },
    "the bend in the river": {
-    "lastShowtime": "2026-10-28T23:30:00.000Z",
+    "lastShowtime": "2027-01-14T00:30:00.000Z",
     "title": {
      "key": "the bend in the river",
      "slug": "the-bend-in-the-river",
@@ -981,10 +981,22 @@
      "isFilm": true,
      "year": "2025",
      "director": "Robb Moss",
+     "starring": null,
      "runtime": "1hr 22min",
      "rating": null,
      "synopsis": "The Bend in the River chronicles five close friends over nearly fifty years. Starting in 1978, director Robb Moss documents his friend’s outdoor rent-free life during one clothing-optional rafting trip through the Grand Canyon. In 2003, he filmed his friends again coming to terms with their transition from being young and carefree to responsible and middle-aged. Now, in 2025, Moss finds his friends in their 70s grappling with the choices they’ve made as individuals and as a generation. Cathy, Barry, Jim, Danny, and Jeff have lived most of their lives. They’ve held jobs, been married, had children, seen those children married, divorced, remarried, helped raise grandchildren, dreamt, suffered, succeeded and survived. The film interweaves moments from the distant past with those of the recent present, taking viewers back-and-forth through time and inviting candid reflections on what it means to live and grow old.",
+     "about": [
+      {
+       "text": "Post screening Q&A with director Robb Moss",
+       "highlight": true
+      },
+      {
+       "text": "The Bend in the River chronicles five close friends over nearly fifty years. Starting in 1978, director Robb Moss documents his friend’s outdoor rent-free life during one clothing-optional rafting trip through the Grand Canyon. In 2003, he filmed his friends again coming to terms with their transition from being young and carefree to responsible and middle-aged. Now, in 2025, Moss finds his friends in their 70s grappling with the choices they’ve made as individuals and as a generation. Cathy, Barry, Jim, Danny, and Jeff have lived most of their lives. They’ve held jobs, been married, had children, seen those children married, divorced, remarried, helped raise grandchildren, dreamt, suffered, succeeded and survived. The film interweaves moments from the distant past with those of the recent present, taking viewers back-and-forth through time and inviting candid reflections on what it means to live and grow old.",
+       "highlight": false
+      }
+     ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkera5s407lnj8sv60vv",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-bend-in-the-river",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -999,16 +1011,22 @@
        "price": "$15/$13.50 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkera5s407lnj8sv60vv",
        "infoHtml": "<p>Year: 2025<br>Director: Robb Moss<br>Running Time: 1hr 22min</p><p><strong>Post screening Q&amp;A with director Robb Moss</strong></p><p>The Bend in the River chronicles five close friends over nearly fifty years. Starting in 1978, director Robb Moss documents his friend’s outdoor rent-free life during one clothing-optional rafting trip through the Grand Canyon. In 2003, he filmed his friends again coming to terms with their transition from being young and carefree to responsible and middle-aged. Now, in 2025, Moss finds his friends in their 70s grappling with the choices they’ve made as individuals and as a generation. Cathy, Barry, Jim, Danny, and Jeff have lived most of their lives. They’ve held jobs, been married, had children, seen those children married, divorced, remarried, helped raise grandchildren, dreamt, suffered, succeeded and survived. The film interweaves moments from the distant past with those of the recent present, taking viewers back-and-forth through time and inviting candid reflections on what it means to live and grow old.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "The Bend in the River chronicles five close friends over nearly fifty years. Starting in 1978, director Robb Moss documents his friend’s outdoor rent-free life during one clothing-optional rafting trip through the Grand Canyon. In 2003, he filmed his friends again coming to terms with their transition from being young and carefree to responsible and middle-aged. Now, in 2025, Moss finds his friends in their 70s grappling with the choices they’ve made as individuals and as a generation. Cathy, Barry, Jim, Danny, and Jeff have lived most of their lives. They’ve held jobs, been married, had children, seen those children married, divorced, remarried, helped raise grandchildren, dreamt, suffered, succeeded and survived. The film interweaves moments from the distant past with those of the recent present, taking viewers back-and-forth through time and inviting candid reflections on what it means to live and grow old.",
-       "highlight": false
+       "id": "cmxxw4taga4vl07lkwromhun5",
+       "title": "The Bend in the River",
+       "subtitle": null,
+       "startsAt": "2027-01-14T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007685154342?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkera5s407lnj8sv60vv",
+       "infoHtml": "<p>Year: 2025<br>Director: Robb Moss<br>Running Time: 1hr 22min</p><p><strong>Post screening Q&amp;A with director Robb Moss</strong></p><p>The Bend in the River chronicles five close friends over nearly fifty years. Starting in 1978, director Robb Moss documents his friend’s outdoor rent-free life during one clothing-optional rafting trip through the Grand Canyon. In 2003, he filmed his friends again coming to terms with their transition from being young and carefree to responsible and middle-aged. Now, in 2025, Moss finds his friends in their 70s grappling with the choices they’ve made as individuals and as a generation. Cathy, Barry, Jim, Danny, and Jeff have lived most of their lives. They’ve held jobs, been married, had children, seen those children married, divorced, remarried, helped raise grandchildren, dreamt, suffered, succeeded and survived. The film interweaves moments from the distant past with those of the recent present, taking viewers back-and-forth through time and inviting candid reflections on what it means to live and grow old.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-bend-in-the-river"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "jean-michel": {
@@ -6189,7 +6207,7 @@
        "livestreamUrl": null,
        "price": "REGISTRATION REQUIRED",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahv7wf1tp07ljlfshezza",
-       "infoHtml": "<p>Year: 2015<br>Director: Sean Baker<br>Starring: Kitana Kiki Rodriguez, Mya Taylor, Karren Karagulian<br>Running Time: 1hr 28min</p><p>A hooker tears through Tinseltown on Christmas Eve searching for the pimp who broke her heart.</p><p> </p>",
+       "infoHtml": "<p>Year: 2015<br>Director: Sean Baker<br>Starring: Kitana Kiki Rodriguez, Mya Taylor, Karren Karagulian<br>Running Time: 1hr 28min</p><p>A hooker tears through Tinseltown on Christmas Eve searching for the pimp who broke her heart.</p><p></p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/tangerine"
       }
      ]
