@@ -1,8 +1,8 @@
 {
- "lastReadCount": 53,
+ "lastReadCount": 54,
  "lastPublish": {
-  "scheduleHash": "edb1bd511c4836260df1c8b41b137f4eeaabc391d208977f1c6dde37779ee826",
-  "publishedAt": "2026-12-21T23:13:34.194Z"
+  "scheduleHash": "699372d81d4d9b95a4a1d22fd0a8990e342865b66816aa0f49fcbf2bca85cf63",
+  "publishedAt": "2026-12-21T23:15:35.493Z"
  },
  "seen": {
   "titles": {
@@ -1831,86 +1831,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/fjord"
       }
      ]
-    }
-   },
-   "sense and sensibility": {
-    "lastShowtime": "2026-10-22T23:15:00.000Z",
-    "title": {
-     "key": "sense and sensibility",
-     "slug": "sense-and-sensibility",
-     "name": "Sense and Sensibility",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Georgia Oakley",
-     "runtime": "2hr 11min",
-     "rating": "PG",
-     "synopsis": "An irresistible new take on Jane Austen's iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuu8zryz5k0n07n3dpysrh23",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmuu921ys6nkc07lh8ahymjd9",
-       "title": "Sense and Sensibility",
-       "subtitle": null,
-       "startsAt": "2026-10-14T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1172?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuu8zryz5k0n07n3dpysrh23",
-       "infoHtml": "<p>Year: 2026<br>Director: Georgia Oakley<br>Starring: Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, George MacKay, Frank Dillane<br>Running Time: 2hr 11min</p><p>Rated: PG</p><p>An irresistible new take on Jane Austen&#39;s iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood.</p>"
-      },
-      {
-       "id": "cmuu96bsj6q4407lhc5wguzuj",
-       "title": "Sense and Sensibility",
-       "subtitle": null,
-       "startsAt": "2026-10-19T01:45:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1174?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuu8zrwa6mm807lhdidtdvji",
-       "infoHtml": "<p>Year: 2026<br>Director: Georgia Oakley<br>Starring: Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, George MacKay, Frank Dillane<br>Running Time: 2hr 11min</p><p>Rated: PG</p><p>An irresistible new take on Jane Austen&#39;s iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood.</p>"
-      },
-      {
-       "id": "cmve74q8shl8z07mvn4c8ci2r",
-       "title": "Sense and Sensibility",
-       "subtitle": null,
-       "startsAt": "2026-10-20T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1196?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuu8zryz5k0n07n3dpysrh23",
-       "infoHtml": "<p>Year: 2026<br>Director: Georgia Oakley<br>Starring: Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, George MacKay, Frank Dillane<br>Running Time: 2hr 11min</p><p>Rated: PG</p><p>An irresistible new take on Jane Austen&#39;s iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood.</p>"
-      },
-      {
-       "id": "cmviqfrbu8nw507mxe1nsxrfv",
-       "title": "Sense and Sensibility",
-       "subtitle": null,
-       "startsAt": "2026-10-22T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1225?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuu8zryz5k0n07n3dpysrh23",
-       "infoHtml": "<p>Year: 2026<br>Director: Georgia Oakley<br>Starring: Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, George MacKay, Frank Dillane<br>Running Time: 2hr 11min</p><p>Rated: PG</p><p>An irresistible new take on Jane Austen&#39;s iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "An irresistible new take on Jane Austen's iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "possible love": {
@@ -7787,6 +7707,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmr9h6w1bbgzr07mva2gltcnw",
        "infoHtml": "<p>Year: 2026<br>Director: Olivia Wilde<br>Starring: Seth Rogan, Olivia Wilde, Penelope Cruz, Edward Norton<br>Running Time: 1hr 47min<br>Rated: R</p><p>Joe and Angela&#39;s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-invite"
+      }
+     ]
+    }
+   },
+   "bunker": {
+    "lastShowtime": "2027-01-13T03:00:00.000Z",
+    "title": {
+     "key": "bunker",
+     "slug": "bunker",
+     "name": "Bunker",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Florian Zeller",
+     "starring": "Javier Bardem, Penelope Cruz, Stephen Graham, Paul Dano",
+     "runtime": "1hr 59min",
+     "rating": "R",
+     "synopsis": "When an architect accepts a controversial project to build a survivalist bunker for a tech billionaire, his wife starts to question their 17-year marriage.",
+     "about": [
+      {
+       "text": "When an architect accepts a controversial project to build a survivalist bunker for a tech billionaire, his wife starts to question their 17-year marriage.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxxvtc2j9rn007mtf54q1if8",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/bunker",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmxxw6v1ya9hh07lktmj2wqx4",
+       "title": "Bunker",
+       "subtitle": null,
+       "startsAt": "2027-01-13T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007685480317?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxxvtc2j9rn007mtf54q1if8",
+       "infoHtml": "<p>Year: 2026<br>Director: Florian Zeller<br>Starring: Javier Bardem, Penelope Cruz, Stephen Graham, Paul Dano<br>Running Time: 1hr 59min<br>Rated: R</p><p>When an architect accepts a controversial project to build a survivalist bunker for a tech billionaire, his wife starts to question their 17-year marriage.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/bunker"
       }
      ]
     }
