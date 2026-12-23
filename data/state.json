@@ -1,8 +1,8 @@
 {
- "lastReadCount": 54,
+ "lastReadCount": 55,
  "lastPublish": {
-  "scheduleHash": "b2735e0d577bd7cfe53c9dcdca7ebce529dddc17e0fb9847afb16814593e8a30",
-  "publishedAt": "2026-12-23T16:17:22.069Z"
+  "scheduleHash": "81e557ae4193800a833c747a36d4ab0ab0fe13b2630a173bff5e2eb5d6ac0304",
+  "publishedAt": "2026-12-23T16:19:20.148Z"
  },
  "seen": {
   "titles": {
@@ -7783,6 +7783,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxxvtc2j9rn007mtf54q1if8",
        "infoHtml": "<p>Year: 2026<br>Director: Florian Zeller<br>Starring: Javier Bardem, Penelope Cruz, Stephen Graham, Paul Dano<br>Running Time: 1hr 59min<br>Rated: R</p><p>When an architect accepts a controversial project to build a survivalist bunker for a tech billionaire, his wife starts to question their 17-year marriage.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/bunker"
+      }
+     ]
+    }
+   },
+   "phantom thread": {
+    "lastShowtime": "2026-12-31T22:00:00.000Z",
+    "title": {
+     "key": "phantom thread",
+     "slug": "phantom-thread",
+     "name": "Phantom Thread",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2017",
+     "director": "Paul Thomas Anderson",
+     "starring": "Daniel Day-Lewis, Vicky Krieps, Lesley Manville",
+     "runtime": "2hr 10min",
+     "rating": "R",
+     "synopsis": "Set in 1950s London, Reynolds Woodcock is a renowned dressmaker whose fastidious life is disrupted by a young, strong-willed woman, Alma, who becomes his muse and lover.",
+     "about": [
+      {
+       "text": "Set in 1950s London, Reynolds Woodcock is a renowned dressmaker whose fastidious life is disrupted by a young, strong-willed woman, Alma, who becomes his muse and lover.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmjhb7l374upu07lm06tcurtg",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/phantom-thread",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy0c7uyxsi4z07loforfzpv3",
+       "title": "Phantom Thread",
+       "subtitle": null,
+       "startsAt": "2026-12-31T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1374?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": null,
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmjhb7l374upu07lm06tcurtg",
+       "infoHtml": "<p>Year: 2017<br>Director: Paul Thomas Anderson<br>Starring: Daniel Day-Lewis, Vicky Krieps, Lesley Manville<br>Running Time: 2hr 10min<br>Rated: R</p><p>Set in 1950s London, Reynolds Woodcock is a renowned dressmaker whose fastidious life is disrupted by a young, strong-willed woman, Alma, who becomes his muse and lover.</p><p> </p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/phantom-thread"
       }
      ]
     }
