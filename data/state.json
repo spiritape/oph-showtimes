@@ -1,8 +1,8 @@
 {
- "lastReadCount": 53,
+ "lastReadCount": 54,
  "lastPublish": {
-  "scheduleHash": "56a8449610bf6ce2ce6471bf918ee130757c1c1f2a17d4cff8c47981f51f0b41",
-  "publishedAt": "2026-12-23T09:47:59.885Z"
+  "scheduleHash": "b2735e0d577bd7cfe53c9dcdca7ebce529dddc17e0fb9847afb16814593e8a30",
+  "publishedAt": "2026-12-23T16:17:22.069Z"
  },
  "seen": {
   "titles": {
@@ -2112,7 +2112,7 @@
     }
    },
    "wild horse nine": {
-    "lastShowtime": "2026-12-22T00:15:00.000Z",
+    "lastShowtime": "2026-12-27T22:45:00.000Z",
     "title": {
      "key": "wild horse nine",
      "slug": "wild-horse-nine",
@@ -2293,6 +2293,20 @@
        "startsAt": "2026-12-22T00:15:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1370?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtlukx34iz8q07n3ftan7gia",
+       "infoHtml": "<p>Year: 2026<br>Director: Martin McDonagh<br>Starring: John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailin Salas, Tom Waits, Parker Posey<br>Running Time: 1hr 58min<br>Rated: R</p><p>Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their bureau chief, MJ (Steve Buscemi). Amongst the Island&#39;s iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris&#39;s newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/wild-horse-nine"
+      },
+      {
+       "id": "cmy0c41ljrhj007n6j0of3b3f",
+       "title": "Wild Horse Nine",
+       "subtitle": null,
+       "startsAt": "2026-12-27T22:45:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1376?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$13.50/$12 (senior 60+)",
