@@ -2,7 +2,7 @@
  "lastReadCount": 64,
  "lastPublish": {
   "scheduleHash": "201a312b61d7e683291950662cd46e196ed4dc7c78f4323328caf4688989aa5f",
-  "publishedAt": "2026-12-23T18:53:26.369Z"
+  "publishedAt": "2026-12-23T22:48:57.219Z"
  },
  "seen": {
   "titles": {
@@ -2634,47 +2634,6 @@
      "about": [
       {
        "text": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "kiki’s delivery service": {
-    "lastShowtime": "2026-10-24T19:00:00.000Z",
-    "title": {
-     "key": "kiki’s delivery service",
-     "slug": "kikis-delivery-service",
-     "name": "Kiki’s Delivery Service",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1989",
-     "director": "Hayao Miyazaki",
-     "runtime": "1hr 43min",
-     "rating": "G",
-     "synopsis": "Along with her black cat Jiji, Kiki settles in a seaside town and starts a high-flying delivery service. Here begins her magical encounter with independence and responsibility, making lifelong friends and finding her place in the world.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/ZL0isbdiQRiAgHy8sWKE",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmviiddfrqvkg07n3gu2rkpsd",
-       "title": "Kiki’s Delivery Service",
-       "subtitle": null,
-       "startsAt": "2026-10-24T19:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1200?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/ZL0isbdiQRiAgHy8sWKE",
-       "infoHtml": "<p>Year: 1989<br>Director: Hayao Miyazaki<br>Starring: Kirsten Dunst, Minami Takayama, Rei Sakuma<br>Running Time: 1hr 43min</p><p>Rated: G</p><p>Along with her black cat Jiji, Kiki settles in a seaside town and starts a high-flying delivery service. Here begins her magical encounter with independence and responsibility, making lifelong friends and finding her place in the world.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Along with her black cat Jiji, Kiki settles in a seaside town and starts a high-flying delivery service. Here begins her magical encounter with independence and responsibility, making lifelong friends and finding her place in the world.",
        "highlight": false
       }
      ],
