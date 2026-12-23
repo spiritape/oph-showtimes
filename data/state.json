@@ -1,8 +1,8 @@
 {
- "lastReadCount": 60,
+ "lastReadCount": 61,
  "lastPublish": {
-  "scheduleHash": "c5b57af92602de1ac8bed7824003d3264ac7e80aa945cf9e4bbdc6099ff11a9c",
-  "publishedAt": "2026-12-23T16:57:25.469Z"
+  "scheduleHash": "4b1d3044e91c668aee5221d1e95c3af96801687db6fac85b97cc7ac71e9f084f",
+  "publishedAt": "2026-12-23T17:01:26.633Z"
  },
  "seen": {
   "titles": {
@@ -2682,7 +2682,7 @@
     }
    },
    "tender loving care": {
-    "lastShowtime": "2026-11-10T00:30:00.000Z",
+    "lastShowtime": "2027-01-09T00:30:00.000Z",
     "title": {
      "key": "tender loving care",
      "slug": "tender-loving-care",
@@ -2692,10 +2692,18 @@
      "isFilm": true,
      "year": "2026",
      "director": "Mike Leigh",
+     "starring": "Marion Bailey, Paul Jesson, Kate O'Flynn",
      "runtime": "1hr 47min",
      "rating": "R",
-     "synopsis": "The acclaimed final film from celebrated British auteur Mike Leigh, starring Kate O’Flynn in the follow up to her Emmy-nominated role in WIDOW’S BAY. When Amy’s (O’Flynn) marriage goes south, she moves back in with her best friend and colleague, Rosie (Alice Bailey Johnson). After dealing with anger and resentment all day as social workers, there’s nothing the two friends enjoy more than winding down together over a bottle of wine. But when Amy’s aging parents take a turn for the worse, they need each other’s support more than ever.",
+     "synopsis": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+     "about": [
+      {
+       "text": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+       "highlight": false
+      }
+     ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnus6twjp07n30mqkzdge",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/tender-loving-care",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -2710,16 +2718,22 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnus6twjp07n30mqkzdge",
        "infoHtml": "<p>Year: 2026<br>Director: Mike Leigh<br>Starring: Kate O&#39;Flynn, Alice Bailey Johnson, Marion Bailey, Paul Jesson<br>Running Time: 1hr 47min</p><p>Rated: R</p><p>The acclaimed final film from celebrated British auteur Mike Leigh, starring Kate O’Flynn in the follow up to her Emmy-nominated role in WIDOW’S BAY. When Amy’s (O’Flynn) marriage goes south, she moves back in with her best friend and colleague, Rosie (Alice Bailey Johnson). After dealing with anger and resentment all day as social workers, there’s nothing the two friends enjoy more than winding down together over a bottle of wine. But when Amy’s aging parents take a turn for the worse, they need each other’s support more than ever. </p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "The acclaimed final film from celebrated British auteur Mike Leigh, starring Kate O’Flynn in the follow up to her Emmy-nominated role in WIDOW’S BAY. When Amy’s (O’Flynn) marriage goes south, she moves back in with her best friend and colleague, Rosie (Alice Bailey Johnson). After dealing with anger and resentment all day as social workers, there’s nothing the two friends enjoy more than winding down together over a bottle of wine. But when Amy’s aging parents take a turn for the worse, they need each other’s support more than ever.",
-       "highlight": false
+       "id": "cmy0dncmqvqq807lon8mvfb8s",
+       "title": "Tender Loving Care",
+       "subtitle": null,
+       "startsAt": "2027-01-09T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1379?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijnus6twjp07n30mqkzdge",
+       "infoHtml": "<p>Year: 2026<br>Director: Mike Leigh<br>Starring: Marion Bailey, Paul Jesson, Kate O&#39;Flynn<br>Running Time: 1hr 47min<br>Rated: R</p><p>Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy&#39;s aging parents worry about her happiness while dealing with their own crisis.</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/tender-loving-care"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "the debut": {
