@@ -1,8 +1,8 @@
 {
- "lastReadCount": 58,
+ "lastReadCount": 59,
  "lastPublish": {
-  "scheduleHash": "9fbb707529b8fa5d6e0d489e8047bfb22dc945e93f68ead5945d7d838713f03b",
-  "publishedAt": "2026-12-23T16:39:22.391Z"
+  "scheduleHash": "f8aaf9a41803af383b0da1d4f8389ae17438c132a9b9ff06cb3d7809e33de278",
+  "publishedAt": "2026-12-23T16:51:31.585Z"
  },
  "seen": {
   "titles": {
@@ -2915,20 +2915,28 @@
     }
    },
    "iron boy": {
-    "lastShowtime": "2026-11-11T23:00:00.000Z",
+    "lastShowtime": "2027-01-08T23:00:00.000Z",
     "title": {
      "key": "iron boy",
      "slug": "iron-boy",
      "name": "Iron Boy",
      "subtitle": null,
-     "category": "film",
+     "category": null,
      "isFilm": true,
      "year": "2026",
      "director": "Louis Clichy",
+     "starring": "Gary Clichy, Rod Paradot, Dimitri Colas",
      "runtime": "1hr 30min",
      "rating": null,
      "synopsis": "In this stunning, hand-painted watercolor animation from France, Christophe, a 10-year-old boy, with balance issues, navigates life in an orthopedic brace while his family’s struggling farm faces modernization. Torn between his love of music and mending ties with his distant father, he weighs his future.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmviprmid74ns07n3wg2efuxy",
+     "about": [
+      {
+       "text": "In this stunning, hand-painted watercolor animation from France, Christophe, a 10-year-old boy, with balance issues, navigates life in an orthopedic brace while his family’s struggling farm faces modernization. Torn between his love of music and mending ties with his distant father, he weighs his future.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0d5gh7uc9e07n675dj2nud",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/iron-boy",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -2943,16 +2951,22 @@
        "price": "$13.50/$12 (child 12 & under - senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmviprmid74ns07n3wg2efuxy",
        "infoHtml": "<p>Year: 2026<br>Director: Louis Clichy<br>Starring: Gary Clichy, Rod Paradot, Dimitri Colas<br>Running Time: 1hr 30min</p><p>In this stunning, hand-painted watercolor animation from France, Christophe, a 10-year-old boy, with balance issues, navigates life in an orthopedic brace while his family’s struggling farm faces modernization. Torn between his love of music and mending ties with his distant father, he weighs his future.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "In this stunning, hand-painted watercolor animation from France, Christophe, a 10-year-old boy, with balance issues, navigates life in an orthopedic brace while his family’s struggling farm faces modernization. Torn between his love of music and mending ties with his distant father, he weighs his future.",
-       "highlight": false
+       "id": "cmy0dafkqvbj907lo1pu8kxqr",
+       "title": "Iron Boy",
+       "subtitle": null,
+       "startsAt": "2027-01-08T23:00:00.000Z",
+       "category": null,
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007768641053?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0d5gh7uc9e07n675dj2nud",
+       "infoHtml": "<p>Year: 2026<br>Director: Louis Clichy<br>Starring: Gary Clichy, Rod Paradot, Dimitri Colas<br>Running Time: 1hr 30min</p><p>In this stunning, hand-painted watercolor animation from France, Christophe, a 10-year-old boy, with balance issues, navigates life in an orthopedic brace while his family’s struggling farm faces modernization. Torn between his love of music and mending ties with his distant father, he weighs his future.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/iron-boy"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "diary of a chambermaid": {
@@ -7949,7 +7963,7 @@
        "livestreamUrl": null,
        "price": "REGISTRATION REQUIRED",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmkzt3h7u2rom08lo4oby890i",
-       "infoHtml": "<p>Year: 1997                   <br>Director: Paul Thomas Anderson</p><p>Starring: Mark Wahlberg, Julianne Moore, Burt Reynolds, Luis Guzman, John C. Reilly, Heather Graham, Don Cheadle, William H. Macy<br>Running Time: 2hr 35min</p><p> </p><p>A well-endowed busboy is taken in by a tight-knit group of 1970s porn actors and transforms himself into skin flick celebrity Dirk Diggler.</p><p> </p>",
+       "infoHtml": "<p>Year: 1997<br>Director: Paul Thomas Anderson<br>Starring: Mark Wahlberg, Julianne Moore, Burt Reynolds, Luis Guzman, John C. Reilly, Heather Graham, Don Cheadle, William H. Macy<br>Running Time: 2hr 35min</p><p>A well-endowed busboy is taken in by a tight-knit group of 1970s porn actors and transforms himself into skin flick celebrity Dirk Diggler.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/boogie-nights"
       }
      ]
