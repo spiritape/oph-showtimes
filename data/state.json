@@ -1,8 +1,8 @@
 {
- "lastReadCount": 55,
+ "lastReadCount": 56,
  "lastPublish": {
-  "scheduleHash": "5e5670fc2ea3ed32a3f86e7a9934143e1fef51a32bffb16c7fbc84084963225e",
-  "publishedAt": "2026-12-23T16:21:20.837Z"
+  "scheduleHash": "3e618995ed182b29dafd53e77026c0aedd58d10761e1578e90d4eb076faacfb2",
+  "publishedAt": "2026-12-23T16:29:18.229Z"
  },
  "seen": {
   "titles": {
@@ -7825,6 +7825,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmjhb7l374upu07lm06tcurtg",
        "infoHtml": "<p>Year: 2017<br>Director: Paul Thomas Anderson<br>Starring: Daniel Day-Lewis, Vicky Krieps, Lesley Manville<br>Running Time: 2hr 10min<br>Rated: R</p><p>Set in 1950s London, Reynolds Woodcock is a renowned dressmaker whose fastidious life is disrupted by a young, strong-willed woman, Alma, who becomes his muse and lover.</p><p> </p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/phantom-thread"
+      }
+     ]
+    }
+   },
+   "when harry met sally...": {
+    "lastShowtime": "2026-12-31T20:00:00.000Z",
+    "title": {
+     "key": "when harry met sally...",
+     "slug": "when-harry-met-sally",
+     "name": "When Harry Met Sally...",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1989",
+     "director": "Rob Reiner",
+     "starring": "Billy Crystal, Meg Ryan, Carrie Fisher, Bruno Kirby",
+     "runtime": "1hr 35min",
+     "rating": null,
+     "synopsis": "Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.",
+     "about": [
+      {
+       "text": "Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0cgobxt0zf07lor1bmykqo",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/when-harry-met-sally",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy0ccv96s5hc07n6tq4ajgrc",
+       "title": "When Harry Met Sally...",
+       "subtitle": null,
+       "startsAt": "2026-12-31T20:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1375?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0cgobxt0zf07lor1bmykqo",
+       "infoHtml": "<p>Year: 1989<br>Director: Rob Reiner<br>Starring: Billy Crystal, Meg Ryan, Carrie Fisher, Bruno Kirby<br>Running Time: 1hr 35min </p><p>Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/when-harry-met-sally"
       }
      ]
     }
