@@ -1,8 +1,8 @@
 {
- "lastReadCount": 56,
+ "lastReadCount": 57,
  "lastPublish": {
-  "scheduleHash": "3e618995ed182b29dafd53e77026c0aedd58d10761e1578e90d4eb076faacfb2",
-  "publishedAt": "2026-12-23T16:29:18.229Z"
+  "scheduleHash": "ae386156cdfa6c84e4f7f5d82a927d71fd30553baa20ae2ff42bcd46f99b26f5",
+  "publishedAt": "2026-12-23T16:33:28.589Z"
  },
  "seen": {
   "titles": {
@@ -7867,6 +7867,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0cgobxt0zf07lor1bmykqo",
        "infoHtml": "<p>Year: 1989<br>Director: Rob Reiner<br>Starring: Billy Crystal, Meg Ryan, Carrie Fisher, Bruno Kirby<br>Running Time: 1hr 35min </p><p>Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/when-harry-met-sally"
+      }
+     ]
+    }
+   },
+   "dune: part three": {
+    "lastShowtime": "2027-01-01T00:30:00.000Z",
+    "title": {
+     "key": "dune: part three",
+     "slug": "dune-part-three",
+     "name": "Dune: Part Three",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Denis Villeneuve",
+     "starring": "Timothee Chalamet, Zendaya, Robert Pattinson, Rebecca Ferguson, Javier Bardem",
+     "runtime": "2hr 30min",
+     "rating": null,
+     "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
+     "about": [
+      {
+       "text": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0cgo9bt0z807lonuqn8npb",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/dune-part-three",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy0cmhgjsrck07n6tuh22v3h",
+       "title": "Dune: Part Three",
+       "subtitle": null,
+       "startsAt": "2027-01-01T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1377?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0cgo9bt0z807lonuqn8npb",
+       "infoHtml": "<p>Year: 2026<br>Director: Denis Villeneuve<br>Starring: Timothee Chalamet, Zendaya, Robert Pattinson, Rebecca Ferguson, Javier Bardem<br>Running Time: 2hr 30min</p><p>Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.</p><p>  </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/dune-part-three"
       }
      ]
     }
