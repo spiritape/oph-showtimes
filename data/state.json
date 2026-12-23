@@ -1,8 +1,8 @@
 {
- "lastReadCount": 61,
+ "lastReadCount": 62,
  "lastPublish": {
-  "scheduleHash": "2b1f6fe2467c9ce911abca353b2b443aeee1e14c498349a736732c53b3e91ae4",
-  "publishedAt": "2026-12-23T17:03:23.562Z"
+  "scheduleHash": "5dcb6453ee3765f4c65d93ef468c8ba977deee839f6cbe674d13ab79d3d63efa",
+  "publishedAt": "2026-12-23T18:33:26.596Z"
  },
  "seen": {
   "titles": {
@@ -3907,20 +3907,28 @@
     }
    },
    "all of a sudden": {
-    "lastShowtime": "2026-11-15T21:00:00.000Z",
+    "lastShowtime": "2027-01-14T23:30:00.000Z",
     "title": {
      "key": "all of a sudden",
      "slug": "all-of-a-sudden",
      "name": "All of a Sudden",
      "subtitle": null,
-     "category": "film",
+     "category": null,
      "isFilm": true,
      "year": "2026",
      "director": "Ryûsuke Hamaguchi",
+     "starring": "Virginie Efira, Tao Okamoto, Kyoto Nagatsuka",
      "runtime": "3hr 16min",
      "rating": "PG-13",
      "synopsis": "In Japan’s submission for Best International Feature Film at the Academy Awards, Ryûsuke Hamaguchi, the Academy Award-winning director of DRIVE MY CAR, decamps to France for this life-affirming tale about the resilience and patience required to truly care for another human being. Co-winners of the Best Actress Award at Cannes, Virginie Efira and Tao Okamoto star as a pair of unlikely friends, who, after a spontaneous encounter, quickly develop a deep and abiding intimacy. Marie-Lou (Efira) is the director of a nursing home in the Parisian suburbs and a devotee of an approach of caring for others, especially those with Alzheimer’s and dementia, called Humanitude, which requires continuous presence and risks the dangers of a more dynamic care unit. Her friendship with Mari (Okamoto), an avant-garde theater director, deepens her commitment to re-imagine elder care from a kinder, gentler place, resistant to the pressures to make the work fast and efficient and the patients docile and compliant.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijntoetwh607n37nxc36zx",
+     "about": [
+      {
+       "text": "In Japan’s submission for Best International Feature Film at the Academy Awards, Ryûsuke Hamaguchi, the Academy Award-winning director of DRIVE MY CAR, decamps to France for this life-affirming tale about the resilience and patience required to truly care for another human being. Co-winners of the Best Actress Award at Cannes, Virginie Efira and Tao Okamoto star as a pair of unlikely friends, who, after a spontaneous encounter, quickly develop a deep and abiding intimacy. Marie-Lou (Efira) is the director of a nursing home in the Parisian suburbs and a devotee of an approach of caring for others, especially those with Alzheimer’s and dementia, called Humanitude, which requires continuous presence and risks the dangers of a more dynamic care unit. Her friendship with Mari (Okamoto), an avant-garde theater director, deepens her commitment to re-imagine elder care from a kinder, gentler place, resistant to the pressures to make the work fast and efficient and the patients docile and compliant.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0gvfqx1eop07loniszlpj8",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/all-of-a-sudden",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -3935,16 +3943,22 @@
        "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvijntoetwh607n37nxc36zx",
        "infoHtml": "<p>Year: 2026<br>Director: Ryûsuke Hamaguchi<br>Starring: Virginie Efira, Tao Okamoto, Kyoto Nagatsuka<br>Running Time: 3hr 16min</p><p>Rated: PG-13</p><p>In Japan’s submission for Best International Feature Film at the Academy Awards, Ryûsuke Hamaguchi, the Academy Award-winning director of  DRIVE MY CAR, decamps to France for this life-affirming tale about the resilience and patience required to truly care for another human being. Co-winners of the Best Actress Award at Cannes, Virginie Efira and Tao Okamoto star as a pair of unlikely friends, who, after a spontaneous encounter, quickly develop a deep and abiding intimacy. Marie-Lou (Efira) is the director of a nursing home in the Parisian suburbs and a devotee of an approach of caring for others, especially those with Alzheimer’s and dementia, called Humanitude, which requires continuous presence and risks the dangers of a more dynamic care unit. Her friendship with Mari (Okamoto), an avant-garde theater director, deepens her commitment to re-imagine elder care from a kinder, gentler place, resistant to the pressures to make the work fast and efficient and the patients docile and compliant.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
+      },
       {
-       "text": "In Japan’s submission for Best International Feature Film at the Academy Awards, Ryûsuke Hamaguchi, the Academy Award-winning director of DRIVE MY CAR, decamps to France for this life-affirming tale about the resilience and patience required to truly care for another human being. Co-winners of the Best Actress Award at Cannes, Virginie Efira and Tao Okamoto star as a pair of unlikely friends, who, after a spontaneous encounter, quickly develop a deep and abiding intimacy. Marie-Lou (Efira) is the director of a nursing home in the Parisian suburbs and a devotee of an approach of caring for others, especially those with Alzheimer’s and dementia, called Humanitude, which requires continuous presence and risks the dangers of a more dynamic care unit. Her friendship with Mari (Okamoto), an avant-garde theater director, deepens her commitment to re-imagine elder care from a kinder, gentler place, resistant to the pressures to make the work fast and efficient and the patients docile and compliant.",
-       "highlight": false
+       "id": "cmy0gz5sj1hvz07lovv072rr8",
+       "title": "All of a Sudden",
+       "subtitle": null,
+       "startsAt": "2027-01-14T23:30:00.000Z",
+       "category": null,
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1380?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0gvfqx1eop07loniszlpj8",
+       "infoHtml": "<p>Year: 2026  <br>Director: Ryûsuke Hamaguchi<br>Starring: Virginie Efira, Tao Okamoto, Kyoto Nagatsuka<br>Running Time: 3hr 16min<br>Rated: PG-13</p><p>In Japan’s submission for Best International Feature Film at the Academy Awards, Ryûsuke Hamaguchi, the Academy Award-winning director of  DRIVE MY CAR, decamps to France for this life-affirming tale about the resilience and patience required to truly care for another human being. Co-winners of the Best Actress Award at Cannes, Virginie Efira and Tao Okamoto star as a pair of unlikely friends, who, after a spontaneous encounter, quickly develop a deep and abiding intimacy. Marie-Lou (Efira) is the director of a nursing home in the Parisian suburbs and a devotee of an approach of caring for others, especially those with Alzheimer’s and dementia, called Humanitude, which requires continuous presence and risks the dangers of a more dynamic care unit. Her friendship with Mari (Okamoto), an avant-garde theater director, deepens her commitment to re-imagine elder care from a kinder, gentler place, resistant to the pressures to make the work fast and efficient and the patients docile and compliant.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/all-of-a-sudden"
       }
-     ],
-     "sourceUrl": null
+     ]
     }
    },
    "ink": {
