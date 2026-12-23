@@ -2,7 +2,7 @@
  "lastReadCount": 53,
  "lastPublish": {
   "scheduleHash": "56a8449610bf6ce2ce6471bf918ee130757c1c1f2a17d4cff8c47981f51f0b41",
-  "publishedAt": "2026-12-23T02:27:25.697Z"
+  "publishedAt": "2026-12-23T09:47:59.885Z"
  },
  "seen": {
   "titles": {
@@ -306,42 +306,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/take-me-home"
       }
      ]
-    }
-   },
-   "john moreland": {
-    "lastShowtime": "2026-10-24T03:00:00.000Z",
-    "title": {
-     "key": "john moreland",
-     "slug": "john-moreland",
-     "name": "John Moreland",
-     "subtitle": null,
-     "category": "music",
-     "isFilm": false,
-     "year": null,
-     "director": null,
-     "runtime": null,
-     "rating": null,
-     "synopsis": null,
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmq6wtq4q25ar07mtlqnfbh09",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmq6wq10923hi07mtf9zyhivt",
-       "title": "John Moreland",
-       "subtitle": null,
-       "startsAt": "2026-10-24T03:00:00.000Z",
-       "category": "music",
-       "ticketUrl": "https://www.ticketweb.com/event/john-moreland-ojai-playhouse-tickets/14970423",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$40",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmq6wtq4q25ar07mtlqnfbh09",
-       "infoHtml": "<p> </p>"
-      }
-     ],
-     "starring": null,
-     "about": [],
-     "sourceUrl": null
     }
    },
    "my undesirable friends: part 2 - exile (chapters 1-3)": {
