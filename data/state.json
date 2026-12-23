@@ -1,8 +1,8 @@
 {
- "lastReadCount": 59,
+ "lastReadCount": 60,
  "lastPublish": {
-  "scheduleHash": "f8aaf9a41803af383b0da1d4f8389ae17438c132a9b9ff06cb3d7809e33de278",
-  "publishedAt": "2026-12-23T16:51:31.585Z"
+  "scheduleHash": "c5b57af92602de1ac8bed7824003d3264ac7e80aa945cf9e4bbdc6099ff11a9c",
+  "publishedAt": "2026-12-23T16:57:25.469Z"
  },
  "seen": {
   "titles": {
@@ -7965,6 +7965,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmkzt3h7u2rom08lo4oby890i",
        "infoHtml": "<p>Year: 1997<br>Director: Paul Thomas Anderson<br>Starring: Mark Wahlberg, Julianne Moore, Burt Reynolds, Luis Guzman, John C. Reilly, Heather Graham, Don Cheadle, William H. Macy<br>Running Time: 2hr 35min</p><p>A well-endowed busboy is taken in by a tight-knit group of 1970s porn actors and transforms himself into skin flick celebrity Dirk Diggler.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/boogie-nights"
+      }
+     ]
+    }
+   },
+   "artificial": {
+    "lastShowtime": "2027-01-08T03:00:00.000Z",
+    "title": {
+     "key": "artificial",
+     "slug": "artificial",
+     "name": "Artificial",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Luca Guadagnino",
+     "starring": "Andrew Garfield, Yura Borisov, Monica Barbaro",
+     "runtime": "2hr 20min",
+     "rating": "PG-13",
+     "synopsis": "When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.",
+     "about": [
+      {
+       "text": "When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0dgd3hutfp07n6x2x3tmlb",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/artificial",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy0di0cevky607loh7wfjn0c",
+       "title": "Artificial",
+       "subtitle": null,
+       "startsAt": "2027-01-08T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1378?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0dgd3hutfp07n6x2x3tmlb",
+       "infoHtml": "<p>Year: 2026 <br>Director: Luca Guadagnino<br>Starring: Andrew Garfield, Yura Borisov, Monica Barbaro<br>Running Time: 2hr 20min<br>Rated: PG-13</p><p>When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/artificial"
       }
      ]
     }
