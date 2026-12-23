@@ -1,8 +1,8 @@
 {
- "lastReadCount": 57,
+ "lastReadCount": 58,
  "lastPublish": {
-  "scheduleHash": "ae386156cdfa6c84e4f7f5d82a927d71fd30553baa20ae2ff42bcd46f99b26f5",
-  "publishedAt": "2026-12-23T16:33:28.589Z"
+  "scheduleHash": "9fbb707529b8fa5d6e0d489e8047bfb22dc945e93f68ead5945d7d838713f03b",
+  "publishedAt": "2026-12-23T16:39:22.391Z"
  },
  "seen": {
   "titles": {
@@ -7909,6 +7909,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0cgo9bt0z807lonuqn8npb",
        "infoHtml": "<p>Year: 2026<br>Director: Denis Villeneuve<br>Starring: Timothee Chalamet, Zendaya, Robert Pattinson, Rebecca Ferguson, Javier Bardem<br>Running Time: 2hr 30min</p><p>Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.</p><p>  </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/dune-part-three"
+      }
+     ]
+    }
+   },
+   "boogie nights": {
+    "lastShowtime": "2027-01-01T03:15:00.000Z",
+    "title": {
+     "key": "boogie nights",
+     "slug": "boogie-nights",
+     "name": "Boogie Nights",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1997",
+     "director": "Paul Thomas Anderson",
+     "starring": "Mark Wahlberg, Julianne Moore, Burt Reynolds, Luis Guzman, John C. Reilly, Heather Graham, Don Cheadle, William H. Macy",
+     "runtime": "2hr 35min",
+     "rating": null,
+     "synopsis": "A well-endowed busboy is taken in by a tight-knit group of 1970s porn actors and transforms himself into skin flick celebrity Dirk Diggler.",
+     "about": [
+      {
+       "text": "A well-endowed busboy is taken in by a tight-knit group of 1970s porn actors and transforms himself into skin flick celebrity Dirk Diggler.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmkzt3h7u2rom08lo4oby890i",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/boogie-nights",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy0cpweltqmv07losxe283jt",
+       "title": "Boogie Nights",
+       "subtitle": null,
+       "startsAt": "2027-01-01T03:15:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007768548777?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmkzt3h7u2rom08lo4oby890i",
+       "infoHtml": "<p>Year: 1997                   <br>Director: Paul Thomas Anderson</p><p>Starring: Mark Wahlberg, Julianne Moore, Burt Reynolds, Luis Guzman, John C. Reilly, Heather Graham, Don Cheadle, William H. Macy<br>Running Time: 2hr 35min</p><p> </p><p>A well-endowed busboy is taken in by a tight-knit group of 1970s porn actors and transforms himself into skin flick celebrity Dirk Diggler.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/boogie-nights"
       }
      ]
     }
