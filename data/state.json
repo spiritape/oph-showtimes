@@ -1,8 +1,8 @@
 {
- "lastReadCount": 63,
+ "lastReadCount": 64,
  "lastPublish": {
-  "scheduleHash": "166c13305741c899595b8ef957e7e695fb8d65ab78917c85cd3d058c4bc8e257",
-  "publishedAt": "2026-12-23T18:45:43.930Z"
+  "scheduleHash": "201a312b61d7e683291950662cd46e196ed4dc7c78f4323328caf4688989aa5f",
+  "publishedAt": "2026-12-23T18:53:26.369Z"
  },
  "seen": {
   "titles": {
@@ -8049,6 +8049,52 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0dgd3hutfp07n6x2x3tmlb",
        "infoHtml": "<p>Year: 2026 <br>Director: Luca Guadagnino<br>Starring: Andrew Garfield, Yura Borisov, Monica Barbaro<br>Running Time: 2hr 20min<br>Rated: PG-13</p><p>When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/artificial"
+      }
+     ]
+    }
+   },
+   "14th": {
+    "lastShowtime": "2027-01-06T03:00:00.000Z",
+    "title": {
+     "key": "14th",
+     "slug": "14th",
+     "name": "14th",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "2026",
+     "director": "Ava DuVernay",
+     "starring": "Ava DuVernay, Sherrilyn Ifill, Alexandria Ocasio-Cortez",
+     "runtime": "1hr 40min",
+     "rating": "R",
+     "synopsis": "Look closely at the constitutional crises dominating headlines today and a pattern emerges, hardwired into 160 years of history. 14th exposes an unfinished battle to define America, now taking on drastic new dimensions.",
+     "about": [
+      {
+       "text": "Special post screening Q&A with director Ava DuVernay",
+       "highlight": true
+      },
+      {
+       "text": "Look closely at the constitutional crises dominating headlines today and a pattern emerges, hardwired into 160 years of history. 14th exposes an unfinished battle to define America, now taking on drastic new dimensions.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0hk5or27x707lo88gzwej4",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/14th",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy0hp7vl1e0x07n6lp6ni0hw",
+       "title": "14th",
+       "subtitle": null,
+       "startsAt": "2027-01-06T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007774497570?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0hk5or27x707lo88gzwej4",
+       "infoHtml": "<p>Year: 2026<br>Director: Ava DuVernay<br>Starring: Ava DuVernay, Sherrilyn Ifill, Alexandria Ocasio-Cortez<br>Running Time: 1hr 40min<br>Rated: R</p><p><strong>Special post screening Q&amp;A with director Ava DuVernay</strong></p><p>Look closely at the constitutional crises dominating headlines today and a pattern emerges, hardwired into 160 years of history. 14th exposes an unfinished battle to define America, now taking on drastic new dimensions.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/14th"
       }
      ]
     }
