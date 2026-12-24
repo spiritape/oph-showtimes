@@ -1,8 +1,8 @@
 {
  "lastReadCount": 57,
  "lastPublish": {
-  "scheduleHash": "93f8196d2d61077bef3ddfdf581c73d7b6caacba0c6347050c3fb0520ff0daf1",
-  "publishedAt": "2026-12-24T22:19:21.965Z"
+  "scheduleHash": "8463a5e922a306ed29e33084dcbeea4833491b2be2be96db9ecceb7312e4f5de",
+  "publishedAt": "2026-12-24T22:21:27.648Z"
  },
  "seen": {
   "titles": {
@@ -7379,14 +7379,14 @@
        "livestreamUrl": null,
        "price": "$20/$15 (senior 60+)\n12PM - 10PM",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
-       "infoHtml": "<p><strong>LIVE ACTION &amp; ANIMATION: ALL-DAY FILM FESTIVAL PASS</strong></p><p>Go to <a target='_blank' title=\"https://bestinshort.com/\" href=\"https://bestinshort.com/\">bestinshort.com</a> for more information.</p><p>Join us for the inaugural BEST IN SHORT film festival. BIS is a celebration of the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, hundreds of thousands of short film submissions are sent to qualifying film festivals. Only 45 make the shortlist. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us for screenings and intimate filmmaker conversations, alongside social gatherings at Hotel El Roblar. The day begins with Coffeehouse Cinema at the Ojai Playhouse, followed by screenings and Q&amp;As with attending filmmakers, happy hours at Hotel El Roblar, and BIS After Dark.</p><p>Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts.</p><p><strong>FESTIVAL SCHEDULE</strong></p><p>10:00–11:30 AM | Coffeehouse Cinema</p><p>11:30 AM–1:40 PM | Live Action 1</p><p>2:00–4:00 PM | Animation 1</p><p>4:00–6:00 PM | Animation Happy Hour at Hotel El Roblar</p><p>4:15–6:00 PM | Live Action 2</p><p>6:00–8:00 PM | Live Action Happy Hour at Hotel El Roblar</p><p>6:15–8:15 PM | Animation 2</p><p>8:30–10:00 PM | Live Action 3</p><p>10:00 PM–Midnight | BIS After Dark (Location TBA)</p><p></p><p> </p>",
+       "infoHtml": "<p><strong>LIVE ACTION &amp; ANIMATION: ALL-DAY FILM FESTIVAL PASS</strong></p><p>Go to <a target='_blank' title=\"https://bestinshort.com/\" href=\"https://bestinshort.com/\"><strong>bestinshort.com</strong></a> for more information.</p><p>Join us for the inaugural BEST IN SHORT film festival. BIS is a celebration of the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, hundreds of thousands of short film submissions are sent to qualifying film festivals. Only 45 make the shortlist. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us for screenings and intimate filmmaker conversations, alongside social gatherings at Hotel El Roblar. The day begins with Coffeehouse Cinema at the Ojai Playhouse, followed by screenings and Q&amp;As with attending filmmakers, happy hours at Hotel El Roblar, and BIS After Dark.</p><p>Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts.</p><p><strong>FESTIVAL SCHEDULE</strong></p><p>10:00–11:30 AM | Coffeehouse Cinema</p><p>11:30 AM–1:40 PM | Live Action 1</p><p>2:00–4:00 PM | Animation 1</p><p>4:00–6:00 PM | Animation Happy Hour at Hotel El Roblar</p><p>4:15–6:00 PM | Live Action 2</p><p>6:00–8:00 PM | Live Action Happy Hour at Hotel El Roblar</p><p>6:15–8:15 PM | Animation 2</p><p>8:30–10:00 PM | Live Action 3</p><p>10:00 PM–Midnight | BIS After Dark (Location TBA)</p><p></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-live-action-and-animation"
       }
      ]
     }
    },
    "best in short: documentary": {
-    "lastShowtime": "2027-01-10T20:00:00.000Z",
+    "lastShowtime": "2027-01-10T17:00:00.000Z",
     "title": {
      "key": "best in short: documentary",
      "slug": "best-in-short-documentary",
@@ -7399,26 +7399,62 @@
      "starring": null,
      "runtime": null,
      "rating": null,
-     "synopsis": "BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.",
+     "synopsis": "Join us for the inaugural BEST IN SHORT film festival. BIS is a celebration of the year’s shortlisted short films across live action, animation, and documentary.",
      "about": [
       {
        "text": "DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS",
+       "highlight": true
+      },
+      {
+       "text": "Go to bestinshort.com for more information.",
        "highlight": false
       },
       {
-       "text": "BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.",
+       "text": "Join us for the inaugural BEST IN SHORT film festival. BIS is a celebration of the year’s shortlisted short films across live action, animation, and documentary.",
        "highlight": false
       },
       {
-       "text": "Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.",
+       "text": "Each year, hundreds of thousands of short film submissions are sent to qualifying film festivals. Only 45 make the shortlist. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.",
        "highlight": false
       },
       {
-       "text": "For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.",
+       "text": "For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us for screenings and intimate filmmaker conversations, alongside social gatherings at Hotel El Roblar. The day begins with Coffeehouse Cinema at the Ojai Playhouse, followed by screenings and Q&As with attending filmmakers, a documentary happy hour at Hotel El Roblar, and BIS After Dark.",
        "highlight": false
       },
       {
-       "text": "Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.",
+       "text": "Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts.",
+       "highlight": false
+      },
+      {
+       "text": "FESTIVAL SCHEDULE",
+       "highlight": true
+      },
+      {
+       "text": "9:00–10:30 AM | Coffeehouse Cinema",
+       "highlight": false
+      },
+      {
+       "text": "10:45 AM–1:15 PM | Documentary 1",
+       "highlight": false
+      },
+      {
+       "text": "1:30–4:00 PM | Documentary 2",
+       "highlight": false
+      },
+      {
+       "text": "4:00–6:00 PM | Documentary Happy Hour at Hotel El Roblar",
+       "highlight": false
+      },
+      {
+       "text": "6:15–8:15 PM | Documentary 3",
+       "highlight": false
+      },
+      {
+       "text": "8:30–10:00 PM | Documentary 4",
+       "highlight": false
+      },
+      {
+       "text": "10:00 PM–Midnight | BIS After Dark (Location TBA)",
        "highlight": false
       }
      ],
@@ -7430,14 +7466,14 @@
        "id": "cmxrq90j8jf1e07n2pxm26kzm",
        "title": "BEST IN SHORT: Documentary",
        "subtitle": null,
-       "startsAt": "2027-01-10T20:00:00.000Z",
+       "startsAt": "2027-01-10T17:00:00.000Z",
        "category": "film",
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1368?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
        "price": "$20/$15 (senior 60+)\n12PM - 10PM",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxrq5jv5j8pz07n22ol31fx1",
-       "infoHtml": "<p>DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS</p><p>BEST IN SHORT is a film festival celebrating the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, thousands of short films from around the world compete for a coveted place on the shortlist. Only 45 make it. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us at the Ojai Playhouse for screenings and intimate filmmaker conversations, alongside gatherings at Hotel El Roblar.</p><p>Saturday, January 9, will spotlight  live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts. Come experience these remarkable films on the big screen, hear the stories behind their creation, and discover the next generation of great filmmakers at a pivotal moment in the year.</p><p> </p>",
+       "infoHtml": "<p><strong>DOCUMENTARY: ALL-DAY FILM FESTIVAL PASS</strong></p><p>Go to <a title=\"http://bestinshort.com/\" href=\"http://bestinshort.com/\"><strong>bestinshort.com</strong></a> for more information.</p><p>Join us for the inaugural BEST IN SHORT film festival. BIS is a celebration of the year’s shortlisted short films across live action, animation, and documentary.</p><p>Each year, hundreds of thousands of short film submissions are sent to qualifying film festivals. Only 45 make the shortlist. Together, they represent some of the most ambitious storytelling, inventive filmmaking, and exciting cinematic voices working today.</p><p>For one weekend, BEST IN SHORT brings these extraordinary films and the artists behind them to Ojai for a celebration of the art of short filmmaking. Join us for screenings and intimate filmmaker conversations, alongside social gatherings at Hotel El Roblar. The day begins with Coffeehouse Cinema at the Ojai Playhouse, followed by screenings and Q&amp;As with attending filmmakers, a documentary happy hour at Hotel El Roblar, and BIS After Dark.</p><p>Saturday, January 9, will spotlight live action and animated shorts, with Sunday, January 10, dedicated to documentary shorts.</p><p><strong>FESTIVAL SCHEDULE</strong></p><p>9:00–10:30 AM | Coffeehouse Cinema</p><p>10:45 AM–1:15 PM | Documentary 1</p><p>1:30–4:00 PM | Documentary 2</p><p>4:00–6:00 PM | Documentary Happy Hour at Hotel El Roblar</p><p>6:15–8:15 PM | Documentary 3</p><p>8:30–10:00 PM | Documentary 4</p><p>10:00 PM–Midnight | BIS After Dark (Location TBA)</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/best-in-short-documentary"
       }
      ]
