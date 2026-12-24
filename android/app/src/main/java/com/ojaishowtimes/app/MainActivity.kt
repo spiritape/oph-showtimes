@@ -151,5 +151,5 @@ private fun App(
     }
 
     if (showsRequests) RequestScreen(requests, onDismiss = { showsRequests = false })
-    if (showsInfo) InfoScreen(settings, onDismiss = { showsInfo = false })
+    if (showsInfo) InfoScreen(settings, requests, onDismiss = { showsInfo = false })
 }

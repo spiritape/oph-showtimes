@@ -70,9 +70,14 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
+import coil3.network.NetworkHeaders
+import coil3.network.httpHeaders
+import coil3.request.ImageRequest
+import com.ojaishowtimes.app.BuildConfig
 import com.ojaishowtimes.app.R
 import com.ojaishowtimes.app.data.Film
 import com.ojaishowtimes.app.data.FilmRequests
+import com.ojaishowtimes.app.data.FilmSource
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -198,7 +203,7 @@ private fun RequestContent(requests: FilmRequests) {
                                 }
                             }
                         },
-                        // Coming from the watcher, which keeps TMDB's details.
+                        // Coming from the watcher, which keeps the films' details.
                         rows = if (requests.mine.isEmpty()) listOf {
                             GroupedRow {
                                 if (requests.isLoadingMine || !requests.couldntLoadMine) {
@@ -260,13 +265,67 @@ private fun RequestContent(requests: FilmRequests) {
                 })
             }
         }
+        // Offered under finished searches when films come from Wikidata, which lacks some new and small films.
+        val typed = query.trim()
+        if (requests.source == FilmSource.WIKIDATA && typed.length in 2..100 && !requests.isSearching) {
+            item(key = "typed") {
+                GroupedSection(rows = listOf {
+                    GroupedRow(padding = PaddingValues(start = 16.dp, end = 12.dp, top = 8.dp, bottom = 8.dp)) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                Text(stringResource(R.string.request_cantFind), style = AppType.subheadline, color = colors.secondaryLabel)
+                                Text(
+                                    stringResource(R.string.request_typed, typed),
+                                    style = AppType.headline, color = colors.label, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                                )
+                            }
+                            Spacer(Modifier.width(8.dp))
+                            if (requests.isSendingTyped) {
+                                CircularProgressIndicator(color = colors.accent, modifier = Modifier.size(22.dp), strokeWidth = 2.dp)
+                            } else {
+                                Button(
+                                    onClick = {
+                                        // Back to "Your requests", where the film now is.
+                                        scope.launch {
+                                            if (requests.requestTyped(typed)) {
+                                                query = ""
+                                                focus.clearFocus()
+                                            }
+                                        }
+                                    },
+                                    shape = CircleShape,
+                                    colors = ButtonDefaults.buttonColors(containerColor = colors.softBlue, contentColor = Color.White),
+                                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 6.dp),
+                                ) {
+                                    Text(stringResource(R.string.request_button), style = AppType.subheadline, fontWeight = FontWeight.SemiBold)
+                                }
+                            }
+                        }
+                    }
+                })
+            }
+        }
         item(key = "credit") {
-            Text(
-                stringResource(R.string.tmdb_credit),
-                style = AppType.caption2,
-                color = colors.secondaryLabel,
-                modifier = Modifier.padding(horizontal = 32.dp).padding(bottom = 16.dp),
-            )
+            Column(
+                Modifier.padding(horizontal = 32.dp).padding(bottom = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp),
+            ) {
+                Text(
+                    stringResource(if (requests.source == FilmSource.WIKIDATA) R.string.wikidata_credit else R.string.tmdb_credit),
+                    style = AppType.caption2,
+                    color = colors.secondaryLabel,
+                )
+                // The credit each openly licensed image on screen needs.
+                for (film in if (searching) requests.results else requests.mine) {
+                    val credit = film.imageCredit ?: continue
+                    Text(
+                        "${film.title}: ${credit.text}",
+                        style = AppType.caption2,
+                        color = colors.accent,
+                        modifier = Modifier.clickable(role = Role.Button) { Links.openInApp(context, credit.url, colors) },
+                    )
+                }
+            }
             Spacer(Modifier.windowInsetsBottomHeight(WindowInsets.navigationBars))
         }
     }
@@ -317,7 +376,7 @@ private fun CompactFilmRow(
                     Icon(Icons.Filled.RemoveCircle, stringResource(R.string.request_withdraw), tint = colors.red)
                 }
             }
-            SmallPoster(film.posterUrl, 32, 48)
+            SmallPoster(film, 32, 48)
             Spacer(Modifier.width(10.dp))
             Text(
                 buildAnnotatedString {
@@ -351,11 +410,14 @@ private fun FilmRow(film: Film, trailing: @Composable () -> Unit) {
     val colors = AppTheme.colors
     GroupedRow(padding = PaddingValues(start = 16.dp, end = 12.dp, top = 8.dp, bottom = 8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            SmallPoster(film.posterUrl, 46, 69)
+            SmallPoster(film, 46, 69)
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(film.title, style = AppType.headline, color = colors.label, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                film.year?.let { Text(it, style = AppType.subheadline, color = colors.secondaryLabel) }
+                val details = listOfNotNull(film.year, film.director).joinToString(" · ")
+                if (details.isNotEmpty()) {
+                    Text(details, style = AppType.subheadline, color = colors.secondaryLabel, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                }
             }
             Spacer(Modifier.width(8.dp))
             trailing()
@@ -363,14 +425,31 @@ private fun FilmRow(film: Film, trailing: @Composable () -> Unit) {
     }
 }
 
+private const val WIKIMEDIA_USER_AGENT = "OjaiPlayhouseApp/${BuildConfig.VERSION_NAME} (Android; https://ojaishowtimes.com)"
+
 @Composable
-private fun SmallPoster(url: String?, width: Int, height: Int) {
+private fun SmallPoster(film: Film, width: Int, height: Int) {
     Box(
         Modifier
             .size(width.dp, height.dp)
             .clip(RoundedCornerShape(4.dp))
             .background(AppTheme.colors.fill4),
     ) {
-        AsyncImage(model = url, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+        if (film.imageCredit == null) {
+            AsyncImage(model = film.posterUrl, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+        } else {
+            // Openly licensed images come in any shape, and are shown whole. Mid-gray behind them, because
+            // many are logos on a clear background, some black and some white.
+            AsyncImage(
+                model = ImageRequest.Builder(LocalContext.current)
+                    .data(film.posterUrl)
+                    // Wikimedia turns away apps that don't say who they are.
+                    .httpHeaders(NetworkHeaders.Builder().set("User-Agent", WIKIMEDIA_USER_AGENT).build())
+                    .build(),
+                contentDescription = null,
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.fillMaxSize().background(Color.Gray),
+            )
+        }
     }
 }

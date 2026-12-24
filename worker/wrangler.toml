@@ -7,7 +7,7 @@
 #   APNS_KEY           the app's APNs auth key (.p8 file contents); app installs are skipped until it's set
 #   APNS_KEY_ID        that key's ID
 #   APNS_TEAM_ID       the Apple team that owns the app (changes if the app is transferred, docs/adr/0003)
-#   TMDB_API_KEY       TMDB API key or read access token, for Film Requests
+#   TMDB_API_KEY       TMDB API key or read access token, for Film Requests (while FILM_SOURCE is "tmdb")
 #   REQUESTS_SECRET    random string; the Film Requests page is at /requests/<REQUESTS_SECRET>
 name = "oph-showtimes-watcher"
 main = "index.ts"
@@ -27,6 +27,10 @@ GITHUB_REPO = "spiritape/oph-showtimes"
 GITHUB_WORKFLOW = "update.yml"
 # The iOS app's bundle ID, which its notifications are addressed to.
 APNS_TOPIC = "com.ojaishowtimes.app"
+# Where Request a Movie's films come from (docs/adr/0005). "wikidata" switches it to our own film
+# list and stops all use of TMDB, including the schedule's posters. Publish the list first.
+FILM_SOURCE = "tmdb"
+FILMS_URL = "https://oph-films.pages.dev"
 
 [observability]
 enabled = true

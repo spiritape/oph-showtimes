@@ -1,0 +1,43 @@
+name: Update film list
+
+# Request a Movie's film list from Wikidata (docs/adr/0005), used when the watcher's FILM_SOURCE
+# is "wikidata". New films and images can wait a week.
+on:
+  schedule:
+    - cron: "23 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: films
+  cancel-in-progress: false
+
+jobs:
+  films:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      PROJECT: oph-films
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Does nothing after the first run.
+      - name: Create the Cloudflare Pages project
+        run: npx wrangler pages project create "$PROJECT" --production-branch=main || true
+      - name: Build the film list
+        run: npx tsx src/build-films.ts
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          # The last published list, whose image checks are carried over.
+          FILMS_URL: https://oph-films.pages.dev
+          FILMS_IMAGE_MINUTES: "240"
+      - name: Deploy to Cloudflare Pages
+        run: npx wrangler pages deploy dist-films --project-name="$PROJECT" --branch=main

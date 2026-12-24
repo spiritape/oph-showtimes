@@ -1,20 +1,41 @@
 import Foundation
 import Observation
 
-/// TMDB, where film search results and posters come from.
+/// Where film search results come from. The watcher decides (docs/adr/0005) and says so in its replies.
+enum FilmSource: String, Codable {
+    case tmdb, wikidata
+}
+
+/// TMDB, where film search results and posters come from unless the watcher says otherwise.
 enum TMDB {
     /// The notice TMDB's API terms ask for, alongside its logo.
     static let credit = "This app uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."
     static let website = URL(string: "https://www.themoviedb.org")!
 }
 
-/// A film from TMDB, as found by search or remembered in "Your requests".
+/// Wikidata and Wikimedia Commons, where films and their images come from when TMDB isn't used.
+enum Wikidata {
+    static let credit = "Film details from Wikidata. Images from Wikimedia Commons."
+}
+
+/// A film as found by search or remembered in "Your requests".
 struct Film: Codable, Hashable, Identifiable, Sendable {
+    /// The film's ID with the watcher: TMDB's where there is one, otherwise a negative number.
     var tmdbId: Int
     var title: String
     var year: String?
     var posterUrl: URL?
+    var director: String?
+    var imageCredit: ImageCredit?
     var id: Int { tmdbId }
+    /// Openly licensed images come in any shape, and are shown whole. TMDB's posters fill their frame.
+    var showsWholeImage: Bool { imageCredit != nil }
+
+    /// The credit an openly licensed image needs, and the page with its full details.
+    struct ImageCredit: Codable, Hashable, Sendable {
+        var text: String
+        var url: URL
+    }
 }
 
 extension Film {
@@ -35,6 +56,11 @@ final class FilmRequests {
 
     private(set) var results: [Film] = []
     private(set) var isSearching = false
+    /// Whose films these are, as the watcher last said: decides the credit shown, and whether
+    /// someone can type in a film the search doesn't have.
+    private(set) var source: FilmSource {
+        didSet { UserDefaults.standard.set(source.rawValue, forKey: "filmSource") }
+    }
     /// This install's requests with their details, most recent first. Not saved: TMDB's
     /// details stay with the watcher (worker/requests.ts installRequests).
     private(set) var mine: [Film] = []
@@ -47,6 +73,7 @@ final class FilmRequests {
     private(set) var couldntLoadMine = false
     /// Films with a request or withdrawal on its way to the watcher.
     private(set) var pending: Set<Int> = []
+    private(set) var isSendingTyped = false
     var message: String?
 
     /// Counts this install once per film; random, and not tied to the person.
@@ -54,6 +81,7 @@ final class FilmRequests {
 
     init() {
         let defaults = UserDefaults.standard
+        source = defaults.string(forKey: "filmSource").flatMap(FilmSource.init) ?? .tmdb
         if let id = defaults.string(forKey: "installId") {
             installId = id
         } else {
@@ -75,16 +103,34 @@ final class FilmRequests {
 
     func isRequested(_ film: Film) -> Bool { requestedIds.contains(film.tmdbId) }
 
+    /// Asks the watcher whose films it's using, for the credits. Keeps the last answer if it can't be reached.
+    func loadSource() async {
+        guard let (data, _) = try? await URLSession.shared.data(from: Watcher.url.appending(path: "films/search")),
+              let reply = try? JSONDecoder().decode(SearchResponse.self, from: data) else { return }
+        update(from: reply)
+    }
+
+    private func update(from reply: SearchResponse) {
+        let latest = reply.source ?? .tmdb
+        if latest != source { source = latest }
+    }
+
     /// "Your requests" with fresh details from the watcher.
     func loadMine() async {
         // Nothing requested: nothing to ask for.
-        guard !requestedIds.isEmpty else { mine = []; return }
+        guard !requestedIds.isEmpty else {
+            mine = []
+            await loadSource()
+            return
+        }
         isLoadingMine = true
         defer { isLoadingMine = false }
         do {
             let body = MineBody(installId: installId, tmdbIds: requestedIds)
             let data = try await Watcher.post("requests/mine", json: JSONEncoder().encode(body))
-            let fetched = try JSONDecoder().decode(SearchResponse.self, from: data).films
+            let reply = try JSONDecoder().decode(SearchResponse.self, from: data)
+            update(from: reply)
+            let fetched = reply.films
             // The saved IDs decide what's listed, as they stand now: the watcher can take a minute
             // to see a request or withdrawal, and one may have been made while this loaded. Fresh
             // details win; a film the watcher left out keeps the details it already had here.
@@ -106,7 +152,9 @@ final class FilmRequests {
         do {
             let (data, response) = try await URLSession.shared.data(from: url)
             guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
-            results = try JSONDecoder().decode(SearchResponse.self, from: data).films
+            let reply = try JSONDecoder().decode(SearchResponse.self, from: data)
+            update(from: reply)
+            results = reply.films
         } catch is CancellationError {
             // A newer search replaced this one.
         } catch {
@@ -127,6 +175,25 @@ final class FilmRequests {
         }
     }
 
+    /// Requests a film the search doesn't have, by the title someone typed. True once it's sent.
+    func requestTyped(_ title: String) async -> Bool {
+        guard !isSendingTyped else { return false }
+        isSendingTyped = true
+        defer { isSendingTyped = false }
+        do {
+            let data = try await Watcher.post("requests", json: JSONEncoder().encode(TypedBody(installId: installId, title: title)))
+            let film = try JSONDecoder().decode(TypedResponse.self, from: data).film
+            if !isRequested(film) {
+                mine.insert(film, at: 0)
+                requestedIds.insert(film.tmdbId, at: 0)
+            }
+            return true
+        } catch {
+            message = "Couldn't send your request. Please try again."
+            return false
+        }
+    }
+
     func withdraw(_ film: Film) async {
         pending.insert(film.tmdbId)
         defer { pending.remove(film.tmdbId) }
@@ -139,7 +206,9 @@ final class FilmRequests {
         }
     }
 
-    private struct SearchResponse: Decodable { var films: [Film] }
+    private struct SearchResponse: Decodable { var films: [Film]; var source: FilmSource? }
+    private struct TypedBody: Encodable { var installId: String; var title: String }
+    private struct TypedResponse: Decodable { var film: Film }
     private struct MineBody: Encodable { var installId: String; var tmdbIds: [Int] }
     private struct RequestBody: Encodable { var installId: String; var tmdbId: Int }
 
