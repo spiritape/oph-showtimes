@@ -28,7 +28,7 @@ The header, the buttons (Notify, filters, Tickets/RSVP), the schedule list's spa
 
 Request a Movie can run on our own copy of Wikidata's film list instead ([ADR 0005](docs/adr/0005-wikidata-film-list-as-tmdb-fallback.md)):
 
-1. Check that **Update film list** has run and `https://oph-films.pages.dev/manifest.json` loads. The first run can take about five hours, because Wikimedia limits how fast image licenses can be checked. If Cloudflare gave the project a different address, use that for `FILMS_URL` in [worker/wrangler.toml](worker/wrangler.toml) and [films.yml](.github/workflows/films.yml).
+1. Check that **Update film list** has run and `https://oph-films.pages.dev/manifest.json` loads. The first run can take a few hours, because Wikimedia limits how fast image licenses can be checked. If Cloudflare gave the project a different address, use that for `FILMS_URL` in [worker/wrangler.toml](worker/wrangler.toml) and [films.yml](.github/workflows/films.yml).
 2. Set `FILM_SOURCE = "wikidata"` in [worker/wrangler.toml](worker/wrangler.toml) and run `npm run deploy:watcher`.
 3. Start **Update schedule** by hand, so the schedule stops using TMDB's posters too.
 
