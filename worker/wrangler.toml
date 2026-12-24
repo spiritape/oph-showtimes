@@ -32,5 +32,8 @@ APNS_TOPIC = "com.ojaishowtimes.app"
 FILM_SOURCE = "tmdb"
 FILMS_URL = "https://oph-films.pages.dev"
 
-[observability]
+# Keeps the watcher's own messages and errors, but not a log of each request: those hold people's
+# film searches and IP addresses, and the privacy policy says we don't keep them.
+[observability.logs]
 enabled = true
+invocation_logs = false
