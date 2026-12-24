@@ -50,6 +50,7 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -75,13 +76,14 @@ import com.ojaishowtimes.app.BuildConfig
 import com.ojaishowtimes.app.R
 import com.ojaishowtimes.app.data.Appearance
 import com.ojaishowtimes.app.data.FilmRequests
+import com.ojaishowtimes.app.data.FilmSource
 import com.ojaishowtimes.app.data.Settings
 import com.ojaishowtimes.app.data.TextSize
 import kotlin.math.roundToInt
 
 /** Info and Settings (ios/Playhouse/SettingsView.swift), with Visiting the Playhouse inside it. */
 @Composable
-fun InfoScreen(settings: Settings, onDismiss: () -> Unit) {
+fun InfoScreen(settings: Settings, requests: FilmRequests, onDismiss: () -> Unit) {
     var visiting by rememberSaveable { mutableStateOf(false) }
     AppSheet(
         title = stringResource(if (visiting) R.string.visit_title else R.string.info_title),
@@ -97,13 +99,13 @@ fun InfoScreen(settings: Settings, onDismiss: () -> Unit) {
             },
             label = "info",
         ) { showVisiting ->
-            if (showVisiting) VisitingContent() else SettingsContent(settings, onVisiting = { visiting = true })
+            if (showVisiting) VisitingContent() else SettingsContent(settings, requests, onVisiting = { visiting = true })
         }
     }
 }
 
 @Composable
-private fun SettingsContent(settings: Settings, onVisiting: () -> Unit) {
+private fun SettingsContent(settings: Settings, requests: FilmRequests, onVisiting: () -> Unit) {
     val colors = AppTheme.colors
     val context = LocalContext.current
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(top = 12.dp)) {
@@ -161,19 +163,24 @@ private fun SettingsContent(settings: Settings, onVisiting: () -> Unit) {
                 { ValueRow(stringResource(R.string.info_version), "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})") },
                 { ValueRow(stringResource(R.string.info_appBy), stringResource(R.string.android_appByName)) },
             ),
-            // TMDB's terms ask for its logo and notice with the app's credits, less prominent than the Playhouse's own marks.
             footer = {
+                LaunchedEffect(Unit) { requests.loadSource() }
                 Column(Modifier.padding(top = 4.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    val tmdb = stringResource(R.string.android_tmdbDescription)
-                    Image(
-                        painterResource(R.drawable.tmdb_logo),
-                        contentDescription = null,
-                        modifier = Modifier
-                            .height(9.dp)
-                            .clickable(role = Role.Button) { Links.openInApp(context, FilmRequests.TMDB_URL, colors) }
-                            .semantics { contentDescription = tmdb },
-                    )
-                    FooterText(stringResource(R.string.tmdb_credit))
+                    if (requests.source == FilmSource.WIKIDATA) {
+                        FooterText(stringResource(R.string.wikidata_credit))
+                    } else {
+                        // TMDB's terms ask for its logo and notice with the app's credits, less prominent than the Playhouse's own marks.
+                        val tmdb = stringResource(R.string.android_tmdbDescription)
+                        Image(
+                            painterResource(R.drawable.tmdb_logo),
+                            contentDescription = null,
+                            modifier = Modifier
+                                .height(9.dp)
+                                .clickable(role = Role.Button) { Links.openInApp(context, FilmRequests.TMDB_URL, colors) }
+                                .semantics { contentDescription = tmdb },
+                        )
+                        FooterText(stringResource(R.string.tmdb_credit))
+                    }
                 }
             },
         )

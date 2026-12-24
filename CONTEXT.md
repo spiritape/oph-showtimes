@@ -49,3 +49,7 @@ _Avoid_: User, member, follower
 **Film Request**:
 A film someone would like the Playhouse to show, asked for from the app. Requests for the same film are counted together, one per app install. Everyone sees which five films are most requested, but only the Playhouse sees how many requests each has, or the full list.
 _Avoid_: Movie request, vote, suggestion, wishlist
+
+**Typed Film**:
+A film someone requested by typing its title because the search didn't have it. Only offered when films come from Wikidata. Requests for the same words count together. Only the Playhouse sees Typed Films; they're never among the five shown to everyone.
+_Avoid_: Custom film, manual request

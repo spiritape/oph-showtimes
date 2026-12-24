@@ -3,6 +3,7 @@ import SwiftUI
 struct SettingsView: View {
     @Environment(Notifications.self) private var notifications
     @Environment(\.dismiss) private var dismiss
+    @State private var requests = FilmRequests.shared
     @AppStorage(Appearance.storageKey) private var appearance = Appearance.dark
 
     var body: some View {
@@ -66,17 +67,22 @@ struct SettingsView: View {
                         LabeledContent("Version", value: Self.version)
                         LabeledContent("App by", value: "Micah Van Hove")
                     } footer: {
-                        // TMDB's terms ask for its logo and notice with the app's credits, less prominent than the Playhouse's own marks.
                         VStack(alignment: .leading, spacing: 8) {
-                            Link(destination: TMDB.website) {
-                                Image("TMDBLogo")
-                                    .resizable()
-                                    .scaledToFit()
-                                    .frame(height: 9)
+                            if requests.source == .wikidata {
+                                Text(Wikidata.credit)
+                            } else {
+                                // TMDB's terms ask for its logo and notice with the app's credits, less prominent than the Playhouse's own marks.
+                                Link(destination: TMDB.website) {
+                                    Image("TMDBLogo")
+                                        .resizable()
+                                        .scaledToFit()
+                                        .frame(height: 9)
+                                }
+                                .accessibilityLabel("TMDB, The Movie Database")
+                                Text(TMDB.credit)
                             }
-                            .accessibilityLabel("TMDB, The Movie Database")
-                            Text(TMDB.credit)
                         }
+                        .task { await requests.loadSource() }
                         .padding(.top, 4)
                     }
                 }

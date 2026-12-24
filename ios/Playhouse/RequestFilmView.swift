@@ -23,7 +23,7 @@ struct RequestFilmView: View {
                         if !requests.mine.isEmpty || !requests.requestedIds.isEmpty {
                             Section {
                                 if requests.mine.isEmpty {
-                                    // Coming from the watcher, which keeps TMDB's details.
+                                    // Coming from the watcher, which keeps the films' details.
                                     if requests.isLoadingMine {
                                         ProgressView().frame(maxWidth: .infinity)
                                     } else if requests.couldntLoadMine {
@@ -67,9 +67,10 @@ struct RequestFilmView: View {
                             }
                         }
                     }
+                    if canType { typedSection }
                     Section {
                     } footer: {
-                        Text(TMDB.credit).font(.caption2)
+                        credits
                     }
                 }
                 .listRowBackground(Color.appGroupedSurface)
@@ -127,6 +128,57 @@ struct RequestFilmView: View {
         }
     }
 
+    private var typedTitle: String { query.trimmingCharacters(in: .whitespacesAndNewlines) }
+
+    /// Offered under finished searches when films come from Wikidata, which lacks some new and small films.
+    private var canType: Bool {
+        requests.source == .wikidata && (2...100).contains(typedTitle.count) && !requests.isSearching
+    }
+
+    private var typedSection: some View {
+        Section {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Can't find it?").font(.subheadline).foregroundStyle(.secondary)
+                    Text("Request “\(typedTitle)”").font(.headline).lineLimit(2)
+                }
+                Spacer(minLength: 8)
+                if requests.isSendingTyped {
+                    ProgressView()
+                } else {
+                    Button("Request") {
+                        // Back to "Your requests", where the film now is.
+                        Task { if await requests.requestTyped(typedTitle) { query = ""; searchFocused = false } }
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(.softBlue)
+                    .buttonBorderShape(.capsule)
+                    .font(.subheadline.weight(.semibold))
+                }
+            }
+            .padding(.vertical, 2)
+        }
+    }
+
+    /// The films on screen: search results, or "Your requests".
+    private var shownFilms: [Film] {
+        query.trimmingCharacters(in: .whitespaces).count < 2 ? requests.mine : requests.results
+    }
+
+    /// Whose films these are, and the credit each openly licensed image needs.
+    private var credits: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(requests.source == .wikidata ? Wikidata.credit : TMDB.credit)
+            ForEach(shownFilms) { film in
+                if let credit = film.imageCredit {
+                    Link("\(film.title): \(credit.text)", destination: credit.url)
+                        .multilineTextAlignment(.leading)
+                }
+            }
+        }
+        .font(.caption2)
+    }
+
     private var intro: some View {
         Section {
             VStack(spacing: 8) {
@@ -164,6 +216,22 @@ struct RequestFilmView: View {
     }
 }
 
+/// A film's poster or image in its 2:3 frame.
+private struct FilmImage: View {
+    let film: Film
+    let image: Image
+
+    var body: some View {
+        if film.showsWholeImage {
+            image.resizable().scaledToFit()
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(.quaternary)
+        } else {
+            image.resizable().aspectRatio(2 / 3, contentMode: .fill)
+        }
+    }
+}
+
 /// A tighter row for "Your requests": small poster, title and year on one line.
 private struct CompactFilmRow: View {
     let film: Film
@@ -173,7 +241,7 @@ private struct CompactFilmRow: View {
     var body: some View {
         HStack(spacing: 10) {
             AsyncImage(url: film.posterUrl) { image in
-                image.resizable().aspectRatio(2 / 3, contentMode: .fill)
+                FilmImage(film: film, image: image)
             } placeholder: {
                 Rectangle().fill(.quaternary)
             }
@@ -216,7 +284,7 @@ private struct FilmRow<Trailing: View>: View {
     var body: some View {
         HStack(spacing: 12) {
             AsyncImage(url: film.posterUrl) { image in
-                image.resizable().aspectRatio(2 / 3, contentMode: .fill)
+                FilmImage(film: film, image: image)
             } placeholder: {
                 Rectangle().fill(.quaternary)
             }
@@ -224,7 +292,8 @@ private struct FilmRow<Trailing: View>: View {
             .clipShape(.rect(cornerRadius: 4))
             VStack(alignment: .leading, spacing: 2) {
                 Text(film.title).font(.headline).lineLimit(2)
-                if let year = film.year { Text(year).font(.subheadline).foregroundStyle(.secondary) }
+                let details = [film.year, film.director].compactMap(\.self).joined(separator: " · ")
+                if !details.isEmpty { Text(details).font(.subheadline).foregroundStyle(.secondary).lineLimit(2) }
             }
             Spacer(minLength: 8)
             trailing

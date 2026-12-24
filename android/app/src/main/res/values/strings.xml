@@ -74,6 +74,8 @@
     <string name="request.mine">Your requests</string>
     <string name="request.mineError">Couldn\'t load your requests right now.</string>
     <string name="request.none">No films found.</string>
+    <string name="request.cantFind">Can\'t find it?</string>
+    <string name="request.typed">Request “%1$s”</string>
     <string name="request.button">Request</string>
     <string name="request.withdrawAsk">Withdraw your request for %1$s?</string>
     <string name="request.withdraw">Withdraw Request</string>
@@ -124,6 +126,7 @@
     <string name="android.tmdbDescription">TMDB, The Movie Database</string>
     <!-- The notice TMDB's API terms ask for, alongside its logo. Keep it word for word. -->
     <string name="tmdb.credit">This app uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</string>
+    <string name="wikidata.credit">Film details from Wikidata. Images from Wikimedia Commons.</string>
 
     <!-- Visiting the Playhouse -->
     <string name="visit.title">Visiting the Playhouse</string>

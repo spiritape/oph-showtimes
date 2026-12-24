@@ -4,3 +4,4 @@ data/pending-notification.json
 .wrangler/
 ios/build/
 xcuserdata/
+dist-films/

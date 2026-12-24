@@ -24,6 +24,16 @@ Starting **Update schedule** by hand from the Actions tab always republishes. Te
 
 The header, the buttons (Notify, filters, Tickets/RSVP), the schedule list's spacing and the footer's text and look come from `HEADER_STYLE` in [src/header-style.ts](src/header-style.ts). Change it there, or use the Header Editor: a live-preview page ([tools/header-editor.html](tools/header-editor.html), published as a private claude.ai artifact) whose Save button stores the same fields for Claude to copy into `HEADER_STYLE`. Web fonts load from Google Fonts only when one is chosen.
 
+## Switching away from TMDB
+
+Request a Movie can run on our own copy of Wikidata's film list instead ([ADR 0005](docs/adr/0005-wikidata-film-list-as-tmdb-fallback.md)):
+
+1. Check that **Update film list** has run and `https://oph-films.pages.dev/manifest.json` loads. The first run can take about five hours, because Wikimedia limits how fast image licenses can be checked. If Cloudflare gave the project a different address, use that for `FILMS_URL` in [worker/wrangler.toml](worker/wrangler.toml) and [films.yml](.github/workflows/films.yml).
+2. Set `FILM_SOURCE = "wikidata"` in [worker/wrangler.toml](worker/wrangler.toml) and run `npm run deploy:watcher`.
+3. Start **Update schedule** by hand, so the schedule stops using TMDB's posters too.
+
+App versions from before this was added keep working, but show TMDB's credit and no image credits, so release the updated apps first. Setting `FILM_SOURCE` back to `"tmdb"` undoes the switch.
+
 ## Local development
 
 ```bash
@@ -58,4 +68,5 @@ The app's push notifications go through the watcher's APNs secrets (see [worker/
 2. **GitHub repo → Settings → Secrets and variables → Actions**:
    - Secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `NOTIFY_SECRET`
    - Variables: `SITE_URL` (`https://ojaishowtimes.com`), `CONTACT_EMAIL`, `WATCHER_URL`, `VAPID_PUBLIC_KEY`
-3. **Watcher**: `npm run deploy:watcher`, then set the secrets listed at the top of [worker/wrangler.toml](worker/wrangler.toml).
+3. **Film list** (only needed to run Request a Movie without TMDB): start **Update film list** from the Actions tab. It creates a second Pages project, `oph-films`, and runs weekly after that. See [Switching away from TMDB](#switching-away-from-tmdb).
+4. **Watcher**: `npm run deploy:watcher`, then set the secrets listed at the top of [worker/wrangler.toml](worker/wrangler.toml).
