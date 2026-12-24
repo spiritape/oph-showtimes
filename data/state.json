@@ -2,77 +2,10 @@
  "lastReadCount": 64,
  "lastPublish": {
   "scheduleHash": "201a312b61d7e683291950662cd46e196ed4dc7c78f4323328caf4688989aa5f",
-  "publishedAt": "2026-12-23T22:48:57.219Z"
+  "publishedAt": "2026-12-24T03:09:10.758Z"
  },
  "seen": {
   "titles": {
-   "the oldest person in the world": {
-    "lastShowtime": "2026-10-24T23:15:00.000Z",
-    "title": {
-     "key": "the oldest person in the world",
-     "slug": "the-oldest-person-in-the-world",
-     "name": "The Oldest Person in the World",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Sam Green",
-     "runtime": "1hr 27min",
-     "rating": null,
-     "synopsis": "A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsw2og5j0vn207lo6x68u02z",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmsw2r1tm0s9l07mxkhvpyvih",
-       "title": "The Oldest Person in the World",
-       "subtitle": null,
-       "startsAt": "2026-09-27T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1071?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsw2og5j0vn207lo6x68u02z",
-       "infoHtml": "<p>Year: 2026<br>Director: Sam Green<br>Starring: Ann Blackwell, Violet Brown, Genia Carter<br>Running Time: 1hr 27min</p><p>A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.</p><p>The Oldest Person in the World is a decade-long odyssey chronicling the ever-changing record holders of the title of oldest person alive. As the title inevitably passes from one supercentenarian to the next, acclaimed filmmaker Sam Green traverses the globe to meet each new record holder, his personal fascination with what the title means becoming entangled with events and milestones in his own life. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.</p>"
-      },
-      {
-       "id": "cmulpf55erkcm07liexbxtvq0",
-       "title": "The Oldest Person in the World",
-       "subtitle": null,
-       "startsAt": "2026-10-01T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1164?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsw2og5j0vn207lo6x68u02z",
-       "infoHtml": "<p>Year: 2026<br>Director: Sam Green<br>Starring: Ann Blackwell, Violet Brown, Genia Carter<br>Running Time: 1hr 27min</p><p>A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.</p><p>The Oldest Person in the World is a decade-long odyssey chronicling the ever-changing record holders of the title of oldest person alive. As the title inevitably passes from one supercentenarian to the next, acclaimed filmmaker Sam Green traverses the globe to meet each new record holder, his personal fascination with what the title means becoming entangled with events and milestones in his own life. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.</p>"
-      },
-      {
-       "id": "cmuu9dr105sbs07n3z9ngx704",
-       "title": "The Oldest Person in the World",
-       "subtitle": null,
-       "startsAt": "2026-10-24T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2002918689718?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsw2og5j0vn207lo6x68u02z",
-       "infoHtml": "<p>Year: 2026<br>Director: Sam Green<br>Starring: Ann Blackwell, Violet Brown, Genia Carter<br>Running Time: 1hr 27min</p><p><strong>Q&amp;A with director Sam Green</strong></p><p>A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.</p><p>The Oldest Person in the World is a decade-long odyssey chronicling the ever-changing record holders of the title of oldest person alive. As the title inevitably passes from one supercentenarian to the next, acclaimed filmmaker Sam Green traverses the globe to meet each new record holder, his personal fascination with what the title means becoming entangled with events and milestones in his own life. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "A decade-long global odyssey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a poignant meditation on the passage of time, the randomness of fate and the joy and profound human experience of being alive.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
    "the history of concrete": {
     "lastShowtime": "2026-11-06T00:30:00.000Z",
     "title": {
@@ -1809,60 +1742,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/fjord"
       }
      ]
-    }
-   },
-   "possible love": {
-    "lastShowtime": "2026-10-24T23:00:00.000Z",
-    "title": {
-     "key": "possible love",
-     "slug": "possible-love",
-     "name": "Possible Love",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Lee Chang-dong",
-     "runtime": "2hr 44min",
-     "rating": "R",
-     "synopsis": "A story of two married couples - a laid-off worker and his spouse and a documentary filmmaker and her spouse - crossing paths to film a documentary and facing their different lives and hidden desires.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuyonzpz51ka08mvhaxlvhza",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmuyp1oa065hr07lrj05atr4q",
-       "title": "Possible Love",
-       "subtitle": null,
-       "startsAt": "2026-10-23T01:45:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1177?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuyonzsg4xcn07lrk0dpygxf",
-       "infoHtml": "<p>Year: 2026<br>Director: Lee Chang-dong<br>Starring: Jeon Do-yeon, Sul Kyung-gu, Zo In-sung, Cho Yeo-jeong, Ha Lim Lee, Jo Yuri<br>Running Time: 2hr 44min</p><p>Rated: R</p><p><strong>Silver Lion Grand Jury Prize</strong></p><p><strong>Venice International Film Festival</strong></p><p>A story of two married couples - a laid-off worker and his spouse and a documentary filmmaker and her spouse - crossing paths to film a documentary and facing their different lives and hidden desires.</p><p>Possible Love is a meditation on connection, class, and desire. The film follows Mi-ok (Jeon) and her laid-off husband, Ho-seok (Sul), as they have a chance encounter with Ye-ji (Cho), a documentarian working on a project about labor and working people, and Ye-ji’s businessman husband, Sang-woo (Zo). Mi-ok agrees to be part of Ye-ji’s film, and the two couples, who are from opposite economic backgrounds, suddenly find their lives intertwined. The lines between the professional and the personal, between hidden desires and outward actions, and admiration and resentment begin to blur. </p>"
-      },
-      {
-       "id": "cmuyp3ryy6d5k07lrh9a2vv7y",
-       "title": "Possible Love",
-       "subtitle": null,
-       "startsAt": "2026-10-24T23:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1178?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmuyonzpz51ka08mvhaxlvhza",
-       "infoHtml": "<p>Year: 2026<br>Director: Lee Chang-dong<br>Starring: Jeon Do-yeon, Sul Kyung-gu, Zo In-sung, Cho Yeo-jeong, Ha Lim Lee, Jo Yuri<br>Running Time: 2hr 44min</p><p>Rated: R</p><p><strong>Silver Lion Grand Jury Prize</strong></p><p><strong>Venice International Film Festival</strong></p><p>A story of two married couples - a laid-off worker and his spouse and a documentary filmmaker and her spouse - crossing paths to film a documentary and facing their different lives and hidden desires.</p><p>Possible Love is a meditation on connection, class, and desire. The film follows Mi-ok (Jeon) and her laid-off husband, Ho-seok (Sul), as they have a chance encounter with Ye-ji (Cho), a documentarian working on a project about labor and working people, and Ye-ji’s businessman husband, Sang-woo (Zo). Mi-ok agrees to be part of Ye-ji’s film, and the two couples, who are from opposite economic backgrounds, suddenly find their lives intertwined. The lines between the professional and the personal, between hidden desires and outward actions, and admiration and resentment begin to blur. </p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "A story of two married couples - a laid-off worker and his spouse and a documentary filmmaker and her spouse - crossing paths to film a documentary and facing their different lives and hidden desires.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "the night of the hunter": {
