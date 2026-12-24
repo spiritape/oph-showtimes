@@ -128,6 +128,12 @@ async function describe(qids: string[]): Promise<Map<string, Details>> {
 type CheckedImage = { image: IndexImage | null; checked: string };
 type Images = Record<string, CheckedImage>;
 
+type CommonsReply = {
+  query?: { pages: CommonsFile[]; normalized?: { from: string; to: string }[] };
+  continue?: Record<string, string>;
+  error?: { info?: string };
+};
+
 /** Checks the wanted files' licenses, in order, until time runs out. Keys say whether the file is used as a poster. */
 async function checkImages(wanted: string[], known: Images): Promise<Images> {
   const now = Date.now();
@@ -138,27 +144,38 @@ async function checkImages(wanted: string[], known: Images): Promise<Images> {
   // New images first, then ones due another look.
   const due = [...wanted.filter((key) => !known[key]), ...wanted.filter((key) => known[key] && stale(key))];
   let done = 0;
+  let failures = 0;
   for (; done < due.length && Date.now() < deadline; done += 50) {
     const batch = due.slice(done, done + 50);
     const params = new URLSearchParams({
-      action: "query", format: "json", formatversion: "2", maxlag: "5",
-      prop: "imageinfo|categories", cllimit: "max", iiprop: "url|extmetadata", iiurlwidth: "250",
+      action: "query", format: "json", formatversion: "2",
+      prop: "imageinfo|categories", cllimit: "max", clshow: "!hidden", iiprop: "url|extmetadata", iiurlwidth: "250",
       iiextmetadatafilter: "LicenseShortName|Artist|Attribution|Restrictions",
       titles: [...new Set(batch.map((key) => `File:${key.slice(2)}`))].join("|"),
     });
-    let query: { pages: CommonsFile[]; normalized?: { from: string; to: string }[] } | undefined;
+    const files = new Map<string, CommonsFile>();
+    const renamed = new Map<string, string>();
     try {
-      const res = await wikimedia(`https://commons.wikimedia.org/w/api.php?${params}`);
-      ({ query } = (await res.json()) as { query?: typeof query });
+      // Commons lists a limited number of categories at a time, so a batch can take a few replies.
+      for (let more: Record<string, string> | undefined = {}; more; ) {
+        const res = await wikimedia(`https://commons.wikimedia.org/w/api.php?${new URLSearchParams([...params, ...Object.entries(more)])}`);
+        const reply = (await res.json()) as CommonsReply;
+        // Busy servers can answer with an error instead of files.
+        if (!reply.query) throw new Error(reply.error?.info ?? "no files in Commons' reply");
+        for (const { from, to } of reply.query.normalized ?? []) renamed.set(from, to);
+        for (const page of reply.query.pages) {
+          const known = files.get(page.title);
+          files.set(page.title, { ...known, ...page, categories: [...(known?.categories ?? []), ...(page.categories ?? [])] });
+        }
+        more = reply.continue;
+      }
     } catch (err) {
-      // The film list is still worth publishing; the next run carries on from here.
-      console.warn(`::warning::Stopped checking images early: ${err instanceof Error ? err.message : err}`);
-      break;
+      // The film list is still worth publishing, and the next run picks up the files this one missed.
+      console.warn(`::warning::Couldn't check some images: ${err instanceof Error ? err.message : err}`);
+      if (++failures >= 3) break;
+      continue;
     }
-    // Busy servers answer with an error instead; those files wait for the next run.
-    if (!query) continue;
-    const renamed = new Map(query.normalized?.map((n) => [n.from, n.to]));
-    const files = new Map(query.pages.map((p) => [p.title, p]));
+    failures = 0;
     for (const key of batch) {
       const name = `File:${key.slice(2)}`;
       const file = files.get(renamed.get(name) ?? name);

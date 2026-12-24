@@ -70,6 +70,10 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
+import coil3.network.NetworkHeaders
+import coil3.network.httpHeaders
+import coil3.request.ImageRequest
+import com.ojaishowtimes.app.BuildConfig
 import com.ojaishowtimes.app.R
 import com.ojaishowtimes.app.data.Film
 import com.ojaishowtimes.app.data.FilmRequests
@@ -421,6 +425,8 @@ private fun FilmRow(film: Film, trailing: @Composable () -> Unit) {
     }
 }
 
+private const val WIKIMEDIA_USER_AGENT = "OjaiPlayhouseApp/${BuildConfig.VERSION_NAME} (Android; https://ojaishowtimes.com)"
+
 @Composable
 private fun SmallPoster(film: Film, width: Int, height: Int) {
     Box(
@@ -429,8 +435,21 @@ private fun SmallPoster(film: Film, width: Int, height: Int) {
             .clip(RoundedCornerShape(4.dp))
             .background(AppTheme.colors.fill4),
     ) {
-        // Openly licensed images come in any shape, and are shown whole. TMDB's posters fill their frame.
-        val scale = if (film.imageCredit != null) ContentScale.Fit else ContentScale.Crop
-        AsyncImage(model = film.posterUrl, contentDescription = null, contentScale = scale, modifier = Modifier.fillMaxSize())
+        if (film.imageCredit == null) {
+            AsyncImage(model = film.posterUrl, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+        } else {
+            // Openly licensed images come in any shape, and are shown whole. Mid-gray behind them, because
+            // many are logos on a clear background, some black and some white.
+            AsyncImage(
+                model = ImageRequest.Builder(LocalContext.current)
+                    .data(film.posterUrl)
+                    // Wikimedia turns away apps that don't say who they are.
+                    .httpHeaders(NetworkHeaders.Builder().set("User-Agent", WIKIMEDIA_USER_AGENT).build())
+                    .build(),
+                contentDescription = null,
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.fillMaxSize().background(Color.Gray),
+            )
+        }
     }
 }

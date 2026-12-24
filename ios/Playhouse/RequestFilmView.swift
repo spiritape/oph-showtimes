@@ -225,7 +225,8 @@ private struct FilmImage: View {
         if film.showsWholeImage {
             image.resizable().scaledToFit()
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(.quaternary)
+                // Mid-gray, because many are logos on a clear background, some black and some white.
+                .background(Color.gray)
         } else {
             image.resizable().aspectRatio(2 / 3, contentMode: .fill)
         }

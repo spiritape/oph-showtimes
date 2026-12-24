@@ -300,7 +300,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 system-ui,sans-
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
 h1{margin:0 0 4px;font-size:1.6rem}.muted{color:var(--muted)}
 table{width:100%;border-collapse:collapse;margin-top:20px}td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
-.rank{color:var(--muted);width:2ch;text-align:right}.poster{width:46px}.poster img{border-radius:4px;display:block;object-fit:contain}
+.rank{color:var(--muted);width:2ch;text-align:right}.poster{width:46px}.poster img{border-radius:4px;display:block;object-fit:contain;background:#888}
 .count{font-size:1.4rem;font-weight:700;text-align:right;white-space:nowrap}.links{font-size:.85rem;color:var(--muted)}
 a{color:inherit}footer{margin-top:28px;font-size:.8rem;color:var(--muted)}
 </style></head><body><main>
