@@ -2,7 +2,7 @@
  "lastReadCount": 52,
  "lastPublish": {
   "scheduleHash": "262901bd0c97be80d6440f4e2d5b35b6672dc02ecc0ff403649840476bb1397b",
-  "publishedAt": "2026-12-25T19:43:35.826Z"
+  "publishedAt": "2026-12-25T23:52:08.946Z"
  },
  "seen": {
   "titles": {
@@ -498,47 +498,6 @@
      "about": [
       {
        "text": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go wrong when a wild beast appears in the woods.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "the story of documentary film": {
-    "lastShowtime": "2026-10-26T20:00:00.000Z",
-    "title": {
-     "key": "the story of documentary film",
-     "slug": "the-story-of-documentary-film",
-     "name": "The Story of Documentary Film",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Mark Cousins",
-     "runtime": "3hr",
-     "rating": null,
-     "synopsis": "The Story of Documentary Film traces the history of documentary from its very beginnings to the present day. Drawing on Mark Cousins’ decades of research, the series re-examines classics of the genre including Hoop Dreams, The Gleaners and I, Shoah, Stop Making Sense and Paris Is Burning. Alongside these celebrated films, it introduces audiences to striking new discoveries and overlooked works from across the globe, with a spotlight on the many great female filmmakers who have too often been written out of the history of documentary filmmaking. Structured chronologically, but interspersed with stand-alone thematic sections, the series challenges prevailing assumptions about what documentary is, offering a captivating new perspective on the history of a form that continues to shape how we understand the world around us.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkd0a3i707n3o1s7ggrj",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmug2v883xzpr07lngdqubtdt",
-       "title": "The Story of Documentary Film",
-       "subtitle": null,
-       "startsAt": "2026-10-26T20:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1155?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkd0a3i707n3o1s7ggrj",
-       "infoHtml": "<p>Year: 2026<br>Director: Mark Cousins<br>Running Time: 3hr</p><p>The Story of Documentary Film traces the history of documentary from its very beginnings to the present day. Drawing on Mark Cousins’ decades of research, the series re-examines classics of the genre including Hoop Dreams, The Gleaners and I, Shoah, Stop Making Sense and Paris Is Burning. Alongside these celebrated films, it introduces audiences to striking new discoveries and overlooked works from across the globe, with a spotlight on the many great female filmmakers who have too often been written out of the history of documentary filmmaking. Structured chronologically, but interspersed with stand-alone thematic sections, the series challenges prevailing assumptions about what documentary is, offering a captivating new perspective on the history of a form that continues to shape how we understand the world around us. </p><p>The Ojai Documentary Film Festival is presenting Chapters 1 to 3 of the film. </p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "The Story of Documentary Film traces the history of documentary from its very beginnings to the present day. Drawing on Mark Cousins’ decades of research, the series re-examines classics of the genre including Hoop Dreams, The Gleaners and I, Shoah, Stop Making Sense and Paris Is Burning. Alongside these celebrated films, it introduces audiences to striking new discoveries and overlooked works from across the globe, with a spotlight on the many great female filmmakers who have too often been written out of the history of documentary filmmaking. Structured chronologically, but interspersed with stand-alone thematic sections, the series challenges prevailing assumptions about what documentary is, offering a captivating new perspective on the history of a form that continues to shape how we understand the world around us.",
        "highlight": false
       }
      ],
