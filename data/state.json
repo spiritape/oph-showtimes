@@ -2,7 +2,7 @@
  "lastReadCount": 54,
  "lastPublish": {
   "scheduleHash": "f19d662b57dea9aad00d555719c12f1a7e9a2523e8cf9f528bfa82f1c6de3a38",
-  "publishedAt": "2026-12-25T01:17:31.433Z"
+  "publishedAt": "2026-12-25T05:44:55.853Z"
  },
  "seen": {
   "titles": {
@@ -1902,47 +1902,6 @@
      "about": [
       {
        "text": "Three film students vanish after traveling into a Maryland forest to film a documentary on the local Blair Witch legend, leaving only their footage behind.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "stewart copeland - have i said too much?": {
-    "lastShowtime": "2026-10-26T02:30:00.000Z",
-    "title": {
-     "key": "stewart copeland - have i said too much?",
-     "slug": "stewart-copeland-have-i-said-too-much",
-     "name": "Stewart Copeland - Have I Said Too Much?",
-     "subtitle": null,
-     "category": "misc",
-     "isFilm": false,
-     "year": null,
-     "director": null,
-     "runtime": null,
-     "rating": null,
-     "synopsis": "An evening of live conversation with the hall of fame rock star!",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvbccpxzip0n07mvaavpyx5z",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmv9zlpbrj9mf07mvmtggc9vd",
-       "title": "Stewart Copeland - Have I Said Too Much?",
-       "subtitle": null,
-       "startsAt": "2026-10-26T02:30:00.000Z",
-       "category": "misc",
-       "ticketUrl": "https://www.ticketweb.com/event/stewart-copeland-have-ojai-playhouse-tickets/14384494",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$37.50 + fees",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmvbccpxzip0n07mvaavpyx5z",
-       "infoHtml": "<p>An evening of live conversation with the hall of fame rock star!</p><p>This is a 2 hour event with a 20 minute intermission.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "An evening of live conversation with the hall of fame rock star!",
        "highlight": false
       }
      ],
