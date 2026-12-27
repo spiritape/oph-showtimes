@@ -1,8 +1,8 @@
 {
- "lastReadCount": 44,
+ "lastReadCount": 45,
  "lastPublish": {
-  "scheduleHash": "62027428d9a0bd320bc665a724077cc34cbe993bb7f38d6ec0acc94810849a29",
-  "publishedAt": "2026-12-27T16:00:28.022Z"
+  "scheduleHash": "6ab10deaf534a6992a8690bcbd225cd1d0bcea49d42fbf5255ed4025683c92cf",
+  "publishedAt": "2026-12-27T19:45:45.087Z"
  },
  "seen": {
   "titles": {
@@ -6114,7 +6114,7 @@
     }
    },
    "werwulf": {
-    "lastShowtime": "2026-12-27T05:15:00.000Z",
+    "lastShowtime": "2026-12-31T03:00:00.000Z",
     "title": {
      "key": "werwulf",
      "slug": "werwulf",
@@ -6124,9 +6124,9 @@
      "isFilm": true,
      "year": "2026",
      "director": "Robert Eggers",
-     "starring": "Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp",
+     "starring": "Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp,",
      "runtime": "2hrs",
-     "rating": null,
+     "rating": "R",
      "synopsis": "England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.",
      "about": [
       {
@@ -6134,8 +6134,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvdcf1tw07ljebsdc46t",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf2",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvavf2yf07n4n13jsour",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -6165,6 +6165,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvdcf1tw07ljebsdc46t",
        "infoHtml": "<p>Year: 2026<br>Director: Robert Eggers<br>Starring: Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp<br>Running Time: 2hrs</p><p>England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf2"
+      },
+      {
+       "id": "cmy699315a8es07n600gdbtyb",
+       "title": "Werwulf",
+       "subtitle": null,
+       "startsAt": "2026-12-31T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1382?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmx6ahvavf2yf07n4n13jsour",
+       "infoHtml": "<p>Year: 2026<br>Director: Robert Eggers<br>Starring: Aaron Taylor-Johnson, William Dafoe, Lily-Rose Depp,<br>Running Time: 2hrs<br>Rated: R<em> </em></p><p>England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but with each full moon, he’s cursed to transform into a murderous werewolf.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/werwulf"
       }
      ]
     }
