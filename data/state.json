@@ -2,7 +2,7 @@
  "lastReadCount": 48,
  "lastPublish": {
   "scheduleHash": "7ab577d3ee0baa479aaaab2614305cad2308c7eb8119f073abf2576c1aae1075",
-  "publishedAt": "2026-12-26T21:40:17.089Z"
+  "publishedAt": "2026-12-27T01:22:23.607Z"
  },
  "seen": {
   "titles": {
@@ -615,47 +615,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/rehearsals-for-a-revolution"
       }
      ]
-    }
-   },
-   "everest: the other side": {
-    "lastShowtime": "2026-10-27T23:30:00.000Z",
-    "title": {
-     "key": "everest: the other side",
-     "slug": "everest-the-other-side",
-     "name": "Everest: The Other Side",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
-     "runtime": "1hr 55min",
-     "rating": null,
-     "synopsis": "Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Everest - the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth. Thousands have summited the mountain via Nepal's southeast ridge, but only a handful have ever reached the top by this route, and no one has successfully skied down.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdjv0a3g907n3myr6rk90",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmufznbvjr8ou07lnrz0ua123",
-       "title": "Everest: The Other Side",
-       "subtitle": null,
-       "startsAt": "2026-10-27T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1148?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdjv0a3g907n3myr6rk90",
-       "infoHtml": "<p>Year: 2026<br>Director: Jimmy Chin, Elizabeth Chai Vasarhelyi<br>Running Time: 1hr 55min</p><p>Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Everest - the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth. Thousands have summited the mountain via Nepal&#39;s southeast ridge, but only a handful have ever reached the top by this route, and no one has successfully skied down.</p><p>Already known for their extraordinary feats in the mountains and no strangers to loss, Morrison and Nelson stake everything on this daunting challenge. From National Geographic Documentary Films and Elizabeth Chai Vasarhelyi and Jimmy Chin - the Oscar®-winning filmmakers behind Free Solo and Meru - Everest: The Other Side is an intimate portrait of two people bound by love, ambition and the pursuit of the impossible.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Everest - the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth. Thousands have summited the mountain via Nepal's southeast ridge, but only a handful have ever reached the top by this route, and no one has successfully skied down.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "nuisance bear": {
