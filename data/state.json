@@ -1,8 +1,8 @@
 {
- "lastReadCount": 44,
+ "lastReadCount": 45,
  "lastPublish": {
-  "scheduleHash": "a89c4c795de6dd207ee243c0f2818a21ab3aed6385b12a3ef3baa52c04dffeed",
-  "publishedAt": "2026-12-28T17:27:44.960Z"
+  "scheduleHash": "cf63d18bfd83b85bd203937484f7d7d66df7e1610e4221f8dcfd969d92398983",
+  "publishedAt": "2026-12-28T23:37:24.087Z"
  },
  "seen": {
   "titles": {
@@ -720,88 +720,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-bend-in-the-river"
       }
      ]
-    }
-   },
-   "the queen of versailles": {
-    "lastShowtime": "2026-10-29T19:00:00.000Z",
-    "title": {
-     "key": "the queen of versailles",
-     "slug": "the-queen-of-versailles",
-     "name": "The Queen of Versailles",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2012",
-     "director": "Lauren Greenfield",
-     "runtime": "1hr 43min",
-     "rating": null,
-     "synopsis": "Meet Jackie and David Siegel and their eight children; Jackie is a former beauty queen and David is the billionaire 'Time-Share King' of the world, and they are building their dream home - the USA’s largest single domestic home - modelled on the Versailles palace in France. And then the economic crisis hits. The Queen of Versailles (2012) is their story of how, in the face of the worst economic crisis in 100 years, Jackie, David, their children, maids, dogs, employees and business associates struggle to keep the time-share business afloat and finish their dream-home: Versailles, Florida. The Queen of Versailles is a deft and surprisingly subtle piece of filmmaking; Lauren Greenfield’s knowing camera not only interviews but captures private moments in the Siegels’ lives, and she constructs metaphors to create portraits of family, friends, colleagues, nannies and children as their rarefied world is turned upside down. The result is a hypnotic film of a family and the demise of the American Dream.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdk76a5r507ln6sceanea",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmug43fja0kjl07lnu62nibz7",
-       "title": "The Queen of Versailles",
-       "subtitle": null,
-       "startsAt": "2026-10-29T19:00:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2002245222359?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdk76a5r507ln6sceanea",
-       "infoHtml": "<p>Year: 2012<br>Director: Lauren Greenfield<br>Running Time: 1hr 43min</p><p><strong>Post screening Q&amp;A with director Lauren Greenfield</strong></p><p>Meet Jackie and David Siegel and their eight children; Jackie is a former beauty queen and David is the billionaire &#39;Time-Share King&#39; of the world, and they are building their dream home - the USA’s largest single domestic home - modelled on the Versailles palace in France. And then the economic crisis hits. The Queen of Versailles (2012) is their story of how, in the face of the worst economic crisis in 100 years, Jackie, David, their children, maids, dogs, employees and business associates struggle to keep the time-share business afloat and finish their dream-home: Versailles, Florida. The Queen of Versailles is a deft and surprisingly subtle piece of filmmaking; Lauren Greenfield’s knowing camera not only interviews but captures private moments in the Siegels’ lives, and she constructs metaphors to create portraits of family, friends, colleagues, nannies and children as their rarefied world is turned upside down. The result is a hypnotic film of a family and the demise of the American Dream.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Meet Jackie and David Siegel and their eight children; Jackie is a former beauty queen and David is the billionaire 'Time-Share King' of the world, and they are building their dream home - the USA’s largest single domestic home - modelled on the Versailles palace in France. And then the economic crisis hits. The Queen of Versailles (2012) is their story of how, in the face of the worst economic crisis in 100 years, Jackie, David, their children, maids, dogs, employees and business associates struggle to keep the time-share business afloat and finish their dream-home: Versailles, Florida. The Queen of Versailles is a deft and surprisingly subtle piece of filmmaking; Lauren Greenfield’s knowing camera not only interviews but captures private moments in the Siegels’ lives, and she constructs metaphors to create portraits of family, friends, colleagues, nannies and children as their rarefied world is turned upside down. The result is a hypnotic film of a family and the demise of the American Dream.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "barbara forever": {
-    "lastShowtime": "2026-10-29T21:00:00.000Z",
-    "title": {
-     "key": "barbara forever",
-     "slug": "barbara-forever",
-     "name": "Barbara Forever",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Brydie O'Connor",
-     "runtime": "1hr 42min",
-     "rating": null,
-     "synopsis": "BARBARA FOREVER explores the films, archive, and ongoing cultural impact of experimental filmmaker Barbara Hammer, revealing her ingenious lifelong artistic effort to create and record lesbian histories, personal and societal. Through her own images and words, the film centers Hammer as a prism of the cultural ecosystems around her—through the feminist and queer movements in 1970s San Francisco, the male-dominated New York art world of the 1980s, the New Queer Cinema movement of the 1990s, and expanded LGBTQIA+ representation in art and culture in the 2000s.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufwgp81kem707lnuld4r3hx",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmufzt7ibroiw07n37cbxoctr",
-       "title": "Barbara Forever",
-       "subtitle": null,
-       "startsAt": "2026-10-29T21:00:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2003680425089?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufwgp81kem707lnuld4r3hx",
-       "infoHtml": "<p>Year: 2026<br>Director: Brydie O&#39;Connor<br>Running Time: 1hr 42min</p><p>BARBARA FOREVER explores the films, archive, and ongoing cultural impact of experimental filmmaker Barbara Hammer, revealing her ingenious lifelong artistic effort to create and record lesbian histories, personal and societal. Through her own images and words, the film centers Hammer as a prism of the cultural ecosystems around her—through the feminist and queer movements in 1970s San Francisco, the male-dominated New York art world of the 1980s, the New Queer Cinema movement of the 1990s, and expanded LGBTQIA+ representation in art and culture in the 2000s.</p><p>Driven by her canon of over eighty films, a vast collection of unreleased archival materials - hundreds of hours of footage, personal photographs and ephemera, and extensive audio interviews - BARBARA FOREVER tells Barbara Hammer’s story through her own voice and visual perspective, making her the expert on her life, vision, and motivations.</p><p>Barbara Hammer’s films break taboos around female sexuality, aging, illness, and queer love, often using her own body as a site of exploration and political power.</p><p>Through the course of the film, she shows us that the personal is not only political, the personal is historical. Looking to Barbara Hammer as one of the first filmmakers to put a full lesbian life on screen that wasn’t there before, her work becomes a blueprint for a new generation of queer and radical artists to write their own histories into existence. This exploration of both Barbara Hammer’s life, work, archive, and her ongoing legacy provides an urgent, necessary story of queer life, feminist history, and American cinema.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "BARBARA FOREVER explores the films, archive, and ongoing cultural impact of experimental filmmaker Barbara Hammer, revealing her ingenious lifelong artistic effort to create and record lesbian histories, personal and societal. Through her own images and words, the film centers Hammer as a prism of the cultural ecosystems around her—through the feminist and queer movements in 1970s San Francisco, the male-dominated New York art world of the 1980s, the New Queer Cinema movement of the 1990s, and expanded LGBTQIA+ representation in art and culture in the 2000s.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "you can see everything": {
@@ -2152,7 +2070,7 @@
     }
    },
    "the debut": {
-    "lastShowtime": "2026-12-28T03:15:00.000Z",
+    "lastShowtime": "2026-12-30T21:00:00.000Z",
     "title": {
      "key": "the debut",
      "slug": "the-debut",
@@ -2172,8 +2090,8 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzvg499408n2w0fgkp3h",
-     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut2",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxtapbb0crdz07n2zjg1shys",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut",
      "livestreamUrl": null,
      "showtimes": [
       {
@@ -2230,6 +2148,20 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzvg499408n2w0fgkp3h",
        "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut2"
+      },
+      {
+       "id": "cmy7x1a16tw1907mylmaiw80p",
+       "title": "The Debut",
+       "subtitle": null,
+       "startsAt": "2026-12-30T21:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1383?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxtapbb0crdz07n2zjg1shys",
+       "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut"
       }
      ]
     }
