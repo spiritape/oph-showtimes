@@ -1,8 +1,8 @@
 {
  "lastReadCount": 44,
  "lastPublish": {
-  "scheduleHash": "2ae72e0dee722c481526005cea4a230ca12a7766c0a8617e803d9d07f7622b9c",
-  "publishedAt": "2026-12-28T07:57:32.387Z"
+  "scheduleHash": "a89c4c795de6dd207ee243c0f2818a21ab3aed6385b12a3ef3baa52c04dffeed",
+  "publishedAt": "2026-12-28T17:27:44.960Z"
  },
  "seen": {
   "titles": {
@@ -7688,6 +7688,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy6mn98kinrp07lod15oxdcd",
        "infoHtml": "<p>Year: 1941<br>Director: Preston Sturges<br>Starring: Barbara Stanwyck, Henry Fonda, Charles Coburn<br>Running Time: 1hr 34min</p><p>A trio of classy card sharks targets a socially awkward brewery heir, until one of them falls in love with him. </p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-lady-eve"
+      }
+     ]
+    }
+   },
+   "l.a. confidential": {
+    "lastShowtime": "2027-01-02T03:00:00.000Z",
+    "title": {
+     "key": "l.a. confidential",
+     "slug": "l-a-confidential",
+     "name": "L.A. Confidential",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1997",
+     "director": "Curtis Hanson",
+     "starring": "Russell Crowe, Guy Pearce, Kim Basinger, Kevin Spacey",
+     "runtime": "2hr 18min",
+     "rating": "PG-13",
+     "synopsis": "As corruption grows in 1950s Los Angeles, three policemen - one strait-laced, one brutal, and one sleazy - investigate a series of murders with their own brand of justice.",
+     "about": [
+      {
+       "text": "As corruption grows in 1950s Los Angeles, three policemen - one strait-laced, one brutal, and one sleazy - investigate a series of murders with their own brand of justice.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy7jnlwq9ps707mygp0r1gww",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/la-confidential",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy7jpbww9qw807my1iheujby",
+       "title": "L.A. Confidential",
+       "subtitle": null,
+       "startsAt": "2027-01-02T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2008060731704?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy7jnlwq9ps707mygp0r1gww",
+       "infoHtml": "<p>Year: 1997<br>Director: Curtis Hanson<br>Starring: Russell Crowe, Guy Pearce, Kim Basinger, Kevin Spacey<br>Running Time: 2hr 18min<br>Rated: PG-13<em> </em></p><p>As corruption grows in 1950s Los Angeles, three policemen - one strait-laced, one brutal, and one sleazy - investigate a series of murders with their own brand of justice.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/la-confidential"
       }
      ]
     }
