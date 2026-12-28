@@ -2,7 +2,7 @@
  "lastReadCount": 45,
  "lastPublish": {
   "scheduleHash": "6ab10deaf534a6992a8690bcbd225cd1d0bcea49d42fbf5255ed4025683c92cf",
-  "publishedAt": "2026-12-27T19:45:45.087Z"
+  "publishedAt": "2026-12-28T00:54:40.717Z"
  },
  "seen": {
   "titles": {
@@ -676,47 +676,6 @@
      ]
     }
    },
-   "remake": {
-    "lastShowtime": "2026-10-28T21:30:00.000Z",
-    "title": {
-     "key": "remake",
-     "slug": "remake",
-     "name": "Remake",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Ross McElwee",
-     "runtime": "1hr 54min",
-     "rating": null,
-     "synopsis": "In Remake, filmmaker Ross McElwee turns his lens on the passage of time and the uneasy space between documenting life and understanding it. The film traces McElwee’s relationship with his son Adrian, and the fragile bond the camera created between them while Adrian was alive, and now that he’s gone.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkbfa5rj07lnbe9agcxf",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmufzq3lirbwr07lnm8e81hp4",
-       "title": "Remake",
-       "subtitle": null,
-       "startsAt": "2026-10-28T21:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1149?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkbfa5rj07lnbe9agcxf",
-       "infoHtml": "<p>Year: 2026<br>Director: Ross McElwee<br>Running Time: 1hr 54min</p><p>In <em>Remake</em>, filmmaker Ross McElwee turns his lens on the passage of time and the uneasy space between documenting life and understanding it. The film traces McElwee’s relationship with his son Adrian, and the fragile bond the camera created between them while Adrian was alive, and now that he’s gone.</p><p>Drawing from decades of footage, some shot by Ross, some by Adrian, the film becomes a layered excavation of memory and image making. Threaded through is the ghost of another project: a stalled effort by Hollywood to fictionalise McElwee’s 1986 classic, <em>Sherman’s March</em>. What emerges is a work shaped by absence and propelled forward by the urge to keep looking, even when there’s no clear story left to tell.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "In Remake, filmmaker Ross McElwee turns his lens on the passage of time and the uneasy space between documenting life and understanding it. The film traces McElwee’s relationship with his son Adrian, and the fragile bond the camera created between them while Adrian was alive, and now that he’s gone.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
    "the bend in the river": {
     "lastShowtime": "2027-01-14T00:30:00.000Z",
     "title": {
@@ -746,19 +705,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/the-bend-in-the-river",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmug33wcxz10x07n3p7lte7ou",
-       "title": "The Bend in the River",
-       "subtitle": null,
-       "startsAt": "2026-10-28T23:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1158?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkera5s407lnj8sv60vv",
-       "infoHtml": "<p>Year: 2025<br>Director: Robb Moss<br>Running Time: 1hr 22min</p><p><strong>Post screening Q&amp;A with director Robb Moss</strong></p><p>The Bend in the River chronicles five close friends over nearly fifty years. Starting in 1978, director Robb Moss documents his friend’s outdoor rent-free life during one clothing-optional rafting trip through the Grand Canyon. In 2003, he filmed his friends again coming to terms with their transition from being young and carefree to responsible and middle-aged. Now, in 2025, Moss finds his friends in their 70s grappling with the choices they’ve made as individuals and as a generation. Cathy, Barry, Jim, Danny, and Jeff have lived most of their lives. They’ve held jobs, been married, had children, seen those children married, divorced, remarried, helped raise grandchildren, dreamt, suffered, succeeded and survived. The film interweaves moments from the distant past with those of the recent present, taking viewers back-and-forth through time and inviting candid reflections on what it means to live and grow old.</p>"
-      },
       {
        "id": "cmxxw4taga4vl07lkwromhun5",
        "title": "The Bend in the River",
