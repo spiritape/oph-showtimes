@@ -1,8 +1,8 @@
 {
- "lastReadCount": 46,
+ "lastReadCount": 44,
  "lastPublish": {
-  "scheduleHash": "a95843ddb5888ccf3aa067d392f173bcf12213fc42ad889348ed101888aacd71",
-  "publishedAt": "2026-12-28T02:15:22.714Z"
+  "scheduleHash": "2ae72e0dee722c481526005cea4a230ca12a7766c0a8617e803d9d07f7622b9c",
+  "publishedAt": "2026-12-28T02:17:24.563Z"
  },
  "seen": {
   "titles": {
@@ -7769,6 +7769,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy6n1dcrg4p607n63ju7oa75",
        "infoHtml": "<p>Year: 1997<br>Director: Martin Scorsese<br>Starring: Tenzin Thuthob Tsarong, Gyurme Tethong, Tulku Jamyang Kunga Tenzi<br>Running Time: 2hr 14min<br>Rated: PG-13</p><p>From childhood to adulthood, Tibet&#39;s fourteenth Dalai Lama deals with Chinese oppression and other problems.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/kundun"
+      }
+     ]
+    }
+   },
+   "the lady eve": {
+    "lastShowtime": "2027-01-01T22:00:00.000Z",
+    "title": {
+     "key": "the lady eve",
+     "slug": "the-lady-eve",
+     "name": "The Lady Eve",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1941",
+     "director": "Preston Sturges",
+     "starring": "Barbara Stanwyck, Henry Fonda, Charles Coburn",
+     "runtime": "1hr 34min",
+     "rating": null,
+     "synopsis": "A trio of classy card sharks targets a socially awkward brewery heir, until one of them falls in love with him.",
+     "about": [
+      {
+       "text": "A trio of classy card sharks targets a socially awkward brewery heir, until one of them falls in love with him.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy6mn98kinrp07lod15oxdcd",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/the-lady-eve",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy6nas5rg84l07n6e29us8cs",
+       "title": "The Lady Eve",
+       "subtitle": null,
+       "startsAt": "2027-01-01T22:00:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007995688157?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy6mn98kinrp07lod15oxdcd",
+       "infoHtml": "<p>Year: 1941<br>Director: Preston Sturges<br>Starring: Barbara Stanwyck, Henry Fonda, Charles Coburn<br>Running Time: 1hr 34min</p><p>A trio of classy card sharks targets a socially awkward brewery heir, until one of them falls in love with him. </p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-lady-eve"
       }
      ]
     }
