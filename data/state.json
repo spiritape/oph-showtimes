@@ -2,7 +2,7 @@
  "lastReadCount": 44,
  "lastPublish": {
   "scheduleHash": "2ae72e0dee722c481526005cea4a230ca12a7766c0a8617e803d9d07f7622b9c",
-  "publishedAt": "2026-12-28T02:17:24.563Z"
+  "publishedAt": "2026-12-28T07:57:32.387Z"
  },
  "seen": {
   "titles": {
@@ -722,88 +722,6 @@
      ]
     }
    },
-   "jean-michel": {
-    "lastShowtime": "2026-10-29T02:30:00.000Z",
-    "title": {
-     "key": "jean-michel",
-     "slug": "jean-michel",
-     "name": "Jean-Michel",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Viridiana Lieberman, Quinn Wilson",
-     "runtime": "1hr 35min",
-     "rating": null,
-     "synopsis": "An intimate portrait of iconic 20th-century artist Jean-Michel Basquiat, told through the eyes of those closest to him: his family.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdjyya3gr07n3f4zxw86v",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmug37kazyriv07ln0ysu2v04",
-       "title": "Jean-Michel",
-       "subtitle": null,
-       "startsAt": "2026-10-29T02:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1157?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdjyya3gr07n3f4zxw86v",
-       "infoHtml": "<p>Year: 2026<br>Director: Viridiana Lieberman, Quinn Wilson <br>Running Time: 1hr 35min</p><p>An intimate portrait of iconic 20th-century artist Jean-Michel Basquiat, told through the eyes of those closest to him: his family.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "An intimate portrait of iconic 20th-century artist Jean-Michel Basquiat, told through the eyes of those closest to him: his family.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "wild combination: a portrait of arthur russell": {
-    "lastShowtime": "2026-10-29T04:15:00.000Z",
-    "title": {
-     "key": "wild combination: a portrait of arthur russell",
-     "slug": "wild-combination-a-portrait-of-arthur-russell",
-     "name": "Wild Combination: A Portrait of Arthur Russell",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2008",
-     "director": "Matt Wolf",
-     "runtime": "1hr 11min",
-     "rating": null,
-     "synopsis": "Wild Combination is director Matt Wolf’s visually absorbing portrait of the seminal avant-garde composer, singer-songwriter, cellist, and disco producer Arthur Russell. Before his untimely death from AIDS in 1992, Arthur prolifically created music that spanned both pop and the transcendent possibilities of abstract art. Now, over fifteen years since his passing, Arthur's work is finally finding its audience. Wolf incorporates rare archival footage and commentary from Arthur's family, friends, and closest collaborators - including Philip Glass and Allen Ginsberg - to tell this poignant and important story.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkgqa5sb07ln36lfu812",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmug4028g0fgq07lnkuxa3dud",
-       "title": "Wild Combination: A Portrait of Arthur Russell",
-       "subtitle": null,
-       "startsAt": "2026-10-29T04:15:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2002245150143?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdkgqa5sb07ln36lfu812",
-       "infoHtml": "<p>Year: 2008<br>Director: Matt Wolf<br>Running Time: 1hr 11min</p><p>Wild Combination is director Matt Wolf’s visually absorbing portrait of the seminal avant-garde composer, singer-songwriter, cellist, and disco producer Arthur Russell. Before his untimely death from AIDS in 1992, Arthur prolifically created music that spanned both pop and the transcendent possibilities of abstract art. Now, over fifteen years since his passing, Arthur&#39;s work is finally finding its audience. Wolf incorporates rare archival footage and commentary from Arthur&#39;s family, friends, and closest collaborators - including Philip Glass and Allen Ginsberg - to tell this poignant and important story.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Wild Combination is director Matt Wolf’s visually absorbing portrait of the seminal avant-garde composer, singer-songwriter, cellist, and disco producer Arthur Russell. Before his untimely death from AIDS in 1992, Arthur prolifically created music that spanned both pop and the transcendent possibilities of abstract art. Now, over fifteen years since his passing, Arthur's work is finally finding its audience. Wolf incorporates rare archival footage and commentary from Arthur's family, friends, and closest collaborators - including Philip Glass and Allen Ginsberg - to tell this poignant and important story.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
    "the queen of versailles": {
     "lastShowtime": "2026-10-29T19:00:00.000Z",
     "title": {
@@ -1285,47 +1203,6 @@
      "about": [
       {
        "text": "A found footage documentary from a concert tour in 1995 that features live performances, candid interviews and a behind the scene view of what it's like to be on tour with the Beastie Boys, Sonic Youth, Foo Fighters, Beck, Pavement, Rancid, The Amps and Bikini Kill.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "jean-michel basquiat": {
-    "lastShowtime": "2026-10-29T02:30:00.000Z",
-    "title": {
-     "key": "jean-michel basquiat",
-     "slug": "jean-michel-basquiat",
-     "name": "Jean-Michel Basquiat",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Viridiana Lieberman, Quinn Wilson",
-     "runtime": "1hr 35min",
-     "rating": null,
-     "synopsis": "An intimate portrait of iconic 20th-century artist Jean-Michel Basquiat, told through the eyes of those closest to him: his family.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdjyya3gr07n3f4zxw86v",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmug37kazyriv07ln0ysu2v04",
-       "title": "Jean-Michel Basquiat",
-       "subtitle": null,
-       "startsAt": "2026-10-29T02:30:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1157?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$15/$13.50 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmufsdjyya3gr07n3f4zxw86v",
-       "infoHtml": "<p>Year: 2026<br>Director: Viridiana Lieberman, Quinn Wilson <br>Running Time: 1hr 35min</p><p>An intimate portrait of iconic 20th-century artist Jean-Michel Basquiat, told through the eyes of those closest to him: his family.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "An intimate portrait of iconic 20th-century artist Jean-Michel Basquiat, told through the eyes of those closest to him: his family.",
        "highlight": false
       }
      ],
