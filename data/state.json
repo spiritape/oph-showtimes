@@ -1,8 +1,8 @@
 {
- "lastReadCount": 45,
+ "lastReadCount": 46,
  "lastPublish": {
-  "scheduleHash": "f1b809530c206849760aa263da35cf63760907173de46a983752e5ba933ca4ea",
-  "publishedAt": "2026-12-28T01:59:25.282Z"
+  "scheduleHash": "a95843ddb5888ccf3aa067d392f173bcf12213fc42ad889348ed101888aacd71",
+  "publishedAt": "2026-12-28T02:15:22.714Z"
  },
  "seen": {
   "titles": {
@@ -7727,6 +7727,48 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy0hk5or27x707lo88gzwej4",
        "infoHtml": "<p>Year: 2026<br>Director: Ava DuVernay<br>Starring: Ava DuVernay, Sherrilyn Ifill, Alexandria Ocasio-Cortez<br>Running Time: 1hr 40min<br>Rated: R</p><p><strong>Special post screening Q&amp;A with director Ava DuVernay</strong></p><p>Look closely at the constitutional crises dominating headlines today and a pattern emerges, hardwired into 160 years of history. 14th exposes an unfinished battle to define America, now taking on drastic new dimensions.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/14th"
+      }
+     ]
+    }
+   },
+   "kundun": {
+    "lastShowtime": "2027-01-02T00:15:00.000Z",
+    "title": {
+     "key": "kundun",
+     "slug": "kundun",
+     "name": "Kundun",
+     "subtitle": null,
+     "category": "film",
+     "isFilm": true,
+     "year": "1997",
+     "director": "Martin Scorsese",
+     "starring": "Tenzin Thuthob Tsarong, Gyurme Tethong, Tulku Jamyang Kunga Tenzi",
+     "runtime": "2hr 14min",
+     "rating": "PG-13",
+     "synopsis": "From childhood to adulthood, Tibet's fourteenth Dalai Lama deals with Chinese oppression and other problems.",
+     "about": [
+      {
+       "text": "From childhood to adulthood, Tibet's fourteenth Dalai Lama deals with Chinese oppression and other problems.",
+       "highlight": false
+      }
+     ],
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy6n1dcrg4p607n63ju7oa75",
+     "sourceUrl": "https://www.ojaiplayhouse.com/event/kundun",
+     "livestreamUrl": null,
+     "showtimes": [
+      {
+       "id": "cmy6n7sqsg77007n66okgtocy",
+       "title": "Kundun",
+       "subtitle": null,
+       "startsAt": "2027-01-02T00:15:00.000Z",
+       "category": "film",
+       "ticketUrl": null,
+       "rsvpUrl": "https://www.eventbrite.com/e/2007996814526?aff=oddtdtcreator",
+       "livestreamUrl": null,
+       "price": "REGISTRATION REQUIRED",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmy6n1dcrg4p607n63ju7oa75",
+       "infoHtml": "<p>Year: 1997<br>Director: Martin Scorsese<br>Starring: Tenzin Thuthob Tsarong, Gyurme Tethong, Tulku Jamyang Kunga Tenzi<br>Running Time: 2hr 14min<br>Rated: PG-13</p><p>From childhood to adulthood, Tibet&#39;s fourteenth Dalai Lama deals with Chinese oppression and other problems.</p><p><em><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></em></p><p><em><strong>Important note:</strong></em></p><p><em><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></em></p><p><em><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></em></p><p><em><strong>Thank you! See you at the movies.</strong></em></p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/kundun"
       }
      ]
     }
