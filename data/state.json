@@ -1,8 +1,8 @@
 {
- "lastReadCount": 45,
+ "lastReadCount": 43,
  "lastPublish": {
-  "scheduleHash": "cf63d18bfd83b85bd203937484f7d7d66df7e1610e4221f8dcfd969d92398983",
-  "publishedAt": "2026-12-28T23:37:24.087Z"
+  "scheduleHash": "e4252188e47ea10ef5774763b3d41e88a6b71153413fbfebe9db9a06e072e4ea",
+  "publishedAt": "2026-12-29T03:07:43.636Z"
  },
  "seen": {
   "titles": {
@@ -747,19 +747,6 @@
      "sourceUrl": "https://www.ojaiplayhouse.com/event/you-can-see-everything",
      "livestreamUrl": null,
      "showtimes": [
-      {
-       "id": "cmufzzcjvrowy07lne0pw8bcm",
-       "title": "You Can See Everything",
-       "subtitle": null,
-       "startsAt": "2026-10-30T02:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1152?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$20\nSOLD OUT!",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmug2ngmjy3jc07n3xmsgpad2",
-       "infoHtml": "<p>SOLD OUT!</p><p>Year: 2026<br>Director: Nathan Fielder, Lance Oppenheim<br>Running Time: 2hr 54 minutes</p><p>Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes YOU CAN SEE EVERYTHING.</p>"
-      },
       {
        "id": "cmva2bluipg9a07mvk0ejd9iy",
        "title": "You Can See Everything",
