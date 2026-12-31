@@ -1,8 +1,8 @@
 {
  "lastReadCount": 38,
  "lastPublish": {
-  "scheduleHash": "612829ec011a1bc76086177590dd20691af5106449c0d393296d2bb117106b48",
-  "publishedAt": "2026-12-31T17:43:18.234Z"
+  "scheduleHash": "62630c1fb846f84d0bc73104594afdc90441ef9a4ceecca9595ad7dff5507f57",
+  "publishedAt": "2026-12-31T18:03:19.303Z"
  },
  "seen": {
   "titles": {
@@ -6211,10 +6211,6 @@
       {
        "text": "A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.",
        "highlight": false
-      },
-      {
-       "text": "$13.50/$12 (senior 60+)",
-       "highlight": false
       }
      ],
      "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtj48liabqjz07mwsqjmxaey",
@@ -6230,9 +6226,9 @@
        "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1353?siteToken=0zv2d2xep31txszrx28cn3r0t4",
        "rsvpUrl": null,
        "livestreamUrl": null,
-       "price": null,
+       "price": "$13.50/$12 (senior 60+)",
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmtj48liabqjz07mwsqjmxaey",
-       "infoHtml": "<p>Year: 1958<br>Director: Alfred Hitchcock <br>Starring: James Stewart, Kim Novak<br>Running Time: 2hr 8min<br></p><p>A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.</p><p> $13.50/$12 (senior 60+)</p>",
+       "infoHtml": "<p>Year: 1958<br>Director: Alfred Hitchcock <br>Starring: James Stewart, Kim Novak<br>Running Time: 2hr 8min<br></p><p>A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/vertigo"
       }
      ]
