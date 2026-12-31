@@ -2,7 +2,7 @@
  "lastReadCount": 39,
  "lastPublish": {
   "scheduleHash": "91118ea0653aac672c869f5d7a703b3dab8d22722abbc260a63172470face56e",
-  "publishedAt": "2026-12-31T01:21:37.677Z"
+  "publishedAt": "2026-12-31T10:34:26.977Z"
  },
  "seen": {
   "titles": {
@@ -1129,129 +1129,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/fjord"
       }
      ]
-    }
-   },
-   "obsession": {
-    "lastShowtime": "2026-11-01T01:45:00.000Z",
-    "title": {
-     "key": "obsession",
-     "slug": "obsession",
-     "name": "Obsession",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2025",
-     "director": "Curry Barker",
-     "runtime": "1hr 48min",
-     "rating": "R",
-     "synopsis": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmnrwof1nbun707lur5uu6du7",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmv2s305lb1ui07k69ixmxj70",
-       "title": "Obsession",
-       "subtitle": null,
-       "startsAt": "2026-11-01T01:45:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2003242390917?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmnrwof1nbun707lur5uu6du7",
-       "infoHtml": "<p>Year: 2025<br>Director: Curry Barker<br>Starring: Michael Johnston, Inde Navarrete, Cooper Tomlinson, Megan Lawless<br>Running Time: 1hr 48min</p><p>Rated: R</p><p>After breaking the mysterious &quot;One Wish Willow&quot; to win his crush&#39;s heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "the exorcist (director’s cut)": {
-    "lastShowtime": "2026-11-01T04:00:00.000Z",
-    "title": {
-     "key": "the exorcist (director’s cut)",
-     "slug": "the-exorcist-directors-cut",
-     "name": "The Exorcist (Director’s Cut)",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1973",
-     "director": "William Friedkin",
-     "runtime": "2hr 2min",
-     "rating": "R",
-     "synopsis": "When a mysterious entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv2t9eifb6zp08my7grqe05v",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmv2s76nlajwv08mylkhtdua3",
-       "title": "The Exorcist (Director’s Cut)",
-       "subtitle": null,
-       "startsAt": "2026-11-01T04:00:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2003242551397?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv2t9eifb6zp08my7grqe05v",
-       "infoHtml": "<p>Year: 1973<br>Director: William Friedkin<br>Starring: Ellen Burstyn, Max von Sydow, Linda Blair<br>Running Time: 2hr 2min</p><p>Rated: R</p><p>When a mysterious entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "When a mysterious entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
-    }
-   },
-   "the blair witch project": {
-    "lastShowtime": "2026-11-01T06:00:00.000Z",
-    "title": {
-     "key": "the blair witch project",
-     "slug": "the-blair-witch-project",
-     "name": "The Blair Witch Project",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1999",
-     "director": "Daniel Myrick, Eduardo Sanchez",
-     "runtime": "1hr 21min",
-     "rating": "R",
-     "synopsis": "Three film students vanish after traveling into a Maryland forest to film a documentary on the local Blair Witch legend, leaving only their footage behind.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv2rhb83amjt07k68b2x2j38",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmv2sacomalf108mynvgnm9jl",
-       "title": "The Blair Witch Project",
-       "subtitle": null,
-       "startsAt": "2026-11-01T06:00:00.000Z",
-       "category": "film",
-       "ticketUrl": null,
-       "rsvpUrl": "https://www.eventbrite.com/e/2003243125113?aff=oddtdtcreator",
-       "livestreamUrl": null,
-       "price": "REGISTRATION REQUIRED",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv2rhb83amjt07k68b2x2j38",
-       "infoHtml": "<p>Year: 1999<br>Director: Daniel Myrick, Eduardo Sanchez<br>Starring: Heather Donahue, Michael C. Williams, Joshua Leonard<br>Running Time: 1hr 21min</p><p>Rated: R</p><p>Three film students vanish after traveling into a Maryland forest to film a documentary on the local Blair Witch legend, leaving only their footage behind.</p><p><strong>We look forward to seeing you at the historic Ojai Playhouse. We ask that you please help support the theater and our free film screenings by visiting the concession stand and enjoying our delicious organic popcorn, candies, slushies, snacks and more. Your support is much appreciated!</strong></p><p><strong>Important note:</strong></p><p><strong>If you make a reservation for this film but opt not to attend or need to cancel, please click the ‘go to my tickets’ button in your confirmation email from Eventbrite, then click ‘cancel my order’ so that your tickets are available for someone else.</strong></p><p><strong>Most free screenings fill up quickly. We would love to fill every seat in the theater. Please help us by cancelling your order if you cannot make it.</strong></p><p><strong>Thank you! See you at the movies.</strong></p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "Three film students vanish after traveling into a Maryland forest to film a documentary on the local Blair Witch legend, leaving only their footage behind.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "wild horse nine": {
