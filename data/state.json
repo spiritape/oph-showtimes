@@ -1,8 +1,8 @@
 {
- "lastReadCount": 36,
+ "lastReadCount": 38,
  "lastPublish": {
-  "scheduleHash": "265ee15f3854d798114a2e1bfc0f87b7517ef4d1acca6b33d02d51e63e35fa1e",
-  "publishedAt": "2026-12-31T23:09:14.381Z"
+  "scheduleHash": "8d768d400fe2a82da127ba185ee88e7b260a94d7235d05ce66e249d224076d5c",
+  "publishedAt": "2026-12-31T23:15:20.089Z"
  },
  "seen": {
   "titles": {
@@ -1593,7 +1593,7 @@
     }
    },
    "the debut": {
-    "lastShowtime": "2026-12-30T21:00:00.000Z",
+    "lastShowtime": "2027-01-09T03:00:00.000Z",
     "title": {
      "key": "the debut",
      "slug": "the-debut",
@@ -1613,7 +1613,7 @@
        "highlight": false
       }
      ],
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxtapbb0crdz07n2zjg1shys",
+     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzt6498u08n293h6lsrj",
      "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut",
      "livestreamUrl": null,
      "showtimes": [
@@ -1685,6 +1685,34 @@
        "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxtapbb0crdz07n2zjg1shys",
        "infoHtml": "<p>Year: 2026<br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
        "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut"
+      },
+      {
+       "id": "cmyc6m4cz1jdb07mxgdztezva",
+       "title": "The Debut",
+       "subtitle": null,
+       "startsAt": "2027-01-08T00:30:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1384?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$13.50/$12 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzt6498u08n293h6lsrj",
+       "infoHtml": "<p>Year: 2026  <br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut"
+      },
+      {
+       "id": "cmyc6ipow1vqi07n0ukr6vy4n",
+       "title": "The Debut",
+       "subtitle": null,
+       "startsAt": "2027-01-09T03:00:00.000Z",
+       "category": "film",
+       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1385?siteToken=0zv2d2xep31txszrx28cn3r0t4",
+       "rsvpUrl": null,
+       "livestreamUrl": null,
+       "price": "$15/$13.50 (senior 60+)",
+       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmxgczzvg499408n2w0fgkp3h",
+       "infoHtml": "<p>Year: 2026  <br>Director: Jesse Eisenberg<br>Starring: Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters<br>Running Time: 1hr 45min<br>Rated: R</p><p>When an unassuming housewife is unexpectedly cast in a community theater production, she loses herself in the role under the spell of a strong-willed director.</p><p> </p>",
+       "sourceUrl": "https://www.ojaiplayhouse.com/event/the-debut2"
       }
      ]
     }
