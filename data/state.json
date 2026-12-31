@@ -1,8 +1,8 @@
 {
- "lastReadCount": 41,
+ "lastReadCount": 39,
  "lastPublish": {
-  "scheduleHash": "5c617fa2d05d174a5e15276eafb6471fc283f0d974061a0324ace4b15e530d42",
-  "publishedAt": "2026-12-30T21:58:44.704Z"
+  "scheduleHash": "91118ea0653aac672c869f5d7a703b3dab8d22722abbc260a63172470face56e",
+  "publishedAt": "2026-12-31T01:21:37.677Z"
  },
  "seen": {
   "titles": {
@@ -1129,47 +1129,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/fjord"
       }
      ]
-    }
-   },
-   "the night of the hunter": {
-    "lastShowtime": "2026-10-31T23:15:00.000Z",
-    "title": {
-     "key": "the night of the hunter",
-     "slug": "the-night-of-the-hunter",
-     "name": "The Night of the Hunter",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "1955",
-     "director": "Charles Laughton",
-     "runtime": "1hr 32min",
-     "rating": null,
-     "synopsis": "A self-proclaimed preacher marries a gullible widow whose young children are reluctant to tell him where their real dad hid the $10,000 he'd stolen in a robbery.",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv2r20uw9rub08myiwyxbpv7",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmv2r5o4tag3g07k6glgxcwwh",
-       "title": "The Night of the Hunter",
-       "subtitle": null,
-       "startsAt": "2026-10-31T23:15:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1180?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmv2r20uw9rub08myiwyxbpv7",
-       "infoHtml": "<p>Year: 1955<br>Director: Charles Laughton<br>Starring: Robert Mitchum, Shelley Winters, Lillian Gish, James Gleason<br>Running Time: 1hr 32min</p><p>A self-proclaimed preacher marries a gullible widow whose young children are reluctant to tell him where their real dad hid the $10,000 he&#39;d stolen in a robbery.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "A self-proclaimed preacher marries a gullible widow whose young children are reluctant to tell him where their real dad hid the $10,000 he'd stolen in a robbery.",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "obsession": {
