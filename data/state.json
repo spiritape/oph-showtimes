@@ -1,8 +1,8 @@
 {
- "lastReadCount": 38,
+ "lastReadCount": 36,
  "lastPublish": {
-  "scheduleHash": "62630c1fb846f84d0bc73104594afdc90441ef9a4ceecca9595ad7dff5507f57",
-  "publishedAt": "2026-12-31T18:03:19.303Z"
+  "scheduleHash": "265ee15f3854d798114a2e1bfc0f87b7517ef4d1acca6b33d02d51e63e35fa1e",
+  "publishedAt": "2026-12-31T23:09:14.381Z"
  },
  "seen": {
   "titles": {
@@ -239,47 +239,6 @@
        "sourceUrl": "https://www.ojaiplayhouse.com/event/take-me-home"
       }
      ]
-    }
-   },
-   "my undesirable friends: part 2 - exile (chapters 4-5)": {
-    "lastShowtime": "2026-11-01T20:00:00.000Z",
-    "title": {
-     "key": "my undesirable friends: part 2 - exile (chapters 4-5)",
-     "slug": "my-undesirable-friends-part-2-exile-chapters-4-5",
-     "name": "My Undesirable Friends: Part 2 - Exile (Chapters 4-5)",
-     "subtitle": null,
-     "category": "film",
-     "isFilm": true,
-     "year": "2026",
-     "director": "Julia Loktev",
-     "runtime": null,
-     "rating": null,
-     "synopsis": "chapters 4-5: (2hr 44min)",
-     "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsqfh8k777lq07n357809cap",
-     "livestreamUrl": null,
-     "showtimes": [
-      {
-       "id": "cmsqimn3favi707n7liudrqh9",
-       "title": "My Undesirable Friends: Part 2 - Exile (Chapters 4-5)",
-       "subtitle": null,
-       "startsAt": "2026-11-01T20:00:00.000Z",
-       "category": "film",
-       "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/1064?siteToken=0zv2d2xep31txszrx28cn3r0t4",
-       "rsvpUrl": null,
-       "livestreamUrl": null,
-       "price": "$13.50/$12 (senior 60+)",
-       "imageUrl": "https://us-west-2.graphassets.com/AjQ6YhqDQQuKSCpFHmA5az/cmsqfh8k777lq07n357809cap",
-       "infoHtml": "<p>Year: 2026<br>Director: Julia Loktev<br>Starring: Olga Churakova, Irina Dolinina, Sonya Groysman</p><p>chapters 4-5: (2hr 44min)</p><p>A community of young journalists are forced to flee when Russia turns telling the truth into a crime. As their country wages a criminal war they oppose, they must figure out how to keep working from exile, relying on friendship and dark humor to get through dark times.</p><p>A group of young journalists flee Moscow when Russia invades Ukraine and shuts down all independent media, turning telling the truth into a crime. Just days before, they were working as part of a vibrant opposition community. Now they’re part of a historic exodus. They leave with a few hours’ notice, carry-on suitcases, and no idea what country they can go to next that will let them stay and keep working. They must quickly get back on their feet to report on the biggest story of their lives, a war they all fiercely oppose. Intimate and immersive, the film sweeps across four years and a dozen countries. The complex, razor sharp and often very funny women - and a few men - gather in apartments that feel like waystations and borrowed offices before being uprooted yet again. They work to bring Russians an alternative to propaganda, speaking out against their country’s war crimes and wrestling with personal moral accountability, even as Russia menaces them with criminal prosecution back home and physical threats abroad. Relying on dark humor to get through dark times, they keep working for the uncertain future of a country they may not return to for decades. As the years pass in exile, they have to redefine what work, family, friendship, love and home mean when you can’t go home.</p>"
-      }
-     ],
-     "starring": null,
-     "about": [
-      {
-       "text": "chapters 4-5: (2hr 44min)",
-       "highlight": false
-      }
-     ],
-     "sourceUrl": null
     }
    },
    "the only living pickpocket in new york": {
